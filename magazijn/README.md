@@ -1,0 +1,3 @@
+# magazijn
+
+Onderdeel van GereedschAAp.

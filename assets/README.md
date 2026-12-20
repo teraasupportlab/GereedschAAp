@@ -1,0 +1,3 @@
+# assets
+
+Onderdeel van GereedschAAp.

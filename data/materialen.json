@@ -1,0 +1,156 @@
+[
+  {
+    "id": "MAT001",
+    "naam": "Schroef",
+    "toepassing": "onderdelen bevestigen",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT002",
+    "naam": "Spijker",
+    "toepassing": "hout verbinden",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT003",
+    "naam": "Bout",
+    "toepassing": "demontabele verbinding",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT004",
+    "naam": "Moer",
+    "toepassing": "boutverbinding",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT005",
+    "naam": "Sluitring",
+    "toepassing": "druk verdelen",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT006",
+    "naam": "Borgring",
+    "toepassing": "onderdeel borgen",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT007",
+    "naam": "Plug",
+    "toepassing": "bevestigen in geschikte wand",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT008",
+    "naam": "Hollewandplug",
+    "toepassing": "bevestigen in holle wand",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT009",
+    "naam": "Keilbout",
+    "toepassing": "geschikte zware bevestiging",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT010",
+    "naam": "Popnagel",
+    "toepassing": "plaatdelen verbinden",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT011",
+    "naam": "Deuvel",
+    "toepassing": "hout verbinden",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT012",
+    "naam": "Kabelbinder",
+    "toepassing": "kabels bundelen",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT013",
+    "naam": "Krimpkous",
+    "toepassing": "verbinding beschermen",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT014",
+    "naam": "Adereindhuls",
+    "toepassing": "soepele ader afwerken",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT015",
+    "naam": "Kabelschoen",
+    "toepassing": "elektrische aansluiting",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT016",
+    "naam": "Isolatietape",
+    "toepassing": "geschikte isolatietoepassing",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT017",
+    "naam": "Soldeertin",
+    "toepassing": "soldeerverbinding",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT018",
+    "naam": "Houtlijm",
+    "toepassing": "hout lijmen",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT019",
+    "naam": "Kit",
+    "toepassing": "naad afdichten",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT020",
+    "naam": "Schuurpapier",
+    "toepassing": "oppervlak schuren",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT021",
+    "naam": "Koelpasta",
+    "toepassing": "warmteoverdracht verbeteren",
+    "varianten": [],
+    "status": "concept"
+  },
+  {
+    "id": "MAT022",
+    "naam": "Smeermiddel",
+    "toepassing": "wrijving verminderen",
+    "varianten": [],
+    "status": "concept"
+  }
+]

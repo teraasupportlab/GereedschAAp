@@ -1,0 +1,5042 @@
+[
+  {
+    "id": "ALG001-V1",
+    "gereedschap_id": "ALG001",
+    "vraag": "Waarvoor gebruik je een klauwhamer?",
+    "antwoord": "spijkers inslaan en verwijderen"
+  },
+  {
+    "id": "ALG001-V2",
+    "gereedschap_id": "ALG001",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Slaan met de zijkant van de kop"
+  },
+  {
+    "id": "ALG001-V3",
+    "gereedschap_id": "ALG001",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Gebruik een veiligheidsbril en controleer de steel"
+  },
+  {
+    "id": "ALG002-V1",
+    "gereedschap_id": "ALG002",
+    "vraag": "Waarvoor gebruik je een moker?",
+    "antwoord": "zwaar slagwerk met een geschikte beitel"
+  },
+  {
+    "id": "ALG002-V2",
+    "gereedschap_id": "ALG002",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Een beschadigde beitel gebruiken"
+  },
+  {
+    "id": "ALG002-V3",
+    "gereedschap_id": "ALG002",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Draag oogbescherming en houd omstanders op afstand"
+  },
+  {
+    "id": "ALG003-V1",
+    "gereedschap_id": "ALG003",
+    "vraag": "Waarvoor gebruik je een platte schroevendraaier?",
+    "antwoord": "sleufschroeven draaien"
+  },
+  {
+    "id": "ALG003-V2",
+    "gereedschap_id": "ALG003",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Een te smal blad kiezen"
+  },
+  {
+    "id": "ALG003-V3",
+    "gereedschap_id": "ALG003",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Gebruik niet als beitel of hefboom"
+  },
+  {
+    "id": "ALG004-V1",
+    "gereedschap_id": "ALG004",
+    "vraag": "Waarvoor gebruik je een phillips-schroevendraaier?",
+    "antwoord": "PH-kruiskopschroeven draaien"
+  },
+  {
+    "id": "ALG004-V2",
+    "gereedschap_id": "ALG004",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Een PZ-bit gebruiken"
+  },
+  {
+    "id": "ALG004-V3",
+    "gereedschap_id": "ALG004",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Zet het werkstuk vast"
+  },
+  {
+    "id": "ALG005-V1",
+    "gereedschap_id": "ALG005",
+    "vraag": "Waarvoor gebruik je een pozidriv-schroevendraaier?",
+    "antwoord": "PZ-kruiskopschroeven draaien"
+  },
+  {
+    "id": "ALG005-V2",
+    "gereedschap_id": "ALG005",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "PH en PZ verwisselen"
+  },
+  {
+    "id": "ALG005-V3",
+    "gereedschap_id": "ALG005",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Gebruik een onbeschadigde punt"
+  },
+  {
+    "id": "ALG006-V1",
+    "gereedschap_id": "ALG006",
+    "vraag": "Waarvoor gebruik je een torx-schroevendraaier?",
+    "antwoord": "schroeven met een zespuntige ster draaien"
+  },
+  {
+    "id": "ALG006-V2",
+    "gereedschap_id": "ALG006",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Een te kleine maat gebruiken"
+  },
+  {
+    "id": "ALG006-V3",
+    "gereedschap_id": "ALG006",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Forceer een vastzittende schroef niet"
+  },
+  {
+    "id": "ALG007-V1",
+    "gereedschap_id": "ALG007",
+    "vraag": "Waarvoor gebruik je een combinatietang?",
+    "antwoord": "kleine onderdelen vastpakken en geschikte draad knippen"
+  },
+  {
+    "id": "ALG007-V2",
+    "gereedschap_id": "ALG007",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Moeren beschadigen met de bekken"
+  },
+  {
+    "id": "ALG007-V3",
+    "gereedschap_id": "ALG007",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Werk niet aan onder spanning staande delen"
+  },
+  {
+    "id": "ALG008-V1",
+    "gereedschap_id": "ALG008",
+    "vraag": "Waarvoor gebruik je een waterpomptang?",
+    "antwoord": "buizen en ronde onderdelen vastpakken"
+  },
+  {
+    "id": "ALG008-V2",
+    "gereedschap_id": "ALG008",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Een passende sleutel vervangen door de tang"
+  },
+  {
+    "id": "ALG008-V3",
+    "gereedschap_id": "ALG008",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Let op knelgevaar"
+  },
+  {
+    "id": "ALG009-V1",
+    "gereedschap_id": "ALG009",
+    "vraag": "Waarvoor gebruik je een zijkniptang?",
+    "antwoord": "geschikte draad afknippen"
+  },
+  {
+    "id": "ALG009-V2",
+    "gereedschap_id": "ALG009",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Gehard staal knippen met een ongeschikte tang"
+  },
+  {
+    "id": "ALG009-V3",
+    "gereedschap_id": "ALG009",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Draag oogbescherming tegen wegschietende stukjes"
+  },
+  {
+    "id": "ALG010-V1",
+    "gereedschap_id": "ALG010",
+    "vraag": "Waarvoor gebruik je een punttang?",
+    "antwoord": "kleine onderdelen op moeilijk bereikbare plaatsen grijpen"
+  },
+  {
+    "id": "ALG010-V2",
+    "gereedschap_id": "ALG010",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "De punten als hefboom gebruiken"
+  },
+  {
+    "id": "ALG010-V3",
+    "gereedschap_id": "ALG010",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Vermijd spanningvoerende delen"
+  },
+  {
+    "id": "ALG011-V1",
+    "gereedschap_id": "ALG011",
+    "vraag": "Waarvoor gebruik je een steeksleutel?",
+    "antwoord": "zeskantmoeren en bouten draaien"
+  },
+  {
+    "id": "ALG011-V2",
+    "gereedschap_id": "ALG011",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Een te grote sleutel gebruiken"
+  },
+  {
+    "id": "ALG011-V3",
+    "gereedschap_id": "ALG011",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Trek waar mogelijk naar je toe met vrije bewegingsruimte"
+  },
+  {
+    "id": "ALG012-V1",
+    "gereedschap_id": "ALG012",
+    "vraag": "Waarvoor gebruik je een ringsleutel?",
+    "antwoord": "zeskantmoeren stevig omsluiten en draaien"
+  },
+  {
+    "id": "ALG012-V2",
+    "gereedschap_id": "ALG012",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "De ring slechts gedeeltelijk plaatsen"
+  },
+  {
+    "id": "ALG012-V3",
+    "gereedschap_id": "ALG012",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Gebruik geen geïmproviseerde verlenging"
+  },
+  {
+    "id": "ALG013-V1",
+    "gereedschap_id": "ALG013",
+    "vraag": "Waarvoor gebruik je een verstelbare moersleutel?",
+    "antwoord": "moeren van verschillende maten draaien"
+  },
+  {
+    "id": "ALG013-V2",
+    "gereedschap_id": "ALG013",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Met speling draaien"
+  },
+  {
+    "id": "ALG013-V3",
+    "gereedschap_id": "ALG013",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Controleer de verstelbare bek"
+  },
+  {
+    "id": "ALG014-V1",
+    "gereedschap_id": "ALG014",
+    "vraag": "Waarvoor gebruik je een inbussleutel?",
+    "antwoord": "schroeven met binnenzeskant draaien"
+  },
+  {
+    "id": "ALG014-V2",
+    "gereedschap_id": "ALG014",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Metrische en inchmaten verwisselen"
+  },
+  {
+    "id": "ALG014-V3",
+    "gereedschap_id": "ALG014",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Gebruik geen buis als verlenging"
+  },
+  {
+    "id": "ALG015-V1",
+    "gereedschap_id": "ALG015",
+    "vraag": "Waarvoor gebruik je een rolmaat?",
+    "antwoord": "lengtes en afstanden meten"
+  },
+  {
+    "id": "ALG015-V2",
+    "gereedschap_id": "ALG015",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Schuin meten"
+  },
+  {
+    "id": "ALG015-V3",
+    "gereedschap_id": "ALG015",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Let op scherpe lintranden"
+  },
+  {
+    "id": "ALG016-V1",
+    "gereedschap_id": "ALG016",
+    "vraag": "Waarvoor gebruik je een duimstok?",
+    "antwoord": "lengtes meten met een uitklapbare maatlat"
+  },
+  {
+    "id": "ALG016-V2",
+    "gereedschap_id": "ALG016",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Met een scheef scharnier meten"
+  },
+  {
+    "id": "ALG016-V3",
+    "gereedschap_id": "ALG016",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Let op vingers bij het inklappen"
+  },
+  {
+    "id": "ALG017-V1",
+    "gereedschap_id": "ALG017",
+    "vraag": "Waarvoor gebruik je een waterpas?",
+    "antwoord": "horizontale en verticale uitlijning controleren"
+  },
+  {
+    "id": "ALG017-V2",
+    "gereedschap_id": "ALG017",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Op vuil of een oneffen rand meten"
+  },
+  {
+    "id": "ALG017-V3",
+    "gereedschap_id": "ALG017",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Controleer of de waterpas onbeschadigd is"
+  },
+  {
+    "id": "ALG018-V1",
+    "gereedschap_id": "ALG018",
+    "vraag": "Waarvoor gebruik je een stanleymes?",
+    "antwoord": "geschikt plaatmateriaal en verpakkingen snijden"
+  },
+  {
+    "id": "ALG018-V2",
+    "gereedschap_id": "ALG018",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Met te veel uitgeschoven mes snijden"
+  },
+  {
+    "id": "ALG018-V3",
+    "gereedschap_id": "ALG018",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Houd de vrije hand buiten de snijlijn"
+  },
+  {
+    "id": "ALG019-V1",
+    "gereedschap_id": "ALG019",
+    "vraag": "Waarvoor gebruik je een handzaag?",
+    "antwoord": "hout op maat zagen"
+  },
+  {
+    "id": "ALG019-V2",
+    "gereedschap_id": "ALG019",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Los materiaal zagen"
+  },
+  {
+    "id": "ALG019-V3",
+    "gereedschap_id": "ALG019",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Houd handen buiten de zaaglijn"
+  },
+  {
+    "id": "ALG020-V1",
+    "gereedschap_id": "ALG020",
+    "vraag": "Waarvoor gebruik je een ijzerzaag?",
+    "antwoord": "geschikte metalen profielen zagen"
+  },
+  {
+    "id": "ALG020-V2",
+    "gereedschap_id": "ALG020",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Een los zaagblad gebruiken"
+  },
+  {
+    "id": "ALG020-V3",
+    "gereedschap_id": "ALG020",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Draag oogbescherming"
+  },
+  {
+    "id": "ALG021-V1",
+    "gereedschap_id": "ALG021",
+    "vraag": "Waarvoor gebruik je een vijl?",
+    "antwoord": "bramen verwijderen en materiaal bijwerken"
+  },
+  {
+    "id": "ALG021-V2",
+    "gereedschap_id": "ALG021",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Een vijl zonder handvat gebruiken"
+  },
+  {
+    "id": "ALG021-V3",
+    "gereedschap_id": "ALG021",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Gebruik een vijl met stevig handvat"
+  },
+  {
+    "id": "ALG022-V1",
+    "gereedschap_id": "ALG022",
+    "vraag": "Waarvoor gebruik je een accuboormachine?",
+    "antwoord": "gaten boren en schroeven indraaien"
+  },
+  {
+    "id": "ALG022-V2",
+    "gereedschap_id": "ALG022",
+    "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+    "antwoord": "Een verkeerde boor voor het materiaal kiezen"
+  },
+  {
+    "id": "ALG022-V3",
+    "gereedschap_id": "ALG022",
+    "vraag": "Welke veiligheidsmaatregel geldt hier?",
+    "antwoord": "Verwijder de accu bij wisselen van hulpstukken en draag oogbescherming"
+  },
+  {
+    "id": "ALG023-V1",
+    "gereedschap_id": "ALG023",
+    "vraag": "Waarvoor gebruik je Bankhamer?",
+    "antwoord": "metaal bewerken"
+  },
+  {
+    "id": "ALG023-V2",
+    "gereedschap_id": "ALG023",
+    "vraag": "Welke fout vermijd je bij Bankhamer?",
+    "antwoord": "Met beschadigd slaggereedschap werken"
+  },
+  {
+    "id": "ALG023-V3",
+    "gereedschap_id": "ALG023",
+    "vraag": "Welke veiligheidsregel geldt bij Bankhamer?",
+    "antwoord": "Draag oogbescherming; houd omstanders vrij."
+  },
+  {
+    "id": "ALG024-V1",
+    "gereedschap_id": "ALG024",
+    "vraag": "Waarvoor gebruik je Rubberhamer?",
+    "antwoord": "tegels voorzichtig aantikken"
+  },
+  {
+    "id": "ALG024-V2",
+    "gereedschap_id": "ALG024",
+    "vraag": "Welke fout vermijd je bij Rubberhamer?",
+    "antwoord": "Met beschadigd slaggereedschap werken"
+  },
+  {
+    "id": "ALG024-V3",
+    "gereedschap_id": "ALG024",
+    "vraag": "Welke veiligheidsregel geldt bij Rubberhamer?",
+    "antwoord": "Draag oogbescherming; houd omstanders vrij."
+  },
+  {
+    "id": "ALG025-V1",
+    "gereedschap_id": "ALG025",
+    "vraag": "Waarvoor gebruik je Houten hamer?",
+    "antwoord": "houtbeitels aandrijven"
+  },
+  {
+    "id": "ALG025-V2",
+    "gereedschap_id": "ALG025",
+    "vraag": "Welke fout vermijd je bij Houten hamer?",
+    "antwoord": "Met beschadigd slaggereedschap werken"
+  },
+  {
+    "id": "ALG025-V3",
+    "gereedschap_id": "ALG025",
+    "vraag": "Welke veiligheidsregel geldt bij Houten hamer?",
+    "antwoord": "Draag oogbescherming; houd omstanders vrij."
+  },
+  {
+    "id": "ALG026-V1",
+    "gereedschap_id": "ALG026",
+    "vraag": "Waarvoor gebruik je Kunststofhamer?",
+    "antwoord": "onderdelen zonder slagsporen aantikken"
+  },
+  {
+    "id": "ALG026-V2",
+    "gereedschap_id": "ALG026",
+    "vraag": "Welke fout vermijd je bij Kunststofhamer?",
+    "antwoord": "Met beschadigd slaggereedschap werken"
+  },
+  {
+    "id": "ALG026-V3",
+    "gereedschap_id": "ALG026",
+    "vraag": "Welke veiligheidsregel geldt bij Kunststofhamer?",
+    "antwoord": "Draag oogbescherming; houd omstanders vrij."
+  },
+  {
+    "id": "ALG027-V1",
+    "gereedschap_id": "ALG027",
+    "vraag": "Waarvoor gebruik je Drevel?",
+    "antwoord": "spijkerkoppen verzinken"
+  },
+  {
+    "id": "ALG027-V2",
+    "gereedschap_id": "ALG027",
+    "vraag": "Welke fout vermijd je bij Drevel?",
+    "antwoord": "Met beschadigd slaggereedschap werken"
+  },
+  {
+    "id": "ALG027-V3",
+    "gereedschap_id": "ALG027",
+    "vraag": "Welke veiligheidsregel geldt bij Drevel?",
+    "antwoord": "Draag oogbescherming; houd omstanders vrij."
+  },
+  {
+    "id": "ALG028-V1",
+    "gereedschap_id": "ALG028",
+    "vraag": "Waarvoor gebruik je Doorslag?",
+    "antwoord": "pennen uitdrijven"
+  },
+  {
+    "id": "ALG028-V2",
+    "gereedschap_id": "ALG028",
+    "vraag": "Welke fout vermijd je bij Doorslag?",
+    "antwoord": "Met beschadigd slaggereedschap werken"
+  },
+  {
+    "id": "ALG028-V3",
+    "gereedschap_id": "ALG028",
+    "vraag": "Welke veiligheidsregel geldt bij Doorslag?",
+    "antwoord": "Draag oogbescherming; houd omstanders vrij."
+  },
+  {
+    "id": "ALG029-V1",
+    "gereedschap_id": "ALG029",
+    "vraag": "Waarvoor gebruik je Centerpons?",
+    "antwoord": "boorpunten markeren"
+  },
+  {
+    "id": "ALG029-V2",
+    "gereedschap_id": "ALG029",
+    "vraag": "Welke fout vermijd je bij Centerpons?",
+    "antwoord": "Met beschadigd slaggereedschap werken"
+  },
+  {
+    "id": "ALG029-V3",
+    "gereedschap_id": "ALG029",
+    "vraag": "Welke veiligheidsregel geldt bij Centerpons?",
+    "antwoord": "Draag oogbescherming; houd omstanders vrij."
+  },
+  {
+    "id": "ALG030-V1",
+    "gereedschap_id": "ALG030",
+    "vraag": "Waarvoor gebruik je Koudbeitel?",
+    "antwoord": "metaal koud afsteken"
+  },
+  {
+    "id": "ALG030-V2",
+    "gereedschap_id": "ALG030",
+    "vraag": "Welke fout vermijd je bij Koudbeitel?",
+    "antwoord": "Met beschadigd slaggereedschap werken"
+  },
+  {
+    "id": "ALG030-V3",
+    "gereedschap_id": "ALG030",
+    "vraag": "Welke veiligheidsregel geldt bij Koudbeitel?",
+    "antwoord": "Draag oogbescherming; houd omstanders vrij."
+  },
+  {
+    "id": "ALG031-V1",
+    "gereedschap_id": "ALG031",
+    "vraag": "Waarvoor gebruik je Veiligheidstorx?",
+    "antwoord": "veiligheidsschroeven draaien"
+  },
+  {
+    "id": "ALG031-V2",
+    "gereedschap_id": "ALG031",
+    "vraag": "Welke fout vermijd je bij Veiligheidstorx?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "ALG031-V3",
+    "gereedschap_id": "ALG031",
+    "vraag": "Welke veiligheidsregel geldt bij Veiligheidstorx?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "ALG032-V1",
+    "gereedschap_id": "ALG032",
+    "vraag": "Waarvoor gebruik je Zeskantschroevendraaier?",
+    "antwoord": "binnensechskantschroeven draaien"
+  },
+  {
+    "id": "ALG032-V2",
+    "gereedschap_id": "ALG032",
+    "vraag": "Welke fout vermijd je bij Zeskantschroevendraaier?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "ALG032-V3",
+    "gereedschap_id": "ALG032",
+    "vraag": "Welke veiligheidsregel geldt bij Zeskantschroevendraaier?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "ALG033-V1",
+    "gereedschap_id": "ALG033",
+    "vraag": "Waarvoor gebruik je Ratelschroevendraaier?",
+    "antwoord": "schroeven draaien zonder telkens ompakken"
+  },
+  {
+    "id": "ALG033-V2",
+    "gereedschap_id": "ALG033",
+    "vraag": "Welke fout vermijd je bij Ratelschroevendraaier?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "ALG033-V3",
+    "gereedschap_id": "ALG033",
+    "vraag": "Welke veiligheidsregel geldt bij Ratelschroevendraaier?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "ALG034-V1",
+    "gereedschap_id": "ALG034",
+    "vraag": "Waarvoor gebruik je Slagschroevendraaier handmatig?",
+    "antwoord": "vastzittende schroeven losmaken"
+  },
+  {
+    "id": "ALG034-V2",
+    "gereedschap_id": "ALG034",
+    "vraag": "Welke fout vermijd je bij Slagschroevendraaier handmatig?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "ALG034-V3",
+    "gereedschap_id": "ALG034",
+    "vraag": "Welke veiligheidsregel geldt bij Slagschroevendraaier handmatig?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "ALG035-V1",
+    "gereedschap_id": "ALG035",
+    "vraag": "Waarvoor gebruik je Platbektang?",
+    "antwoord": "platte onderdelen grijpen"
+  },
+  {
+    "id": "ALG035-V2",
+    "gereedschap_id": "ALG035",
+    "vraag": "Welke fout vermijd je bij Platbektang?",
+    "antwoord": "Een tang voor ongeschikt materiaal gebruiken"
+  },
+  {
+    "id": "ALG035-V3",
+    "gereedschap_id": "ALG035",
+    "vraag": "Welke veiligheidsregel geldt bij Platbektang?",
+    "antwoord": "Houd vingers buiten de bekken."
+  },
+  {
+    "id": "ALG036-V1",
+    "gereedschap_id": "ALG036",
+    "vraag": "Waarvoor gebruik je Griptang?",
+    "antwoord": "onderdelen vastklemmen"
+  },
+  {
+    "id": "ALG036-V2",
+    "gereedschap_id": "ALG036",
+    "vraag": "Welke fout vermijd je bij Griptang?",
+    "antwoord": "Een tang voor ongeschikt materiaal gebruiken"
+  },
+  {
+    "id": "ALG036-V3",
+    "gereedschap_id": "ALG036",
+    "vraag": "Welke veiligheidsregel geldt bij Griptang?",
+    "antwoord": "Houd vingers buiten de bekken."
+  },
+  {
+    "id": "ALG037-V1",
+    "gereedschap_id": "ALG037",
+    "vraag": "Waarvoor gebruik je Nijptang?",
+    "antwoord": "spijkers uittrekken"
+  },
+  {
+    "id": "ALG037-V2",
+    "gereedschap_id": "ALG037",
+    "vraag": "Welke fout vermijd je bij Nijptang?",
+    "antwoord": "Een tang voor ongeschikt materiaal gebruiken"
+  },
+  {
+    "id": "ALG037-V3",
+    "gereedschap_id": "ALG037",
+    "vraag": "Welke veiligheidsregel geldt bij Nijptang?",
+    "antwoord": "Houd vingers buiten de bekken."
+  },
+  {
+    "id": "ALG038-V1",
+    "gereedschap_id": "ALG038",
+    "vraag": "Waarvoor gebruik je Rondbektang?",
+    "antwoord": "draad rondbuigen"
+  },
+  {
+    "id": "ALG038-V2",
+    "gereedschap_id": "ALG038",
+    "vraag": "Welke fout vermijd je bij Rondbektang?",
+    "antwoord": "Een tang voor ongeschikt materiaal gebruiken"
+  },
+  {
+    "id": "ALG038-V3",
+    "gereedschap_id": "ALG038",
+    "vraag": "Welke veiligheidsregel geldt bij Rondbektang?",
+    "antwoord": "Houd vingers buiten de bekken."
+  },
+  {
+    "id": "ALG039-V1",
+    "gereedschap_id": "ALG039",
+    "vraag": "Waarvoor gebruik je Borgveertang?",
+    "antwoord": "borgringen plaatsen"
+  },
+  {
+    "id": "ALG039-V2",
+    "gereedschap_id": "ALG039",
+    "vraag": "Welke fout vermijd je bij Borgveertang?",
+    "antwoord": "Een tang voor ongeschikt materiaal gebruiken"
+  },
+  {
+    "id": "ALG039-V3",
+    "gereedschap_id": "ALG039",
+    "vraag": "Welke veiligheidsregel geldt bij Borgveertang?",
+    "antwoord": "Houd vingers buiten de bekken."
+  },
+  {
+    "id": "ALG040-V1",
+    "gereedschap_id": "ALG040",
+    "vraag": "Waarvoor gebruik je Kabelschaar?",
+    "antwoord": "kabels knippen"
+  },
+  {
+    "id": "ALG040-V2",
+    "gereedschap_id": "ALG040",
+    "vraag": "Welke fout vermijd je bij Kabelschaar?",
+    "antwoord": "Een tang voor ongeschikt materiaal gebruiken"
+  },
+  {
+    "id": "ALG040-V3",
+    "gereedschap_id": "ALG040",
+    "vraag": "Welke veiligheidsregel geldt bij Kabelschaar?",
+    "antwoord": "Houd vingers buiten de bekken."
+  },
+  {
+    "id": "ALG041-V1",
+    "gereedschap_id": "ALG041",
+    "vraag": "Waarvoor gebruik je Ringsteeksleutel?",
+    "antwoord": "moeren draaien"
+  },
+  {
+    "id": "ALG041-V2",
+    "gereedschap_id": "ALG041",
+    "vraag": "Welke fout vermijd je bij Ringsteeksleutel?",
+    "antwoord": "Een te grote sleutel gebruiken"
+  },
+  {
+    "id": "ALG041-V3",
+    "gereedschap_id": "ALG041",
+    "vraag": "Welke veiligheidsregel geldt bij Ringsteeksleutel?",
+    "antwoord": "Gebruik geen ongeoorloofde verlengstukken."
+  },
+  {
+    "id": "ALG042-V1",
+    "gereedschap_id": "ALG042",
+    "vraag": "Waarvoor gebruik je Pijpsleutel?",
+    "antwoord": "diepliggende moeren draaien"
+  },
+  {
+    "id": "ALG042-V2",
+    "gereedschap_id": "ALG042",
+    "vraag": "Welke fout vermijd je bij Pijpsleutel?",
+    "antwoord": "Een te grote sleutel gebruiken"
+  },
+  {
+    "id": "ALG042-V3",
+    "gereedschap_id": "ALG042",
+    "vraag": "Welke veiligheidsregel geldt bij Pijpsleutel?",
+    "antwoord": "Gebruik geen ongeoorloofde verlengstukken."
+  },
+  {
+    "id": "ALG043-V1",
+    "gereedschap_id": "ALG043",
+    "vraag": "Waarvoor gebruik je Dopsleutel?",
+    "antwoord": "moeren met een dop draaien"
+  },
+  {
+    "id": "ALG043-V2",
+    "gereedschap_id": "ALG043",
+    "vraag": "Welke fout vermijd je bij Dopsleutel?",
+    "antwoord": "Een te grote sleutel gebruiken"
+  },
+  {
+    "id": "ALG043-V3",
+    "gereedschap_id": "ALG043",
+    "vraag": "Welke veiligheidsregel geldt bij Dopsleutel?",
+    "antwoord": "Gebruik geen ongeoorloofde verlengstukken."
+  },
+  {
+    "id": "ALG044-V1",
+    "gereedschap_id": "ALG044",
+    "vraag": "Waarvoor gebruik je Ratel?",
+    "antwoord": "doppen aandrijven"
+  },
+  {
+    "id": "ALG044-V2",
+    "gereedschap_id": "ALG044",
+    "vraag": "Welke fout vermijd je bij Ratel?",
+    "antwoord": "Een te grote sleutel gebruiken"
+  },
+  {
+    "id": "ALG044-V3",
+    "gereedschap_id": "ALG044",
+    "vraag": "Welke veiligheidsregel geldt bij Ratel?",
+    "antwoord": "Gebruik geen ongeoorloofde verlengstukken."
+  },
+  {
+    "id": "ALG045-V1",
+    "gereedschap_id": "ALG045",
+    "vraag": "Waarvoor gebruik je Momentsleutel?",
+    "antwoord": "bevestigingen op voorgeschreven moment vastzetten"
+  },
+  {
+    "id": "ALG045-V2",
+    "gereedschap_id": "ALG045",
+    "vraag": "Welke fout vermijd je bij Momentsleutel?",
+    "antwoord": "Een te grote sleutel gebruiken"
+  },
+  {
+    "id": "ALG045-V3",
+    "gereedschap_id": "ALG045",
+    "vraag": "Welke veiligheidsregel geldt bij Momentsleutel?",
+    "antwoord": "Gebruik geen ongeoorloofde verlengstukken."
+  },
+  {
+    "id": "ALG046-V1",
+    "gereedschap_id": "ALG046",
+    "vraag": "Waarvoor gebruik je Torxsleutel?",
+    "antwoord": "Torxschroeven draaien"
+  },
+  {
+    "id": "ALG046-V2",
+    "gereedschap_id": "ALG046",
+    "vraag": "Welke fout vermijd je bij Torxsleutel?",
+    "antwoord": "Een te grote sleutel gebruiken"
+  },
+  {
+    "id": "ALG046-V3",
+    "gereedschap_id": "ALG046",
+    "vraag": "Welke veiligheidsregel geldt bij Torxsleutel?",
+    "antwoord": "Gebruik geen ongeoorloofde verlengstukken."
+  },
+  {
+    "id": "ALG047-V1",
+    "gereedschap_id": "ALG047",
+    "vraag": "Waarvoor gebruik je Bankschroef?",
+    "antwoord": "werkstukken vastzetten"
+  },
+  {
+    "id": "ALG047-V2",
+    "gereedschap_id": "ALG047",
+    "vraag": "Welke fout vermijd je bij Bankschroef?",
+    "antwoord": "Te hard klemmen"
+  },
+  {
+    "id": "ALG047-V3",
+    "gereedschap_id": "ALG047",
+    "vraag": "Welke veiligheidsregel geldt bij Bankschroef?",
+    "antwoord": "Houd vingers buiten de klemzone."
+  },
+  {
+    "id": "ALG048-V1",
+    "gereedschap_id": "ALG048",
+    "vraag": "Waarvoor gebruik je Lijmklem?",
+    "antwoord": "lijmverbindingen klemmen"
+  },
+  {
+    "id": "ALG048-V2",
+    "gereedschap_id": "ALG048",
+    "vraag": "Welke fout vermijd je bij Lijmklem?",
+    "antwoord": "Te hard klemmen"
+  },
+  {
+    "id": "ALG048-V3",
+    "gereedschap_id": "ALG048",
+    "vraag": "Welke veiligheidsregel geldt bij Lijmklem?",
+    "antwoord": "Houd vingers buiten de klemzone."
+  },
+  {
+    "id": "ALG049-V1",
+    "gereedschap_id": "ALG049",
+    "vraag": "Waarvoor gebruik je Snelspanklem?",
+    "antwoord": "werkstukken snel klemmen"
+  },
+  {
+    "id": "ALG049-V2",
+    "gereedschap_id": "ALG049",
+    "vraag": "Welke fout vermijd je bij Snelspanklem?",
+    "antwoord": "Te hard klemmen"
+  },
+  {
+    "id": "ALG049-V3",
+    "gereedschap_id": "ALG049",
+    "vraag": "Welke veiligheidsregel geldt bij Snelspanklem?",
+    "antwoord": "Houd vingers buiten de klemzone."
+  },
+  {
+    "id": "ALG050-V1",
+    "gereedschap_id": "ALG050",
+    "vraag": "Waarvoor gebruik je Veerklem?",
+    "antwoord": "lichte onderdelen klemmen"
+  },
+  {
+    "id": "ALG050-V2",
+    "gereedschap_id": "ALG050",
+    "vraag": "Welke fout vermijd je bij Veerklem?",
+    "antwoord": "Te hard klemmen"
+  },
+  {
+    "id": "ALG050-V3",
+    "gereedschap_id": "ALG050",
+    "vraag": "Welke veiligheidsregel geldt bij Veerklem?",
+    "antwoord": "Houd vingers buiten de klemzone."
+  },
+  {
+    "id": "ALG051-V1",
+    "gereedschap_id": "ALG051",
+    "vraag": "Waarvoor gebruik je Hoekklem?",
+    "antwoord": "onderdelen haaks klemmen"
+  },
+  {
+    "id": "ALG051-V2",
+    "gereedschap_id": "ALG051",
+    "vraag": "Welke fout vermijd je bij Hoekklem?",
+    "antwoord": "Te hard klemmen"
+  },
+  {
+    "id": "ALG051-V3",
+    "gereedschap_id": "ALG051",
+    "vraag": "Welke veiligheidsregel geldt bij Hoekklem?",
+    "antwoord": "Houd vingers buiten de klemzone."
+  },
+  {
+    "id": "ALG052-V1",
+    "gereedschap_id": "ALG052",
+    "vraag": "Waarvoor gebruik je Afbreekmes?",
+    "antwoord": "karton snijden"
+  },
+  {
+    "id": "ALG052-V2",
+    "gereedschap_id": "ALG052",
+    "vraag": "Welke fout vermijd je bij Afbreekmes?",
+    "antwoord": "Te dik of ongeschikt materiaal snijden"
+  },
+  {
+    "id": "ALG052-V3",
+    "gereedschap_id": "ALG052",
+    "vraag": "Welke veiligheidsregel geldt bij Afbreekmes?",
+    "antwoord": "Houd handen buiten de snijlijn."
+  },
+  {
+    "id": "ALG053-V1",
+    "gereedschap_id": "ALG053",
+    "vraag": "Waarvoor gebruik je Schaar?",
+    "antwoord": "papier knippen"
+  },
+  {
+    "id": "ALG053-V2",
+    "gereedschap_id": "ALG053",
+    "vraag": "Welke fout vermijd je bij Schaar?",
+    "antwoord": "Te dik of ongeschikt materiaal snijden"
+  },
+  {
+    "id": "ALG053-V3",
+    "gereedschap_id": "ALG053",
+    "vraag": "Welke veiligheidsregel geldt bij Schaar?",
+    "antwoord": "Houd handen buiten de snijlijn."
+  },
+  {
+    "id": "ALG054-V1",
+    "gereedschap_id": "ALG054",
+    "vraag": "Waarvoor gebruik je Schraper?",
+    "antwoord": "resten verwijderen"
+  },
+  {
+    "id": "ALG054-V2",
+    "gereedschap_id": "ALG054",
+    "vraag": "Welke fout vermijd je bij Schraper?",
+    "antwoord": "Te dik of ongeschikt materiaal snijden"
+  },
+  {
+    "id": "ALG054-V3",
+    "gereedschap_id": "ALG054",
+    "vraag": "Welke veiligheidsregel geldt bij Schraper?",
+    "antwoord": "Houd handen buiten de snijlijn."
+  },
+  {
+    "id": "MET001-V1",
+    "gereedschap_id": "MET001",
+    "vraag": "Waarvoor gebruik je Meetlint?",
+    "antwoord": "flexibele lengtes meten"
+  },
+  {
+    "id": "MET001-V2",
+    "gereedschap_id": "MET001",
+    "vraag": "Welke fout vermijd je bij Meetlint?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET001-V3",
+    "gereedschap_id": "MET001",
+    "vraag": "Welke veiligheidsregel geldt bij Meetlint?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET002-V1",
+    "gereedschap_id": "MET002",
+    "vraag": "Waarvoor gebruik je Stalen liniaal?",
+    "antwoord": "rechte afstanden meten"
+  },
+  {
+    "id": "MET002-V2",
+    "gereedschap_id": "MET002",
+    "vraag": "Welke fout vermijd je bij Stalen liniaal?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET002-V3",
+    "gereedschap_id": "MET002",
+    "vraag": "Welke veiligheidsregel geldt bij Stalen liniaal?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET003-V1",
+    "gereedschap_id": "MET003",
+    "vraag": "Waarvoor gebruik je Laserafstandsmeter?",
+    "antwoord": "afstand op afstand meten"
+  },
+  {
+    "id": "MET003-V2",
+    "gereedschap_id": "MET003",
+    "vraag": "Welke fout vermijd je bij Laserafstandsmeter?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET003-V3",
+    "gereedschap_id": "MET003",
+    "vraag": "Welke veiligheidsregel geldt bij Laserafstandsmeter?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET004-V1",
+    "gereedschap_id": "MET004",
+    "vraag": "Waarvoor gebruik je Analoge schuifmaat?",
+    "antwoord": "buitenmaat binnenmaat en diepte meten"
+  },
+  {
+    "id": "MET004-V2",
+    "gereedschap_id": "MET004",
+    "vraag": "Welke fout vermijd je bij Analoge schuifmaat?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET004-V3",
+    "gereedschap_id": "MET004",
+    "vraag": "Welke veiligheidsregel geldt bij Analoge schuifmaat?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET005-V1",
+    "gereedschap_id": "MET005",
+    "vraag": "Waarvoor gebruik je Digitale schuifmaat?",
+    "antwoord": "buitenmaat binnenmaat en diepte digitaal meten"
+  },
+  {
+    "id": "MET005-V2",
+    "gereedschap_id": "MET005",
+    "vraag": "Welke fout vermijd je bij Digitale schuifmaat?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET005-V3",
+    "gereedschap_id": "MET005",
+    "vraag": "Welke veiligheidsregel geldt bij Digitale schuifmaat?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET006-V1",
+    "gereedschap_id": "MET006",
+    "vraag": "Waarvoor gebruik je Micrometer?",
+    "antwoord": "kleine diktes nauwkeurig meten"
+  },
+  {
+    "id": "MET006-V2",
+    "gereedschap_id": "MET006",
+    "vraag": "Welke fout vermijd je bij Micrometer?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET006-V3",
+    "gereedschap_id": "MET006",
+    "vraag": "Welke veiligheidsregel geldt bij Micrometer?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET007-V1",
+    "gereedschap_id": "MET007",
+    "vraag": "Waarvoor gebruik je Voelermaat?",
+    "antwoord": "spleetbreedte meten"
+  },
+  {
+    "id": "MET007-V2",
+    "gereedschap_id": "MET007",
+    "vraag": "Welke fout vermijd je bij Voelermaat?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET007-V3",
+    "gereedschap_id": "MET007",
+    "vraag": "Welke veiligheidsregel geldt bij Voelermaat?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET008-V1",
+    "gereedschap_id": "MET008",
+    "vraag": "Waarvoor gebruik je Winkelhaak?",
+    "antwoord": "haakse hoeken controleren"
+  },
+  {
+    "id": "MET008-V2",
+    "gereedschap_id": "MET008",
+    "vraag": "Welke fout vermijd je bij Winkelhaak?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET008-V3",
+    "gereedschap_id": "MET008",
+    "vraag": "Welke veiligheidsregel geldt bij Winkelhaak?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET009-V1",
+    "gereedschap_id": "MET009",
+    "vraag": "Waarvoor gebruik je Zwaaihaak?",
+    "antwoord": "hoeken overnemen"
+  },
+  {
+    "id": "MET009-V2",
+    "gereedschap_id": "MET009",
+    "vraag": "Welke fout vermijd je bij Zwaaihaak?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET009-V3",
+    "gereedschap_id": "MET009",
+    "vraag": "Welke veiligheidsregel geldt bij Zwaaihaak?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET010-V1",
+    "gereedschap_id": "MET010",
+    "vraag": "Waarvoor gebruik je Gradenboog?",
+    "antwoord": "hoeken meten"
+  },
+  {
+    "id": "MET010-V2",
+    "gereedschap_id": "MET010",
+    "vraag": "Welke fout vermijd je bij Gradenboog?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET010-V3",
+    "gereedschap_id": "MET010",
+    "vraag": "Welke veiligheidsregel geldt bij Gradenboog?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET011-V1",
+    "gereedschap_id": "MET011",
+    "vraag": "Waarvoor gebruik je Digitale hoekmeter?",
+    "antwoord": "hoeken digitaal meten"
+  },
+  {
+    "id": "MET011-V2",
+    "gereedschap_id": "MET011",
+    "vraag": "Welke fout vermijd je bij Digitale hoekmeter?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET011-V3",
+    "gereedschap_id": "MET011",
+    "vraag": "Welke veiligheidsregel geldt bij Digitale hoekmeter?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET012-V1",
+    "gereedschap_id": "MET012",
+    "vraag": "Waarvoor gebruik je Laserwaterpas?",
+    "antwoord": "referentielijnen projecteren"
+  },
+  {
+    "id": "MET012-V2",
+    "gereedschap_id": "MET012",
+    "vraag": "Welke fout vermijd je bij Laserwaterpas?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET012-V3",
+    "gereedschap_id": "MET012",
+    "vraag": "Welke veiligheidsregel geldt bij Laserwaterpas?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET013-V1",
+    "gereedschap_id": "MET013",
+    "vraag": "Waarvoor gebruik je Schietlood?",
+    "antwoord": "verticale richting bepalen"
+  },
+  {
+    "id": "MET013-V2",
+    "gereedschap_id": "MET013",
+    "vraag": "Welke fout vermijd je bij Schietlood?",
+    "antwoord": "Scheef meten"
+  },
+  {
+    "id": "MET013-V3",
+    "gereedschap_id": "MET013",
+    "vraag": "Welke veiligheidsregel geldt bij Schietlood?",
+    "antwoord": "Meet niet aan bewegende machinedelen."
+  },
+  {
+    "id": "MET014-V1",
+    "gereedschap_id": "MET014",
+    "vraag": "Waarvoor gebruik je Timmermanspotlood?",
+    "antwoord": "zaaglijnen tekenen"
+  },
+  {
+    "id": "MET014-V2",
+    "gereedschap_id": "MET014",
+    "vraag": "Welke fout vermijd je bij Timmermanspotlood?",
+    "antwoord": "Zonder referentie aftekenen"
+  },
+  {
+    "id": "MET014-V3",
+    "gereedschap_id": "MET014",
+    "vraag": "Welke veiligheidsregel geldt bij Timmermanspotlood?",
+    "antwoord": "Houd scherpe punten van het lichaam af."
+  },
+  {
+    "id": "MET015-V1",
+    "gereedschap_id": "MET015",
+    "vraag": "Waarvoor gebruik je Kraspen?",
+    "antwoord": "metaal markeren"
+  },
+  {
+    "id": "MET015-V2",
+    "gereedschap_id": "MET015",
+    "vraag": "Welke fout vermijd je bij Kraspen?",
+    "antwoord": "Zonder referentie aftekenen"
+  },
+  {
+    "id": "MET015-V3",
+    "gereedschap_id": "MET015",
+    "vraag": "Welke veiligheidsregel geldt bij Kraspen?",
+    "antwoord": "Houd scherpe punten van het lichaam af."
+  },
+  {
+    "id": "MET016-V1",
+    "gereedschap_id": "MET016",
+    "vraag": "Waarvoor gebruik je Slaglijnmolen?",
+    "antwoord": "lange rechte lijnen markeren"
+  },
+  {
+    "id": "MET016-V2",
+    "gereedschap_id": "MET016",
+    "vraag": "Welke fout vermijd je bij Slaglijnmolen?",
+    "antwoord": "Zonder referentie aftekenen"
+  },
+  {
+    "id": "MET016-V3",
+    "gereedschap_id": "MET016",
+    "vraag": "Welke veiligheidsregel geldt bij Slaglijnmolen?",
+    "antwoord": "Houd scherpe punten van het lichaam af."
+  },
+  {
+    "id": "MET017-V1",
+    "gereedschap_id": "MET017",
+    "vraag": "Waarvoor gebruik je Passer?",
+    "antwoord": "cirkels tekenen"
+  },
+  {
+    "id": "MET017-V2",
+    "gereedschap_id": "MET017",
+    "vraag": "Welke fout vermijd je bij Passer?",
+    "antwoord": "Zonder referentie aftekenen"
+  },
+  {
+    "id": "MET017-V3",
+    "gereedschap_id": "MET017",
+    "vraag": "Welke veiligheidsregel geldt bij Passer?",
+    "antwoord": "Houd scherpe punten van het lichaam af."
+  },
+  {
+    "id": "MET018-V1",
+    "gereedschap_id": "MET018",
+    "vraag": "Waarvoor gebruik je Kruishout?",
+    "antwoord": "parallelle lijnen op hout markeren"
+  },
+  {
+    "id": "MET018-V2",
+    "gereedschap_id": "MET018",
+    "vraag": "Welke fout vermijd je bij Kruishout?",
+    "antwoord": "Zonder referentie aftekenen"
+  },
+  {
+    "id": "MET018-V3",
+    "gereedschap_id": "MET018",
+    "vraag": "Welke veiligheidsregel geldt bij Kruishout?",
+    "antwoord": "Houd scherpe punten van het lichaam af."
+  },
+  {
+    "id": "ELM001-V1",
+    "gereedschap_id": "ELM001",
+    "vraag": "Waarvoor gebruik je Klopboormachine?",
+    "antwoord": "gaten in metselwerk boren"
+  },
+  {
+    "id": "ELM001-V2",
+    "gereedschap_id": "ELM001",
+    "vraag": "Welke fout vermijd je bij Klopboormachine?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM001-V3",
+    "gereedschap_id": "ELM001",
+    "vraag": "Welke veiligheidsregel geldt bij Klopboormachine?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM002-V1",
+    "gereedschap_id": "ELM002",
+    "vraag": "Waarvoor gebruik je Boorhamer?",
+    "antwoord": "gaten in beton boren"
+  },
+  {
+    "id": "ELM002-V2",
+    "gereedschap_id": "ELM002",
+    "vraag": "Welke fout vermijd je bij Boorhamer?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM002-V3",
+    "gereedschap_id": "ELM002",
+    "vraag": "Welke veiligheidsregel geldt bij Boorhamer?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM003-V1",
+    "gereedschap_id": "ELM003",
+    "vraag": "Waarvoor gebruik je Kolomboormachine?",
+    "antwoord": "geleid recht boren"
+  },
+  {
+    "id": "ELM003-V2",
+    "gereedschap_id": "ELM003",
+    "vraag": "Welke fout vermijd je bij Kolomboormachine?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM003-V3",
+    "gereedschap_id": "ELM003",
+    "vraag": "Welke veiligheidsregel geldt bij Kolomboormachine?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM004-V1",
+    "gereedschap_id": "ELM004",
+    "vraag": "Waarvoor gebruik je Accuschroevendraaier?",
+    "antwoord": "schroeven indraaien"
+  },
+  {
+    "id": "ELM004-V2",
+    "gereedschap_id": "ELM004",
+    "vraag": "Welke fout vermijd je bij Accuschroevendraaier?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM004-V3",
+    "gereedschap_id": "ELM004",
+    "vraag": "Welke veiligheidsregel geldt bij Accuschroevendraaier?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM005-V1",
+    "gereedschap_id": "ELM005",
+    "vraag": "Waarvoor gebruik je Elektrische slagschroevendraaier?",
+    "antwoord": "schroeven met slagwerking draaien"
+  },
+  {
+    "id": "ELM005-V2",
+    "gereedschap_id": "ELM005",
+    "vraag": "Welke fout vermijd je bij Elektrische slagschroevendraaier?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM005-V3",
+    "gereedschap_id": "ELM005",
+    "vraag": "Welke veiligheidsregel geldt bij Elektrische slagschroevendraaier?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM006-V1",
+    "gereedschap_id": "ELM006",
+    "vraag": "Waarvoor gebruik je Slagmoersleutel?",
+    "antwoord": "moeren met slagwerking draaien"
+  },
+  {
+    "id": "ELM006-V2",
+    "gereedschap_id": "ELM006",
+    "vraag": "Welke fout vermijd je bij Slagmoersleutel?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM006-V3",
+    "gereedschap_id": "ELM006",
+    "vraag": "Welke veiligheidsregel geldt bij Slagmoersleutel?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM007-V1",
+    "gereedschap_id": "ELM007",
+    "vraag": "Waarvoor gebruik je Decoupeerzaag?",
+    "antwoord": "gebogen lijnen zagen"
+  },
+  {
+    "id": "ELM007-V2",
+    "gereedschap_id": "ELM007",
+    "vraag": "Welke fout vermijd je bij Decoupeerzaag?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM007-V3",
+    "gereedschap_id": "ELM007",
+    "vraag": "Welke veiligheidsregel geldt bij Decoupeerzaag?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM008-V1",
+    "gereedschap_id": "ELM008",
+    "vraag": "Waarvoor gebruik je Cirkelzaag?",
+    "antwoord": "rechte zaagsneden maken"
+  },
+  {
+    "id": "ELM008-V2",
+    "gereedschap_id": "ELM008",
+    "vraag": "Welke fout vermijd je bij Cirkelzaag?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM008-V3",
+    "gereedschap_id": "ELM008",
+    "vraag": "Welke veiligheidsregel geldt bij Cirkelzaag?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM009-V1",
+    "gereedschap_id": "ELM009",
+    "vraag": "Waarvoor gebruik je Reciprozaag?",
+    "antwoord": "grof zaagwerk uitvoeren"
+  },
+  {
+    "id": "ELM009-V2",
+    "gereedschap_id": "ELM009",
+    "vraag": "Welke fout vermijd je bij Reciprozaag?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM009-V3",
+    "gereedschap_id": "ELM009",
+    "vraag": "Welke veiligheidsregel geldt bij Reciprozaag?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM010-V1",
+    "gereedschap_id": "ELM010",
+    "vraag": "Waarvoor gebruik je Afkortzaag?",
+    "antwoord": "latten afkorten"
+  },
+  {
+    "id": "ELM010-V2",
+    "gereedschap_id": "ELM010",
+    "vraag": "Welke fout vermijd je bij Afkortzaag?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM010-V3",
+    "gereedschap_id": "ELM010",
+    "vraag": "Welke veiligheidsregel geldt bij Afkortzaag?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM011-V1",
+    "gereedschap_id": "ELM011",
+    "vraag": "Waarvoor gebruik je Tafelzaag?",
+    "antwoord": "platen en hout schulpen"
+  },
+  {
+    "id": "ELM011-V2",
+    "gereedschap_id": "ELM011",
+    "vraag": "Welke fout vermijd je bij Tafelzaag?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM011-V3",
+    "gereedschap_id": "ELM011",
+    "vraag": "Welke veiligheidsregel geldt bij Tafelzaag?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM012-V1",
+    "gereedschap_id": "ELM012",
+    "vraag": "Waarvoor gebruik je Invalzaag?",
+    "antwoord": "zaagsneden midden in platen starten"
+  },
+  {
+    "id": "ELM012-V2",
+    "gereedschap_id": "ELM012",
+    "vraag": "Welke fout vermijd je bij Invalzaag?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM012-V3",
+    "gereedschap_id": "ELM012",
+    "vraag": "Welke veiligheidsregel geldt bij Invalzaag?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM013-V1",
+    "gereedschap_id": "ELM013",
+    "vraag": "Waarvoor gebruik je Vlakschuurmachine?",
+    "antwoord": "vlakke oppervlakken schuren"
+  },
+  {
+    "id": "ELM013-V2",
+    "gereedschap_id": "ELM013",
+    "vraag": "Welke fout vermijd je bij Vlakschuurmachine?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM013-V3",
+    "gereedschap_id": "ELM013",
+    "vraag": "Welke veiligheidsregel geldt bij Vlakschuurmachine?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM014-V1",
+    "gereedschap_id": "ELM014",
+    "vraag": "Waarvoor gebruik je Bandschuurmachine?",
+    "antwoord": "veel materiaal afschuren"
+  },
+  {
+    "id": "ELM014-V2",
+    "gereedschap_id": "ELM014",
+    "vraag": "Welke fout vermijd je bij Bandschuurmachine?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM014-V3",
+    "gereedschap_id": "ELM014",
+    "vraag": "Welke veiligheidsregel geldt bij Bandschuurmachine?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM015-V1",
+    "gereedschap_id": "ELM015",
+    "vraag": "Waarvoor gebruik je Excentrische schuurmachine?",
+    "antwoord": "oppervlakken fijn schuren"
+  },
+  {
+    "id": "ELM015-V2",
+    "gereedschap_id": "ELM015",
+    "vraag": "Welke fout vermijd je bij Excentrische schuurmachine?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM015-V3",
+    "gereedschap_id": "ELM015",
+    "vraag": "Welke veiligheidsregel geldt bij Excentrische schuurmachine?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM016-V1",
+    "gereedschap_id": "ELM016",
+    "vraag": "Waarvoor gebruik je Deltaschuurmachine?",
+    "antwoord": "hoeken schuren"
+  },
+  {
+    "id": "ELM016-V2",
+    "gereedschap_id": "ELM016",
+    "vraag": "Welke fout vermijd je bij Deltaschuurmachine?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM016-V3",
+    "gereedschap_id": "ELM016",
+    "vraag": "Welke veiligheidsregel geldt bij Deltaschuurmachine?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM017-V1",
+    "gereedschap_id": "ELM017",
+    "vraag": "Waarvoor gebruik je Haakse slijper?",
+    "antwoord": "geschikt metaal slijpen"
+  },
+  {
+    "id": "ELM017-V2",
+    "gereedschap_id": "ELM017",
+    "vraag": "Welke fout vermijd je bij Haakse slijper?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM017-V3",
+    "gereedschap_id": "ELM017",
+    "vraag": "Welke veiligheidsregel geldt bij Haakse slijper?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM018-V1",
+    "gereedschap_id": "ELM018",
+    "vraag": "Waarvoor gebruik je Multitool?",
+    "antwoord": "plaatselijk zagen en schuren"
+  },
+  {
+    "id": "ELM018-V2",
+    "gereedschap_id": "ELM018",
+    "vraag": "Welke fout vermijd je bij Multitool?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM018-V3",
+    "gereedschap_id": "ELM018",
+    "vraag": "Welke veiligheidsregel geldt bij Multitool?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM019-V1",
+    "gereedschap_id": "ELM019",
+    "vraag": "Waarvoor gebruik je Bovenfrees?",
+    "antwoord": "groeven in hout frezen"
+  },
+  {
+    "id": "ELM019-V2",
+    "gereedschap_id": "ELM019",
+    "vraag": "Welke fout vermijd je bij Bovenfrees?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM019-V3",
+    "gereedschap_id": "ELM019",
+    "vraag": "Welke veiligheidsregel geldt bij Bovenfrees?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM020-V1",
+    "gereedschap_id": "ELM020",
+    "vraag": "Waarvoor gebruik je Elektrische schaaf?",
+    "antwoord": "hout vlak schaven"
+  },
+  {
+    "id": "ELM020-V2",
+    "gereedschap_id": "ELM020",
+    "vraag": "Welke fout vermijd je bij Elektrische schaaf?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM020-V3",
+    "gereedschap_id": "ELM020",
+    "vraag": "Welke veiligheidsregel geldt bij Elektrische schaaf?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM021-V1",
+    "gereedschap_id": "ELM021",
+    "vraag": "Waarvoor gebruik je Heteluchtpistool?",
+    "antwoord": "geschikte materialen verwarmen"
+  },
+  {
+    "id": "ELM021-V2",
+    "gereedschap_id": "ELM021",
+    "vraag": "Welke fout vermijd je bij Heteluchtpistool?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM021-V3",
+    "gereedschap_id": "ELM021",
+    "vraag": "Welke veiligheidsregel geldt bij Heteluchtpistool?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM022-V1",
+    "gereedschap_id": "ELM022",
+    "vraag": "Waarvoor gebruik je Minitool?",
+    "antwoord": "kleine onderdelen bewerken"
+  },
+  {
+    "id": "ELM022-V2",
+    "gereedschap_id": "ELM022",
+    "vraag": "Welke fout vermijd je bij Minitool?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM022-V3",
+    "gereedschap_id": "ELM022",
+    "vraag": "Welke veiligheidsregel geldt bij Minitool?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELM023-V1",
+    "gereedschap_id": "ELM023",
+    "vraag": "Waarvoor gebruik je Lijmpistool?",
+    "antwoord": "smeltlijm aanbrengen"
+  },
+  {
+    "id": "ELM023-V2",
+    "gereedschap_id": "ELM023",
+    "vraag": "Welke fout vermijd je bij Lijmpistool?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "ELM023-V3",
+    "gereedschap_id": "ELM023",
+    "vraag": "Welke veiligheidsregel geldt bij Lijmpistool?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "BOR001-V1",
+    "gereedschap_id": "BOR001",
+    "vraag": "Waarvoor gebruik je Houtboor?",
+    "antwoord": "gaten in hout boren"
+  },
+  {
+    "id": "BOR001-V2",
+    "gereedschap_id": "BOR001",
+    "vraag": "Welke fout vermijd je bij Houtboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR001-V3",
+    "gereedschap_id": "BOR001",
+    "vraag": "Welke veiligheidsregel geldt bij Houtboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR002-V1",
+    "gereedschap_id": "BOR002",
+    "vraag": "Waarvoor gebruik je Metaalboor?",
+    "antwoord": "gaten in metaal boren"
+  },
+  {
+    "id": "BOR002-V2",
+    "gereedschap_id": "BOR002",
+    "vraag": "Welke fout vermijd je bij Metaalboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR002-V3",
+    "gereedschap_id": "BOR002",
+    "vraag": "Welke veiligheidsregel geldt bij Metaalboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR003-V1",
+    "gereedschap_id": "BOR003",
+    "vraag": "Waarvoor gebruik je Steenboor?",
+    "antwoord": "gaten in metselwerk boren"
+  },
+  {
+    "id": "BOR003-V2",
+    "gereedschap_id": "BOR003",
+    "vraag": "Welke fout vermijd je bij Steenboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR003-V3",
+    "gereedschap_id": "BOR003",
+    "vraag": "Welke veiligheidsregel geldt bij Steenboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR004-V1",
+    "gereedschap_id": "BOR004",
+    "vraag": "Waarvoor gebruik je Betonboor?",
+    "antwoord": "gaten in beton boren"
+  },
+  {
+    "id": "BOR004-V2",
+    "gereedschap_id": "BOR004",
+    "vraag": "Welke fout vermijd je bij Betonboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR004-V3",
+    "gereedschap_id": "BOR004",
+    "vraag": "Welke veiligheidsregel geldt bij Betonboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR005-V1",
+    "gereedschap_id": "BOR005",
+    "vraag": "Waarvoor gebruik je Glasboor?",
+    "antwoord": "gaten in geschikt glas boren"
+  },
+  {
+    "id": "BOR005-V2",
+    "gereedschap_id": "BOR005",
+    "vraag": "Welke fout vermijd je bij Glasboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR005-V3",
+    "gereedschap_id": "BOR005",
+    "vraag": "Welke veiligheidsregel geldt bij Glasboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR006-V1",
+    "gereedschap_id": "BOR006",
+    "vraag": "Waarvoor gebruik je Tegelboor?",
+    "antwoord": "gaten in tegels boren"
+  },
+  {
+    "id": "BOR006-V2",
+    "gereedschap_id": "BOR006",
+    "vraag": "Welke fout vermijd je bij Tegelboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR006-V3",
+    "gereedschap_id": "BOR006",
+    "vraag": "Welke veiligheidsregel geldt bij Tegelboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR007-V1",
+    "gereedschap_id": "BOR007",
+    "vraag": "Waarvoor gebruik je Speedboor?",
+    "antwoord": "grote gaten in hout boren"
+  },
+  {
+    "id": "BOR007-V2",
+    "gereedschap_id": "BOR007",
+    "vraag": "Welke fout vermijd je bij Speedboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR007-V3",
+    "gereedschap_id": "BOR007",
+    "vraag": "Welke veiligheidsregel geldt bij Speedboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR008-V1",
+    "gereedschap_id": "BOR008",
+    "vraag": "Waarvoor gebruik je Slangenboor?",
+    "antwoord": "diepe gaten in hout boren"
+  },
+  {
+    "id": "BOR008-V2",
+    "gereedschap_id": "BOR008",
+    "vraag": "Welke fout vermijd je bij Slangenboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR008-V3",
+    "gereedschap_id": "BOR008",
+    "vraag": "Welke veiligheidsregel geldt bij Slangenboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR009-V1",
+    "gereedschap_id": "BOR009",
+    "vraag": "Waarvoor gebruik je Forstnerboor?",
+    "antwoord": "vlakke blinde gaten in hout boren"
+  },
+  {
+    "id": "BOR009-V2",
+    "gereedschap_id": "BOR009",
+    "vraag": "Welke fout vermijd je bij Forstnerboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR009-V3",
+    "gereedschap_id": "BOR009",
+    "vraag": "Welke veiligheidsregel geldt bij Forstnerboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR010-V1",
+    "gereedschap_id": "BOR010",
+    "vraag": "Waarvoor gebruik je Stappenboor?",
+    "antwoord": "gaten in dun plaatmateriaal vergroten"
+  },
+  {
+    "id": "BOR010-V2",
+    "gereedschap_id": "BOR010",
+    "vraag": "Welke fout vermijd je bij Stappenboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR010-V3",
+    "gereedschap_id": "BOR010",
+    "vraag": "Welke veiligheidsregel geldt bij Stappenboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR011-V1",
+    "gereedschap_id": "BOR011",
+    "vraag": "Waarvoor gebruik je Verzinkboor?",
+    "antwoord": "ruimte voor verzonken schroefkop maken"
+  },
+  {
+    "id": "BOR011-V2",
+    "gereedschap_id": "BOR011",
+    "vraag": "Welke fout vermijd je bij Verzinkboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR011-V3",
+    "gereedschap_id": "BOR011",
+    "vraag": "Welke veiligheidsregel geldt bij Verzinkboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR012-V1",
+    "gereedschap_id": "BOR012",
+    "vraag": "Waarvoor gebruik je Centreerboor?",
+    "antwoord": "boorstart centreren"
+  },
+  {
+    "id": "BOR012-V2",
+    "gereedschap_id": "BOR012",
+    "vraag": "Welke fout vermijd je bij Centreerboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR012-V3",
+    "gereedschap_id": "BOR012",
+    "vraag": "Welke veiligheidsregel geldt bij Centreerboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR013-V1",
+    "gereedschap_id": "BOR013",
+    "vraag": "Waarvoor gebruik je Zevengatenzaag?",
+    "antwoord": "grote ronde gaten in geschikt plaatmateriaal zagen"
+  },
+  {
+    "id": "BOR013-V2",
+    "gereedschap_id": "BOR013",
+    "vraag": "Welke fout vermijd je bij Zevengatenzaag?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR013-V3",
+    "gereedschap_id": "BOR013",
+    "vraag": "Welke veiligheidsregel geldt bij Zevengatenzaag?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR014-V1",
+    "gereedschap_id": "BOR014",
+    "vraag": "Waarvoor gebruik je Gatenzaag?",
+    "antwoord": "ronde gaten zagen"
+  },
+  {
+    "id": "BOR014-V2",
+    "gereedschap_id": "BOR014",
+    "vraag": "Welke fout vermijd je bij Gatenzaag?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR014-V3",
+    "gereedschap_id": "BOR014",
+    "vraag": "Welke veiligheidsregel geldt bij Gatenzaag?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR015-V1",
+    "gereedschap_id": "BOR015",
+    "vraag": "Waarvoor gebruik je Dozenboor?",
+    "antwoord": "uitsparingen voor installatiedozen maken"
+  },
+  {
+    "id": "BOR015-V2",
+    "gereedschap_id": "BOR015",
+    "vraag": "Welke fout vermijd je bij Dozenboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR015-V3",
+    "gereedschap_id": "BOR015",
+    "vraag": "Welke veiligheidsregel geldt bij Dozenboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR016-V1",
+    "gereedschap_id": "BOR016",
+    "vraag": "Waarvoor gebruik je Diamantboor?",
+    "antwoord": "geschikt hard materiaal boren"
+  },
+  {
+    "id": "BOR016-V2",
+    "gereedschap_id": "BOR016",
+    "vraag": "Welke fout vermijd je bij Diamantboor?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR016-V3",
+    "gereedschap_id": "BOR016",
+    "vraag": "Welke veiligheidsregel geldt bij Diamantboor?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR017-V1",
+    "gereedschap_id": "BOR017",
+    "vraag": "Waarvoor gebruik je Platte bit?",
+    "antwoord": "sleufschroeven draaien"
+  },
+  {
+    "id": "BOR017-V2",
+    "gereedschap_id": "BOR017",
+    "vraag": "Welke fout vermijd je bij Platte bit?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "BOR017-V3",
+    "gereedschap_id": "BOR017",
+    "vraag": "Welke veiligheidsregel geldt bij Platte bit?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "BOR018-V1",
+    "gereedschap_id": "BOR018",
+    "vraag": "Waarvoor gebruik je Phillips-bit?",
+    "antwoord": "PH-schroeven draaien"
+  },
+  {
+    "id": "BOR018-V2",
+    "gereedschap_id": "BOR018",
+    "vraag": "Welke fout vermijd je bij Phillips-bit?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "BOR018-V3",
+    "gereedschap_id": "BOR018",
+    "vraag": "Welke veiligheidsregel geldt bij Phillips-bit?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "BOR019-V1",
+    "gereedschap_id": "BOR019",
+    "vraag": "Waarvoor gebruik je Pozidriv-bit?",
+    "antwoord": "PZ-schroeven draaien"
+  },
+  {
+    "id": "BOR019-V2",
+    "gereedschap_id": "BOR019",
+    "vraag": "Welke fout vermijd je bij Pozidriv-bit?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "BOR019-V3",
+    "gereedschap_id": "BOR019",
+    "vraag": "Welke veiligheidsregel geldt bij Pozidriv-bit?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "BOR020-V1",
+    "gereedschap_id": "BOR020",
+    "vraag": "Waarvoor gebruik je Torx-bit?",
+    "antwoord": "Torxschroeven draaien"
+  },
+  {
+    "id": "BOR020-V2",
+    "gereedschap_id": "BOR020",
+    "vraag": "Welke fout vermijd je bij Torx-bit?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "BOR020-V3",
+    "gereedschap_id": "BOR020",
+    "vraag": "Welke veiligheidsregel geldt bij Torx-bit?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "BOR021-V1",
+    "gereedschap_id": "BOR021",
+    "vraag": "Waarvoor gebruik je Inbusbit?",
+    "antwoord": "binnensechskantschroeven draaien"
+  },
+  {
+    "id": "BOR021-V2",
+    "gereedschap_id": "BOR021",
+    "vraag": "Welke fout vermijd je bij Inbusbit?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "BOR021-V3",
+    "gereedschap_id": "BOR021",
+    "vraag": "Welke veiligheidsregel geldt bij Inbusbit?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "BOR022-V1",
+    "gereedschap_id": "BOR022",
+    "vraag": "Waarvoor gebruik je Veiligheidstorxbit?",
+    "antwoord": "Torxschroeven met middenpen draaien"
+  },
+  {
+    "id": "BOR022-V2",
+    "gereedschap_id": "BOR022",
+    "vraag": "Welke fout vermijd je bij Veiligheidstorxbit?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "BOR022-V3",
+    "gereedschap_id": "BOR022",
+    "vraag": "Welke veiligheidsregel geldt bij Veiligheidstorxbit?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "BOR023-V1",
+    "gereedschap_id": "BOR023",
+    "vraag": "Waarvoor gebruik je Bithouder?",
+    "antwoord": "bits vasthouden"
+  },
+  {
+    "id": "BOR023-V2",
+    "gereedschap_id": "BOR023",
+    "vraag": "Welke fout vermijd je bij Bithouder?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "BOR023-V3",
+    "gereedschap_id": "BOR023",
+    "vraag": "Welke veiligheidsregel geldt bij Bithouder?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "BOR024-V1",
+    "gereedschap_id": "BOR024",
+    "vraag": "Waarvoor gebruik je Magnetische bithouder?",
+    "antwoord": "bits magnetisch vasthouden"
+  },
+  {
+    "id": "BOR024-V2",
+    "gereedschap_id": "BOR024",
+    "vraag": "Welke fout vermijd je bij Magnetische bithouder?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "BOR024-V3",
+    "gereedschap_id": "BOR024",
+    "vraag": "Welke veiligheidsregel geldt bij Magnetische bithouder?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "BOR025-V1",
+    "gereedschap_id": "BOR025",
+    "vraag": "Waarvoor gebruik je Bitverlenger?",
+    "antwoord": "diepliggende schroeven bereiken"
+  },
+  {
+    "id": "BOR025-V2",
+    "gereedschap_id": "BOR025",
+    "vraag": "Welke fout vermijd je bij Bitverlenger?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "BOR025-V3",
+    "gereedschap_id": "BOR025",
+    "vraag": "Welke veiligheidsregel geldt bij Bitverlenger?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "BOR026-V1",
+    "gereedschap_id": "BOR026",
+    "vraag": "Waarvoor gebruik je Hoekadapter?",
+    "antwoord": "schroeven in beperkte ruimte bereiken"
+  },
+  {
+    "id": "BOR026-V2",
+    "gereedschap_id": "BOR026",
+    "vraag": "Welke fout vermijd je bij Hoekadapter?",
+    "antwoord": "Een verkeerd schroefprofiel kiezen"
+  },
+  {
+    "id": "BOR026-V3",
+    "gereedschap_id": "BOR026",
+    "vraag": "Welke veiligheidsregel geldt bij Hoekadapter?",
+    "antwoord": "Gebruik geen beschadigde punt."
+  },
+  {
+    "id": "BOR027-V1",
+    "gereedschap_id": "BOR027",
+    "vraag": "Waarvoor gebruik je Diepteaanslag?",
+    "antwoord": "boordiepte begrenzen"
+  },
+  {
+    "id": "BOR027-V2",
+    "gereedschap_id": "BOR027",
+    "vraag": "Welke fout vermijd je bij Diepteaanslag?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR027-V3",
+    "gereedschap_id": "BOR027",
+    "vraag": "Welke veiligheidsregel geldt bij Diepteaanslag?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "BOR028-V1",
+    "gereedschap_id": "BOR028",
+    "vraag": "Waarvoor gebruik je Boorhouder?",
+    "antwoord": "geschikte boor vasthouden"
+  },
+  {
+    "id": "BOR028-V2",
+    "gereedschap_id": "BOR028",
+    "vraag": "Welke fout vermijd je bij Boorhouder?",
+    "antwoord": "Een ongeschikt hulpstuk monteren"
+  },
+  {
+    "id": "BOR028-V3",
+    "gereedschap_id": "BOR028",
+    "vraag": "Welke veiligheidsregel geldt bij Boorhouder?",
+    "antwoord": "Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen."
+  },
+  {
+    "id": "HOU001-V1",
+    "gereedschap_id": "HOU001",
+    "vraag": "Waarvoor gebruik je Kapzaag?",
+    "antwoord": "nauwkeurige rechte sneden zagen"
+  },
+  {
+    "id": "HOU001-V2",
+    "gereedschap_id": "HOU001",
+    "vraag": "Welke fout vermijd je bij Kapzaag?",
+    "antwoord": "Een los werkstuk zagen"
+  },
+  {
+    "id": "HOU001-V3",
+    "gereedschap_id": "HOU001",
+    "vraag": "Welke veiligheidsregel geldt bij Kapzaag?",
+    "antwoord": "Draag oogbescherming en houd handen buiten de zaaglijn."
+  },
+  {
+    "id": "HOU002-V1",
+    "gereedschap_id": "HOU002",
+    "vraag": "Waarvoor gebruik je Figuurzaag?",
+    "antwoord": "fijne vormen zagen"
+  },
+  {
+    "id": "HOU002-V2",
+    "gereedschap_id": "HOU002",
+    "vraag": "Welke fout vermijd je bij Figuurzaag?",
+    "antwoord": "Een los werkstuk zagen"
+  },
+  {
+    "id": "HOU002-V3",
+    "gereedschap_id": "HOU002",
+    "vraag": "Welke veiligheidsregel geldt bij Figuurzaag?",
+    "antwoord": "Draag oogbescherming en houd handen buiten de zaaglijn."
+  },
+  {
+    "id": "HOU003-V1",
+    "gereedschap_id": "HOU003",
+    "vraag": "Waarvoor gebruik je Verstekzaag?",
+    "antwoord": "hoeken zagen"
+  },
+  {
+    "id": "HOU003-V2",
+    "gereedschap_id": "HOU003",
+    "vraag": "Welke fout vermijd je bij Verstekzaag?",
+    "antwoord": "Een los werkstuk zagen"
+  },
+  {
+    "id": "HOU003-V3",
+    "gereedschap_id": "HOU003",
+    "vraag": "Welke veiligheidsregel geldt bij Verstekzaag?",
+    "antwoord": "Draag oogbescherming en houd handen buiten de zaaglijn."
+  },
+  {
+    "id": "HOU004-V1",
+    "gereedschap_id": "HOU004",
+    "vraag": "Waarvoor gebruik je Schrobzaag?",
+    "antwoord": "openingen in hout zagen"
+  },
+  {
+    "id": "HOU004-V2",
+    "gereedschap_id": "HOU004",
+    "vraag": "Welke fout vermijd je bij Schrobzaag?",
+    "antwoord": "Een los werkstuk zagen"
+  },
+  {
+    "id": "HOU004-V3",
+    "gereedschap_id": "HOU004",
+    "vraag": "Welke veiligheidsregel geldt bij Schrobzaag?",
+    "antwoord": "Draag oogbescherming en houd handen buiten de zaaglijn."
+  },
+  {
+    "id": "HOU005-V1",
+    "gereedschap_id": "HOU005",
+    "vraag": "Waarvoor gebruik je Houtbeitel?",
+    "antwoord": "hout plaatselijk wegnemen"
+  },
+  {
+    "id": "HOU005-V2",
+    "gereedschap_id": "HOU005",
+    "vraag": "Welke fout vermijd je bij Houtbeitel?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "HOU005-V3",
+    "gereedschap_id": "HOU005",
+    "vraag": "Welke veiligheidsregel geldt bij Houtbeitel?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "HOU006-V1",
+    "gereedschap_id": "HOU006",
+    "vraag": "Waarvoor gebruik je Guts?",
+    "antwoord": "holle vormen steken"
+  },
+  {
+    "id": "HOU006-V2",
+    "gereedschap_id": "HOU006",
+    "vraag": "Welke fout vermijd je bij Guts?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "HOU006-V3",
+    "gereedschap_id": "HOU006",
+    "vraag": "Welke veiligheidsregel geldt bij Guts?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "HOU007-V1",
+    "gereedschap_id": "HOU007",
+    "vraag": "Waarvoor gebruik je Handschaaf?",
+    "antwoord": "hout vlak maken"
+  },
+  {
+    "id": "HOU007-V2",
+    "gereedschap_id": "HOU007",
+    "vraag": "Welke fout vermijd je bij Handschaaf?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "HOU007-V3",
+    "gereedschap_id": "HOU007",
+    "vraag": "Welke veiligheidsregel geldt bij Handschaaf?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "HOU008-V1",
+    "gereedschap_id": "HOU008",
+    "vraag": "Waarvoor gebruik je Blokschaaf?",
+    "antwoord": "kleine kanten schaven"
+  },
+  {
+    "id": "HOU008-V2",
+    "gereedschap_id": "HOU008",
+    "vraag": "Welke fout vermijd je bij Blokschaaf?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "HOU008-V3",
+    "gereedschap_id": "HOU008",
+    "vraag": "Welke veiligheidsregel geldt bij Blokschaaf?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "HOU009-V1",
+    "gereedschap_id": "HOU009",
+    "vraag": "Waarvoor gebruik je Rasp?",
+    "antwoord": "hout grof vormen"
+  },
+  {
+    "id": "HOU009-V2",
+    "gereedschap_id": "HOU009",
+    "vraag": "Welke fout vermijd je bij Rasp?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "HOU009-V3",
+    "gereedschap_id": "HOU009",
+    "vraag": "Welke veiligheidsregel geldt bij Rasp?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "HOU010-V1",
+    "gereedschap_id": "HOU010",
+    "vraag": "Waarvoor gebruik je Houtvijl?",
+    "antwoord": "hout fijn vormen"
+  },
+  {
+    "id": "HOU010-V2",
+    "gereedschap_id": "HOU010",
+    "vraag": "Welke fout vermijd je bij Houtvijl?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "HOU010-V3",
+    "gereedschap_id": "HOU010",
+    "vraag": "Welke veiligheidsregel geldt bij Houtvijl?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "HOU011-V1",
+    "gereedschap_id": "HOU011",
+    "vraag": "Waarvoor gebruik je Schuurblok?",
+    "antwoord": "hout gelijkmatig schuren"
+  },
+  {
+    "id": "HOU011-V2",
+    "gereedschap_id": "HOU011",
+    "vraag": "Welke fout vermijd je bij Schuurblok?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "HOU011-V3",
+    "gereedschap_id": "HOU011",
+    "vraag": "Welke veiligheidsregel geldt bij Schuurblok?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "HOU012-V1",
+    "gereedschap_id": "HOU012",
+    "vraag": "Waarvoor gebruik je Tacker?",
+    "antwoord": "nieten plaatsen"
+  },
+  {
+    "id": "HOU012-V2",
+    "gereedschap_id": "HOU012",
+    "vraag": "Welke fout vermijd je bij Tacker?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "HOU012-V3",
+    "gereedschap_id": "HOU012",
+    "vraag": "Welke veiligheidsregel geldt bij Tacker?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "HOU013-V1",
+    "gereedschap_id": "HOU013",
+    "vraag": "Waarvoor gebruik je Deuvelmal?",
+    "antwoord": "deuvelgaten uitlijnen"
+  },
+  {
+    "id": "HOU013-V2",
+    "gereedschap_id": "HOU013",
+    "vraag": "Welke fout vermijd je bij Deuvelmal?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "HOU013-V3",
+    "gereedschap_id": "HOU013",
+    "vraag": "Welke veiligheidsregel geldt bij Deuvelmal?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "HOU014-V1",
+    "gereedschap_id": "HOU014",
+    "vraag": "Waarvoor gebruik je Deuvelmarkeerder?",
+    "antwoord": "deuvelposities overnemen"
+  },
+  {
+    "id": "HOU014-V2",
+    "gereedschap_id": "HOU014",
+    "vraag": "Welke fout vermijd je bij Deuvelmarkeerder?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "HOU014-V3",
+    "gereedschap_id": "HOU014",
+    "vraag": "Welke veiligheidsregel geldt bij Deuvelmarkeerder?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "HOU015-V1",
+    "gereedschap_id": "HOU015",
+    "vraag": "Waarvoor gebruik je Verstekbak?",
+    "antwoord": "zaaghoek geleiden"
+  },
+  {
+    "id": "HOU015-V2",
+    "gereedschap_id": "HOU015",
+    "vraag": "Welke fout vermijd je bij Verstekbak?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "HOU015-V3",
+    "gereedschap_id": "HOU015",
+    "vraag": "Welke veiligheidsregel geldt bij Verstekbak?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "HOU016-V1",
+    "gereedschap_id": "HOU016",
+    "vraag": "Waarvoor gebruik je Spijkertrekker?",
+    "antwoord": "spijkers verwijderen"
+  },
+  {
+    "id": "HOU016-V2",
+    "gereedschap_id": "HOU016",
+    "vraag": "Welke fout vermijd je bij Spijkertrekker?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "HOU016-V3",
+    "gereedschap_id": "HOU016",
+    "vraag": "Welke veiligheidsregel geldt bij Spijkertrekker?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "HOU017-V1",
+    "gereedschap_id": "HOU017",
+    "vraag": "Waarvoor gebruik je Koevoet?",
+    "antwoord": "onderdelen loswrikken"
+  },
+  {
+    "id": "HOU017-V2",
+    "gereedschap_id": "HOU017",
+    "vraag": "Welke fout vermijd je bij Koevoet?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "HOU017-V3",
+    "gereedschap_id": "HOU017",
+    "vraag": "Welke veiligheidsregel geldt bij Koevoet?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "MTL001-V1",
+    "gereedschap_id": "MTL001",
+    "vraag": "Waarvoor gebruik je Metaalschaar?",
+    "antwoord": "dunne metaalplaat knippen"
+  },
+  {
+    "id": "MTL001-V2",
+    "gereedschap_id": "MTL001",
+    "vraag": "Welke fout vermijd je bij Metaalschaar?",
+    "antwoord": "Te dik of ongeschikt materiaal snijden"
+  },
+  {
+    "id": "MTL001-V3",
+    "gereedschap_id": "MTL001",
+    "vraag": "Welke veiligheidsregel geldt bij Metaalschaar?",
+    "antwoord": "Houd handen buiten de snijlijn."
+  },
+  {
+    "id": "MTL002-V1",
+    "gereedschap_id": "MTL002",
+    "vraag": "Waarvoor gebruik je Blikschaar?",
+    "antwoord": "blik knippen"
+  },
+  {
+    "id": "MTL002-V2",
+    "gereedschap_id": "MTL002",
+    "vraag": "Welke fout vermijd je bij Blikschaar?",
+    "antwoord": "Te dik of ongeschikt materiaal snijden"
+  },
+  {
+    "id": "MTL002-V3",
+    "gereedschap_id": "MTL002",
+    "vraag": "Welke veiligheidsregel geldt bij Blikschaar?",
+    "antwoord": "Houd handen buiten de snijlijn."
+  },
+  {
+    "id": "MTL003-V1",
+    "gereedschap_id": "MTL003",
+    "vraag": "Waarvoor gebruik je Betonstaalschaar?",
+    "antwoord": "geschikt betonstaal knippen"
+  },
+  {
+    "id": "MTL003-V2",
+    "gereedschap_id": "MTL003",
+    "vraag": "Welke fout vermijd je bij Betonstaalschaar?",
+    "antwoord": "Te dik of ongeschikt materiaal snijden"
+  },
+  {
+    "id": "MTL003-V3",
+    "gereedschap_id": "MTL003",
+    "vraag": "Welke veiligheidsregel geldt bij Betonstaalschaar?",
+    "antwoord": "Houd handen buiten de snijlijn."
+  },
+  {
+    "id": "MTL004-V1",
+    "gereedschap_id": "MTL004",
+    "vraag": "Waarvoor gebruik je Betonschaar?",
+    "antwoord": "geschikte metalen staven knippen"
+  },
+  {
+    "id": "MTL004-V2",
+    "gereedschap_id": "MTL004",
+    "vraag": "Welke fout vermijd je bij Betonschaar?",
+    "antwoord": "Te dik of ongeschikt materiaal snijden"
+  },
+  {
+    "id": "MTL004-V3",
+    "gereedschap_id": "MTL004",
+    "vraag": "Welke veiligheidsregel geldt bij Betonschaar?",
+    "antwoord": "Houd handen buiten de snijlijn."
+  },
+  {
+    "id": "MTL005-V1",
+    "gereedschap_id": "MTL005",
+    "vraag": "Waarvoor gebruik je Plaatschaar?",
+    "antwoord": "plaatmateriaal knippen"
+  },
+  {
+    "id": "MTL005-V2",
+    "gereedschap_id": "MTL005",
+    "vraag": "Welke fout vermijd je bij Plaatschaar?",
+    "antwoord": "Te dik of ongeschikt materiaal snijden"
+  },
+  {
+    "id": "MTL005-V3",
+    "gereedschap_id": "MTL005",
+    "vraag": "Welke veiligheidsregel geldt bij Plaatschaar?",
+    "antwoord": "Houd handen buiten de snijlijn."
+  },
+  {
+    "id": "MTL006-V1",
+    "gereedschap_id": "MTL006",
+    "vraag": "Waarvoor gebruik je Junior-ijzerzaag?",
+    "antwoord": "kleine metalen delen zagen"
+  },
+  {
+    "id": "MTL006-V2",
+    "gereedschap_id": "MTL006",
+    "vraag": "Welke fout vermijd je bij Junior-ijzerzaag?",
+    "antwoord": "Een los werkstuk zagen"
+  },
+  {
+    "id": "MTL006-V3",
+    "gereedschap_id": "MTL006",
+    "vraag": "Welke veiligheidsregel geldt bij Junior-ijzerzaag?",
+    "antwoord": "Draag oogbescherming en houd handen buiten de zaaglijn."
+  },
+  {
+    "id": "MTL007-V1",
+    "gereedschap_id": "MTL007",
+    "vraag": "Waarvoor gebruik je Platte vijl?",
+    "antwoord": "vlakke metalen kanten afwerken"
+  },
+  {
+    "id": "MTL007-V2",
+    "gereedschap_id": "MTL007",
+    "vraag": "Welke fout vermijd je bij Platte vijl?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "MTL007-V3",
+    "gereedschap_id": "MTL007",
+    "vraag": "Welke veiligheidsregel geldt bij Platte vijl?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "MTL008-V1",
+    "gereedschap_id": "MTL008",
+    "vraag": "Waarvoor gebruik je Ronde vijl?",
+    "antwoord": "ronde gaten afwerken"
+  },
+  {
+    "id": "MTL008-V2",
+    "gereedschap_id": "MTL008",
+    "vraag": "Welke fout vermijd je bij Ronde vijl?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "MTL008-V3",
+    "gereedschap_id": "MTL008",
+    "vraag": "Welke veiligheidsregel geldt bij Ronde vijl?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "MTL009-V1",
+    "gereedschap_id": "MTL009",
+    "vraag": "Waarvoor gebruik je Halfronde vijl?",
+    "antwoord": "holle en vlakke kanten afwerken"
+  },
+  {
+    "id": "MTL009-V2",
+    "gereedschap_id": "MTL009",
+    "vraag": "Welke fout vermijd je bij Halfronde vijl?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "MTL009-V3",
+    "gereedschap_id": "MTL009",
+    "vraag": "Welke veiligheidsregel geldt bij Halfronde vijl?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "MTL010-V1",
+    "gereedschap_id": "MTL010",
+    "vraag": "Waarvoor gebruik je Driehoeksvijl?",
+    "antwoord": "hoekige uitsparingen afwerken"
+  },
+  {
+    "id": "MTL010-V2",
+    "gereedschap_id": "MTL010",
+    "vraag": "Welke fout vermijd je bij Driehoeksvijl?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "MTL010-V3",
+    "gereedschap_id": "MTL010",
+    "vraag": "Welke veiligheidsregel geldt bij Driehoeksvijl?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "MTL011-V1",
+    "gereedschap_id": "MTL011",
+    "vraag": "Waarvoor gebruik je Naaldvijl?",
+    "antwoord": "kleine details afwerken"
+  },
+  {
+    "id": "MTL011-V2",
+    "gereedschap_id": "MTL011",
+    "vraag": "Welke fout vermijd je bij Naaldvijl?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "MTL011-V3",
+    "gereedschap_id": "MTL011",
+    "vraag": "Welke veiligheidsregel geldt bij Naaldvijl?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "MTL012-V1",
+    "gereedschap_id": "MTL012",
+    "vraag": "Waarvoor gebruik je Ontbramer?",
+    "antwoord": "scherpe bramen verwijderen"
+  },
+  {
+    "id": "MTL012-V2",
+    "gereedschap_id": "MTL012",
+    "vraag": "Welke fout vermijd je bij Ontbramer?",
+    "antwoord": "Te veel materiaal in een keer wegnemen"
+  },
+  {
+    "id": "MTL012-V3",
+    "gereedschap_id": "MTL012",
+    "vraag": "Welke veiligheidsregel geldt bij Ontbramer?",
+    "antwoord": "Houd handen uit de baan van het gereedschap."
+  },
+  {
+    "id": "MTL013-V1",
+    "gereedschap_id": "MTL013",
+    "vraag": "Waarvoor gebruik je Draadtap?",
+    "antwoord": "inwendige schroefdraad maken"
+  },
+  {
+    "id": "MTL013-V2",
+    "gereedschap_id": "MTL013",
+    "vraag": "Welke fout vermijd je bij Draadtap?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "MTL013-V3",
+    "gereedschap_id": "MTL013",
+    "vraag": "Welke veiligheidsregel geldt bij Draadtap?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "MTL014-V1",
+    "gereedschap_id": "MTL014",
+    "vraag": "Waarvoor gebruik je Snijplaat?",
+    "antwoord": "uitwendige schroefdraad maken"
+  },
+  {
+    "id": "MTL014-V2",
+    "gereedschap_id": "MTL014",
+    "vraag": "Welke fout vermijd je bij Snijplaat?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "MTL014-V3",
+    "gereedschap_id": "MTL014",
+    "vraag": "Welke veiligheidsregel geldt bij Snijplaat?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "MTL015-V1",
+    "gereedschap_id": "MTL015",
+    "vraag": "Waarvoor gebruik je Wringijzer?",
+    "antwoord": "draadtap aandrijven"
+  },
+  {
+    "id": "MTL015-V2",
+    "gereedschap_id": "MTL015",
+    "vraag": "Welke fout vermijd je bij Wringijzer?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "MTL015-V3",
+    "gereedschap_id": "MTL015",
+    "vraag": "Welke veiligheidsregel geldt bij Wringijzer?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "MTL016-V1",
+    "gereedschap_id": "MTL016",
+    "vraag": "Waarvoor gebruik je Snijplaathouder?",
+    "antwoord": "snijplaat aandrijven"
+  },
+  {
+    "id": "MTL016-V2",
+    "gereedschap_id": "MTL016",
+    "vraag": "Welke fout vermijd je bij Snijplaathouder?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "MTL016-V3",
+    "gereedschap_id": "MTL016",
+    "vraag": "Welke veiligheidsregel geldt bij Snijplaathouder?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "MTL017-V1",
+    "gereedschap_id": "MTL017",
+    "vraag": "Waarvoor gebruik je Popnageltang?",
+    "antwoord": "blindklinknagels plaatsen"
+  },
+  {
+    "id": "MTL017-V2",
+    "gereedschap_id": "MTL017",
+    "vraag": "Welke fout vermijd je bij Popnageltang?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "MTL017-V3",
+    "gereedschap_id": "MTL017",
+    "vraag": "Welke veiligheidsregel geldt bij Popnageltang?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "MTL018-V1",
+    "gereedschap_id": "MTL018",
+    "vraag": "Waarvoor gebruik je Blindklinkmoertang?",
+    "antwoord": "blindklinkmoeren plaatsen"
+  },
+  {
+    "id": "MTL018-V2",
+    "gereedschap_id": "MTL018",
+    "vraag": "Welke fout vermijd je bij Blindklinkmoertang?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "MTL018-V3",
+    "gereedschap_id": "MTL018",
+    "vraag": "Welke veiligheidsregel geldt bij Blindklinkmoertang?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "MTL019-V1",
+    "gereedschap_id": "MTL019",
+    "vraag": "Waarvoor gebruik je Plaatbuigtang?",
+    "antwoord": "plaatranden buigen"
+  },
+  {
+    "id": "MTL019-V2",
+    "gereedschap_id": "MTL019",
+    "vraag": "Welke fout vermijd je bij Plaatbuigtang?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "MTL019-V3",
+    "gereedschap_id": "MTL019",
+    "vraag": "Welke veiligheidsregel geldt bij Plaatbuigtang?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "MTL020-V1",
+    "gereedschap_id": "MTL020",
+    "vraag": "Waarvoor gebruik je Buigijzer?",
+    "antwoord": "geschikte metalen delen buigen"
+  },
+  {
+    "id": "MTL020-V2",
+    "gereedschap_id": "MTL020",
+    "vraag": "Welke fout vermijd je bij Buigijzer?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "MTL020-V3",
+    "gereedschap_id": "MTL020",
+    "vraag": "Welke veiligheidsregel geldt bij Buigijzer?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU001-V1",
+    "gereedschap_id": "BOU001",
+    "vraag": "Waarvoor gebruik je Metseltroffel?",
+    "antwoord": "mortel aanbrengen"
+  },
+  {
+    "id": "BOU001-V2",
+    "gereedschap_id": "BOU001",
+    "vraag": "Welke fout vermijd je bij Metseltroffel?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU001-V3",
+    "gereedschap_id": "BOU001",
+    "vraag": "Welke veiligheidsregel geldt bij Metseltroffel?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU002-V1",
+    "gereedschap_id": "BOU002",
+    "vraag": "Waarvoor gebruik je Voegspijker?",
+    "antwoord": "voegen afwerken"
+  },
+  {
+    "id": "BOU002-V2",
+    "gereedschap_id": "BOU002",
+    "vraag": "Welke fout vermijd je bij Voegspijker?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU002-V3",
+    "gereedschap_id": "BOU002",
+    "vraag": "Welke veiligheidsregel geldt bij Voegspijker?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU003-V1",
+    "gereedschap_id": "BOU003",
+    "vraag": "Waarvoor gebruik je Voegtroffel?",
+    "antwoord": "voegmortel aanbrengen"
+  },
+  {
+    "id": "BOU003-V2",
+    "gereedschap_id": "BOU003",
+    "vraag": "Welke fout vermijd je bij Voegtroffel?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU003-V3",
+    "gereedschap_id": "BOU003",
+    "vraag": "Welke veiligheidsregel geldt bij Voegtroffel?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU004-V1",
+    "gereedschap_id": "BOU004",
+    "vraag": "Waarvoor gebruik je Pleisterspaan?",
+    "antwoord": "pleister verdelen"
+  },
+  {
+    "id": "BOU004-V2",
+    "gereedschap_id": "BOU004",
+    "vraag": "Welke fout vermijd je bij Pleisterspaan?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU004-V3",
+    "gereedschap_id": "BOU004",
+    "vraag": "Welke veiligheidsregel geldt bij Pleisterspaan?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU005-V1",
+    "gereedschap_id": "BOU005",
+    "vraag": "Waarvoor gebruik je Raapspaan?",
+    "antwoord": "mortel opzetten"
+  },
+  {
+    "id": "BOU005-V2",
+    "gereedschap_id": "BOU005",
+    "vraag": "Welke fout vermijd je bij Raapspaan?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU005-V3",
+    "gereedschap_id": "BOU005",
+    "vraag": "Welke veiligheidsregel geldt bij Raapspaan?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU006-V1",
+    "gereedschap_id": "BOU006",
+    "vraag": "Waarvoor gebruik je Rei?",
+    "antwoord": "oppervlakken vlak afreien"
+  },
+  {
+    "id": "BOU006-V2",
+    "gereedschap_id": "BOU006",
+    "vraag": "Welke fout vermijd je bij Rei?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU006-V3",
+    "gereedschap_id": "BOU006",
+    "vraag": "Welke veiligheidsregel geldt bij Rei?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU007-V1",
+    "gereedschap_id": "BOU007",
+    "vraag": "Waarvoor gebruik je Tegelsnijder?",
+    "antwoord": "tegels op maat maken"
+  },
+  {
+    "id": "BOU007-V2",
+    "gereedschap_id": "BOU007",
+    "vraag": "Welke fout vermijd je bij Tegelsnijder?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU007-V3",
+    "gereedschap_id": "BOU007",
+    "vraag": "Welke veiligheidsregel geldt bij Tegelsnijder?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU008-V1",
+    "gereedschap_id": "BOU008",
+    "vraag": "Waarvoor gebruik je Tegeltang?",
+    "antwoord": "kleine stukken tegel verwijderen"
+  },
+  {
+    "id": "BOU008-V2",
+    "gereedschap_id": "BOU008",
+    "vraag": "Welke fout vermijd je bij Tegeltang?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU008-V3",
+    "gereedschap_id": "BOU008",
+    "vraag": "Welke veiligheidsregel geldt bij Tegeltang?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU009-V1",
+    "gereedschap_id": "BOU009",
+    "vraag": "Waarvoor gebruik je Lijmkam?",
+    "antwoord": "tegellijm verdelen"
+  },
+  {
+    "id": "BOU009-V2",
+    "gereedschap_id": "BOU009",
+    "vraag": "Welke fout vermijd je bij Lijmkam?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU009-V3",
+    "gereedschap_id": "BOU009",
+    "vraag": "Welke veiligheidsregel geldt bij Lijmkam?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU010-V1",
+    "gereedschap_id": "BOU010",
+    "vraag": "Waarvoor gebruik je Voegspaan?",
+    "antwoord": "voegmiddel verdelen"
+  },
+  {
+    "id": "BOU010-V2",
+    "gereedschap_id": "BOU010",
+    "vraag": "Welke fout vermijd je bij Voegspaan?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU010-V3",
+    "gereedschap_id": "BOU010",
+    "vraag": "Welke veiligheidsregel geldt bij Voegspaan?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU011-V1",
+    "gereedschap_id": "BOU011",
+    "vraag": "Waarvoor gebruik je Plamuurmes?",
+    "antwoord": "gaten vullen"
+  },
+  {
+    "id": "BOU011-V2",
+    "gereedschap_id": "BOU011",
+    "vraag": "Welke fout vermijd je bij Plamuurmes?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU011-V3",
+    "gereedschap_id": "BOU011",
+    "vraag": "Welke veiligheidsregel geldt bij Plamuurmes?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU012-V1",
+    "gereedschap_id": "BOU012",
+    "vraag": "Waarvoor gebruik je Kitpistool?",
+    "antwoord": "kit doseren"
+  },
+  {
+    "id": "BOU012-V2",
+    "gereedschap_id": "BOU012",
+    "vraag": "Welke fout vermijd je bij Kitpistool?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU012-V3",
+    "gereedschap_id": "BOU012",
+    "vraag": "Welke veiligheidsregel geldt bij Kitpistool?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU013-V1",
+    "gereedschap_id": "BOU013",
+    "vraag": "Waarvoor gebruik je Kitstrijker?",
+    "antwoord": "kitnaden afwerken"
+  },
+  {
+    "id": "BOU013-V2",
+    "gereedschap_id": "BOU013",
+    "vraag": "Welke fout vermijd je bij Kitstrijker?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU013-V3",
+    "gereedschap_id": "BOU013",
+    "vraag": "Welke veiligheidsregel geldt bij Kitstrijker?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU014-V1",
+    "gereedschap_id": "BOU014",
+    "vraag": "Waarvoor gebruik je Verfkrabber?",
+    "antwoord": "losse verf verwijderen"
+  },
+  {
+    "id": "BOU014-V2",
+    "gereedschap_id": "BOU014",
+    "vraag": "Welke fout vermijd je bij Verfkrabber?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU014-V3",
+    "gereedschap_id": "BOU014",
+    "vraag": "Welke veiligheidsregel geldt bij Verfkrabber?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU015-V1",
+    "gereedschap_id": "BOU015",
+    "vraag": "Waarvoor gebruik je Kwast?",
+    "antwoord": "verf aanbrengen"
+  },
+  {
+    "id": "BOU015-V2",
+    "gereedschap_id": "BOU015",
+    "vraag": "Welke fout vermijd je bij Kwast?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU015-V3",
+    "gereedschap_id": "BOU015",
+    "vraag": "Welke veiligheidsregel geldt bij Kwast?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU016-V1",
+    "gereedschap_id": "BOU016",
+    "vraag": "Waarvoor gebruik je Verfroller?",
+    "antwoord": "vlakken schilderen"
+  },
+  {
+    "id": "BOU016-V2",
+    "gereedschap_id": "BOU016",
+    "vraag": "Welke fout vermijd je bij Verfroller?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU016-V3",
+    "gereedschap_id": "BOU016",
+    "vraag": "Welke veiligheidsregel geldt bij Verfroller?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU017-V1",
+    "gereedschap_id": "BOU017",
+    "vraag": "Waarvoor gebruik je Verfbak?",
+    "antwoord": "verf verdelen"
+  },
+  {
+    "id": "BOU017-V2",
+    "gereedschap_id": "BOU017",
+    "vraag": "Welke fout vermijd je bij Verfbak?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU017-V3",
+    "gereedschap_id": "BOU017",
+    "vraag": "Welke veiligheidsregel geldt bij Verfbak?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "BOU018-V1",
+    "gereedschap_id": "BOU018",
+    "vraag": "Waarvoor gebruik je Roerstaaf?",
+    "antwoord": "verf mengen"
+  },
+  {
+    "id": "BOU018-V2",
+    "gereedschap_id": "BOU018",
+    "vraag": "Welke fout vermijd je bij Roerstaaf?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "BOU018-V3",
+    "gereedschap_id": "BOU018",
+    "vraag": "Welke veiligheidsregel geldt bij Roerstaaf?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS001-V1",
+    "gereedschap_id": "INS001",
+    "vraag": "Waarvoor gebruik je Buigveer?",
+    "antwoord": "kunststof installatiebuis ondersteunen bij buigen"
+  },
+  {
+    "id": "INS001-V2",
+    "gereedschap_id": "INS001",
+    "vraag": "Welke fout vermijd je bij Buigveer?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS001-V3",
+    "gereedschap_id": "INS001",
+    "vraag": "Welke veiligheidsregel geldt bij Buigveer?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS002-V1",
+    "gereedschap_id": "INS002",
+    "vraag": "Waarvoor gebruik je Pijpenbuiger?",
+    "antwoord": "geschikte metalen buis buigen"
+  },
+  {
+    "id": "INS002-V2",
+    "gereedschap_id": "INS002",
+    "vraag": "Welke fout vermijd je bij Pijpenbuiger?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS002-V3",
+    "gereedschap_id": "INS002",
+    "vraag": "Welke veiligheidsregel geldt bij Pijpenbuiger?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS003-V1",
+    "gereedschap_id": "INS003",
+    "vraag": "Waarvoor gebruik je Buigtang?",
+    "antwoord": "buis gecontroleerd buigen"
+  },
+  {
+    "id": "INS003-V2",
+    "gereedschap_id": "INS003",
+    "vraag": "Welke fout vermijd je bij Buigtang?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS003-V3",
+    "gereedschap_id": "INS003",
+    "vraag": "Welke veiligheidsregel geldt bij Buigtang?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS004-V1",
+    "gereedschap_id": "INS004",
+    "vraag": "Waarvoor gebruik je Pijpsnijder?",
+    "antwoord": "buis haaks afsnijden"
+  },
+  {
+    "id": "INS004-V2",
+    "gereedschap_id": "INS004",
+    "vraag": "Welke fout vermijd je bij Pijpsnijder?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS004-V3",
+    "gereedschap_id": "INS004",
+    "vraag": "Welke veiligheidsregel geldt bij Pijpsnijder?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS005-V1",
+    "gereedschap_id": "INS005",
+    "vraag": "Waarvoor gebruik je Kunststofbuisschaar?",
+    "antwoord": "kunststofbuis knippen"
+  },
+  {
+    "id": "INS005-V2",
+    "gereedschap_id": "INS005",
+    "vraag": "Welke fout vermijd je bij Kunststofbuisschaar?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS005-V3",
+    "gereedschap_id": "INS005",
+    "vraag": "Welke veiligheidsregel geldt bij Kunststofbuisschaar?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS006-V1",
+    "gereedschap_id": "INS006",
+    "vraag": "Waarvoor gebruik je Pijptang?",
+    "antwoord": "metalen buis grijpen"
+  },
+  {
+    "id": "INS006-V2",
+    "gereedschap_id": "INS006",
+    "vraag": "Welke fout vermijd je bij Pijptang?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS006-V3",
+    "gereedschap_id": "INS006",
+    "vraag": "Welke veiligheidsregel geldt bij Pijptang?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS007-V1",
+    "gereedschap_id": "INS007",
+    "vraag": "Waarvoor gebruik je Perstang?",
+    "antwoord": "passende persfittingen verbinden"
+  },
+  {
+    "id": "INS007-V2",
+    "gereedschap_id": "INS007",
+    "vraag": "Welke fout vermijd je bij Perstang?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS007-V3",
+    "gereedschap_id": "INS007",
+    "vraag": "Welke veiligheidsregel geldt bij Perstang?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS008-V1",
+    "gereedschap_id": "INS008",
+    "vraag": "Waarvoor gebruik je Felsgereedschap?",
+    "antwoord": "geschikte buiseinden vormen"
+  },
+  {
+    "id": "INS008-V2",
+    "gereedschap_id": "INS008",
+    "vraag": "Welke fout vermijd je bij Felsgereedschap?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS008-V3",
+    "gereedschap_id": "INS008",
+    "vraag": "Welke veiligheidsregel geldt bij Felsgereedschap?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS009-V1",
+    "gereedschap_id": "INS009",
+    "vraag": "Waarvoor gebruik je Buisontbramer?",
+    "antwoord": "bramen aan buiseinden verwijderen"
+  },
+  {
+    "id": "INS009-V2",
+    "gereedschap_id": "INS009",
+    "vraag": "Welke fout vermijd je bij Buisontbramer?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS009-V3",
+    "gereedschap_id": "INS009",
+    "vraag": "Welke veiligheidsregel geldt bij Buisontbramer?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS010-V1",
+    "gereedschap_id": "INS010",
+    "vraag": "Waarvoor gebruik je Trekveer?",
+    "antwoord": "draden door lege installatiebuis trekken"
+  },
+  {
+    "id": "INS010-V2",
+    "gereedschap_id": "INS010",
+    "vraag": "Welke fout vermijd je bij Trekveer?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS010-V3",
+    "gereedschap_id": "INS010",
+    "vraag": "Welke veiligheidsregel geldt bij Trekveer?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS011-V1",
+    "gereedschap_id": "INS011",
+    "vraag": "Waarvoor gebruik je Kabeltrekstokken?",
+    "antwoord": "kabels door holle ruimten leiden"
+  },
+  {
+    "id": "INS011-V2",
+    "gereedschap_id": "INS011",
+    "vraag": "Welke fout vermijd je bij Kabeltrekstokken?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS011-V3",
+    "gereedschap_id": "INS011",
+    "vraag": "Welke veiligheidsregel geldt bij Kabeltrekstokken?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS012-V1",
+    "gereedschap_id": "INS012",
+    "vraag": "Waarvoor gebruik je Kabeltrekkous?",
+    "antwoord": "trekkracht over kabel verdelen"
+  },
+  {
+    "id": "INS012-V2",
+    "gereedschap_id": "INS012",
+    "vraag": "Welke fout vermijd je bij Kabeltrekkous?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS012-V3",
+    "gereedschap_id": "INS012",
+    "vraag": "Welke veiligheidsregel geldt bij Kabeltrekkous?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS013-V1",
+    "gereedschap_id": "INS013",
+    "vraag": "Waarvoor gebruik je Wartelsleutel?",
+    "antwoord": "wartels draaien"
+  },
+  {
+    "id": "INS013-V2",
+    "gereedschap_id": "INS013",
+    "vraag": "Welke fout vermijd je bij Wartelsleutel?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS013-V3",
+    "gereedschap_id": "INS013",
+    "vraag": "Welke veiligheidsregel geldt bij Wartelsleutel?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS014-V1",
+    "gereedschap_id": "INS014",
+    "vraag": "Waarvoor gebruik je Kraansleutel?",
+    "antwoord": "kranen monteren"
+  },
+  {
+    "id": "INS014-V2",
+    "gereedschap_id": "INS014",
+    "vraag": "Welke fout vermijd je bij Kraansleutel?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS014-V3",
+    "gereedschap_id": "INS014",
+    "vraag": "Welke veiligheidsregel geldt bij Kraansleutel?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS015-V1",
+    "gereedschap_id": "INS015",
+    "vraag": "Waarvoor gebruik je Wastafeltang?",
+    "antwoord": "moeren onder wastafels bereiken"
+  },
+  {
+    "id": "INS015-V2",
+    "gereedschap_id": "INS015",
+    "vraag": "Welke fout vermijd je bij Wastafeltang?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS015-V3",
+    "gereedschap_id": "INS015",
+    "vraag": "Welke veiligheidsregel geldt bij Wastafeltang?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS016-V1",
+    "gereedschap_id": "INS016",
+    "vraag": "Waarvoor gebruik je Inspectiespiegel?",
+    "antwoord": "verborgen plaatsen bekijken"
+  },
+  {
+    "id": "INS016-V2",
+    "gereedschap_id": "INS016",
+    "vraag": "Welke fout vermijd je bij Inspectiespiegel?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS016-V3",
+    "gereedschap_id": "INS016",
+    "vraag": "Welke veiligheidsregel geldt bij Inspectiespiegel?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS017-V1",
+    "gereedschap_id": "INS017",
+    "vraag": "Waarvoor gebruik je Inspectiecamera?",
+    "antwoord": "moeilijk bereikbare plaatsen bekijken"
+  },
+  {
+    "id": "INS017-V2",
+    "gereedschap_id": "INS017",
+    "vraag": "Welke fout vermijd je bij Inspectiecamera?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "INS017-V3",
+    "gereedschap_id": "INS017",
+    "vraag": "Welke veiligheidsregel geldt bij Inspectiecamera?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "INS018-V1",
+    "gereedschap_id": "INS018",
+    "vraag": "Waarvoor gebruik je Sleuvenfrees?",
+    "antwoord": "sleuven in geschikt bouwmateriaal maken"
+  },
+  {
+    "id": "INS018-V2",
+    "gereedschap_id": "INS018",
+    "vraag": "Welke fout vermijd je bij Sleuvenfrees?",
+    "antwoord": "Beveiligingen verwijderen"
+  },
+  {
+    "id": "INS018-V3",
+    "gereedschap_id": "INS018",
+    "vraag": "Welke veiligheidsregel geldt bij Sleuvenfrees?",
+    "antwoord": "Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken."
+  },
+  {
+    "id": "ELT001-V1",
+    "gereedschap_id": "ELT001",
+    "vraag": "Waarvoor gebruik je Striptang?",
+    "antwoord": "isolatie van draad verwijderen"
+  },
+  {
+    "id": "ELT001-V2",
+    "gereedschap_id": "ELT001",
+    "vraag": "Welke fout vermijd je bij Striptang?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "ELT001-V3",
+    "gereedschap_id": "ELT001",
+    "vraag": "Welke veiligheidsregel geldt bij Striptang?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "ELT002-V1",
+    "gereedschap_id": "ELT002",
+    "vraag": "Waarvoor gebruik je Automatische striptang?",
+    "antwoord": "isolatie automatisch afstrippen"
+  },
+  {
+    "id": "ELT002-V2",
+    "gereedschap_id": "ELT002",
+    "vraag": "Welke fout vermijd je bij Automatische striptang?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "ELT002-V3",
+    "gereedschap_id": "ELT002",
+    "vraag": "Welke veiligheidsregel geldt bij Automatische striptang?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "ELT003-V1",
+    "gereedschap_id": "ELT003",
+    "vraag": "Waarvoor gebruik je Ontmantelmes?",
+    "antwoord": "buitenmantel verwijderen"
+  },
+  {
+    "id": "ELT003-V2",
+    "gereedschap_id": "ELT003",
+    "vraag": "Welke fout vermijd je bij Ontmantelmes?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "ELT003-V3",
+    "gereedschap_id": "ELT003",
+    "vraag": "Welke veiligheidsregel geldt bij Ontmantelmes?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "ELT004-V1",
+    "gereedschap_id": "ELT004",
+    "vraag": "Waarvoor gebruik je Kabelmes?",
+    "antwoord": "kabelmantel bewerken"
+  },
+  {
+    "id": "ELT004-V2",
+    "gereedschap_id": "ELT004",
+    "vraag": "Welke fout vermijd je bij Kabelmes?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "ELT004-V3",
+    "gereedschap_id": "ELT004",
+    "vraag": "Welke veiligheidsregel geldt bij Kabelmes?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "ELT005-V1",
+    "gereedschap_id": "ELT005",
+    "vraag": "Waarvoor gebruik je Adereindhulzentang?",
+    "antwoord": "adereindhulzen persen"
+  },
+  {
+    "id": "ELT005-V2",
+    "gereedschap_id": "ELT005",
+    "vraag": "Welke fout vermijd je bij Adereindhulzentang?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "ELT005-V3",
+    "gereedschap_id": "ELT005",
+    "vraag": "Welke veiligheidsregel geldt bij Adereindhulzentang?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "ELT006-V1",
+    "gereedschap_id": "ELT006",
+    "vraag": "Waarvoor gebruik je Kabelschoentang?",
+    "antwoord": "kabelschoenen persen"
+  },
+  {
+    "id": "ELT006-V2",
+    "gereedschap_id": "ELT006",
+    "vraag": "Welke fout vermijd je bij Kabelschoentang?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "ELT006-V3",
+    "gereedschap_id": "ELT006",
+    "vraag": "Welke veiligheidsregel geldt bij Kabelschoentang?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "ELT007-V1",
+    "gereedschap_id": "ELT007",
+    "vraag": "Waarvoor gebruik je Krimptang elektrisch?",
+    "antwoord": "geschikte elektrische verbindingen krimpen"
+  },
+  {
+    "id": "ELT007-V2",
+    "gereedschap_id": "ELT007",
+    "vraag": "Welke fout vermijd je bij Krimptang elektrisch?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "ELT007-V3",
+    "gereedschap_id": "ELT007",
+    "vraag": "Welke veiligheidsregel geldt bij Krimptang elektrisch?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "ELT008-V1",
+    "gereedschap_id": "ELT008",
+    "vraag": "Waarvoor gebruik je VDE-schroevendraaier?",
+    "antwoord": "elektrische schroefverbindingen bedienen"
+  },
+  {
+    "id": "ELT008-V2",
+    "gereedschap_id": "ELT008",
+    "vraag": "Welke fout vermijd je bij VDE-schroevendraaier?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT008-V3",
+    "gereedschap_id": "ELT008",
+    "vraag": "Welke veiligheidsregel geldt bij VDE-schroevendraaier?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELT009-V1",
+    "gereedschap_id": "ELT009",
+    "vraag": "Waarvoor gebruik je VDE-combinatietang?",
+    "antwoord": "elektrische draad grijpen"
+  },
+  {
+    "id": "ELT009-V2",
+    "gereedschap_id": "ELT009",
+    "vraag": "Welke fout vermijd je bij VDE-combinatietang?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT009-V3",
+    "gereedschap_id": "ELT009",
+    "vraag": "Welke veiligheidsregel geldt bij VDE-combinatietang?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELT010-V1",
+    "gereedschap_id": "ELT010",
+    "vraag": "Waarvoor gebruik je VDE-zijkniptang?",
+    "antwoord": "elektrische draad knippen"
+  },
+  {
+    "id": "ELT010-V2",
+    "gereedschap_id": "ELT010",
+    "vraag": "Welke fout vermijd je bij VDE-zijkniptang?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT010-V3",
+    "gereedschap_id": "ELT010",
+    "vraag": "Welke veiligheidsregel geldt bij VDE-zijkniptang?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELT011-V1",
+    "gereedschap_id": "ELT011",
+    "vraag": "Waarvoor gebruik je VDE-punttang?",
+    "antwoord": "elektrische draad vormen"
+  },
+  {
+    "id": "ELT011-V2",
+    "gereedschap_id": "ELT011",
+    "vraag": "Welke fout vermijd je bij VDE-punttang?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT011-V3",
+    "gereedschap_id": "ELT011",
+    "vraag": "Welke veiligheidsregel geldt bij VDE-punttang?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELT012-V1",
+    "gereedschap_id": "ELT012",
+    "vraag": "Waarvoor gebruik je Enkelpolige spanningszoeker?",
+    "antwoord": "indicatie van wisselspanning geven"
+  },
+  {
+    "id": "ELT012-V2",
+    "gereedschap_id": "ELT012",
+    "vraag": "Welke fout vermijd je bij Enkelpolige spanningszoeker?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT012-V3",
+    "gereedschap_id": "ELT012",
+    "vraag": "Welke veiligheidsregel geldt bij Enkelpolige spanningszoeker?",
+    "antwoord": "Niet gebruiken om spanningsloosheid vast te stellen. Alleen demonstratie door docent op veilige oefenopstelling."
+  },
+  {
+    "id": "ELT013-V1",
+    "gereedschap_id": "ELT013",
+    "vraag": "Waarvoor gebruik je Contactloze spanningszoeker?",
+    "antwoord": "elektrisch wisselveld indiceren"
+  },
+  {
+    "id": "ELT013-V2",
+    "gereedschap_id": "ELT013",
+    "vraag": "Welke fout vermijd je bij Contactloze spanningszoeker?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT013-V3",
+    "gereedschap_id": "ELT013",
+    "vraag": "Welke veiligheidsregel geldt bij Contactloze spanningszoeker?",
+    "antwoord": "Niet gebruiken om spanningsloosheid vast te stellen. Alleen demonstratie door docent op veilige oefenopstelling."
+  },
+  {
+    "id": "ELT014-V1",
+    "gereedschap_id": "ELT014",
+    "vraag": "Waarvoor gebruik je Tweepolige spanningstester?",
+    "antwoord": "spanning professioneel controleren"
+  },
+  {
+    "id": "ELT014-V2",
+    "gereedschap_id": "ELT014",
+    "vraag": "Welke fout vermijd je bij Tweepolige spanningstester?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT014-V3",
+    "gereedschap_id": "ELT014",
+    "vraag": "Welke veiligheidsregel geldt bij Tweepolige spanningstester?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELT015-V1",
+    "gereedschap_id": "ELT015",
+    "vraag": "Waarvoor gebruik je Multimeter?",
+    "antwoord": "elektrische grootheden meten"
+  },
+  {
+    "id": "ELT015-V2",
+    "gereedschap_id": "ELT015",
+    "vraag": "Welke fout vermijd je bij Multimeter?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT015-V3",
+    "gereedschap_id": "ELT015",
+    "vraag": "Welke veiligheidsregel geldt bij Multimeter?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELT016-V1",
+    "gereedschap_id": "ELT016",
+    "vraag": "Waarvoor gebruik je Stroomtang?",
+    "antwoord": "stroom meten"
+  },
+  {
+    "id": "ELT016-V2",
+    "gereedschap_id": "ELT016",
+    "vraag": "Welke fout vermijd je bij Stroomtang?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT016-V3",
+    "gereedschap_id": "ELT016",
+    "vraag": "Welke veiligheidsregel geldt bij Stroomtang?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELT017-V1",
+    "gereedschap_id": "ELT017",
+    "vraag": "Waarvoor gebruik je Continuiteitstester?",
+    "antwoord": "verbindingen controleren"
+  },
+  {
+    "id": "ELT017-V2",
+    "gereedschap_id": "ELT017",
+    "vraag": "Welke fout vermijd je bij Continuiteitstester?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT017-V3",
+    "gereedschap_id": "ELT017",
+    "vraag": "Welke veiligheidsregel geldt bij Continuiteitstester?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELT018-V1",
+    "gereedschap_id": "ELT018",
+    "vraag": "Waarvoor gebruik je Isolatieweerstandsmeter?",
+    "antwoord": "isolatieweerstand professioneel meten"
+  },
+  {
+    "id": "ELT018-V2",
+    "gereedschap_id": "ELT018",
+    "vraag": "Welke fout vermijd je bij Isolatieweerstandsmeter?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELT018-V3",
+    "gereedschap_id": "ELT018",
+    "vraag": "Welke veiligheidsregel geldt bij Isolatieweerstandsmeter?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELE001-V1",
+    "gereedschap_id": "ELE001",
+    "vraag": "Waarvoor gebruik je Precisieschroevendraaier?",
+    "antwoord": "kleine schroeven draaien"
+  },
+  {
+    "id": "ELE001-V2",
+    "gereedschap_id": "ELE001",
+    "vraag": "Welke fout vermijd je bij Precisieschroevendraaier?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ELE001-V3",
+    "gereedschap_id": "ELE001",
+    "vraag": "Welke veiligheidsregel geldt bij Precisieschroevendraaier?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ELE002-V1",
+    "gereedschap_id": "ELE002",
+    "vraag": "Waarvoor gebruik je Elektronicatang?",
+    "antwoord": "kleine onderdelen grijpen"
+  },
+  {
+    "id": "ELE002-V2",
+    "gereedschap_id": "ELE002",
+    "vraag": "Welke fout vermijd je bij Elektronicatang?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ELE002-V3",
+    "gereedschap_id": "ELE002",
+    "vraag": "Welke veiligheidsregel geldt bij Elektronicatang?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ELE003-V1",
+    "gereedschap_id": "ELE003",
+    "vraag": "Waarvoor gebruik je Precisiezijkniptang?",
+    "antwoord": "dunne draad knippen"
+  },
+  {
+    "id": "ELE003-V2",
+    "gereedschap_id": "ELE003",
+    "vraag": "Welke fout vermijd je bij Precisiezijkniptang?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ELE003-V3",
+    "gereedschap_id": "ELE003",
+    "vraag": "Welke veiligheidsregel geldt bij Precisiezijkniptang?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ELE004-V1",
+    "gereedschap_id": "ELE004",
+    "vraag": "Waarvoor gebruik je Pincet?",
+    "antwoord": "kleine onderdelen oppakken"
+  },
+  {
+    "id": "ELE004-V2",
+    "gereedschap_id": "ELE004",
+    "vraag": "Welke fout vermijd je bij Pincet?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ELE004-V3",
+    "gereedschap_id": "ELE004",
+    "vraag": "Welke veiligheidsregel geldt bij Pincet?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ELE005-V1",
+    "gereedschap_id": "ELE005",
+    "vraag": "Waarvoor gebruik je Antistatisch pincet?",
+    "antwoord": "gevoelige onderdelen oppakken"
+  },
+  {
+    "id": "ELE005-V2",
+    "gereedschap_id": "ELE005",
+    "vraag": "Welke fout vermijd je bij Antistatisch pincet?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ELE005-V3",
+    "gereedschap_id": "ELE005",
+    "vraag": "Welke veiligheidsregel geldt bij Antistatisch pincet?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ELE006-V1",
+    "gereedschap_id": "ELE006",
+    "vraag": "Waarvoor gebruik je Derde hand?",
+    "antwoord": "kleine werkstukken vasthouden"
+  },
+  {
+    "id": "ELE006-V2",
+    "gereedschap_id": "ELE006",
+    "vraag": "Welke fout vermijd je bij Derde hand?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ELE006-V3",
+    "gereedschap_id": "ELE006",
+    "vraag": "Welke veiligheidsregel geldt bij Derde hand?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ELE007-V1",
+    "gereedschap_id": "ELE007",
+    "vraag": "Waarvoor gebruik je Vergrootlamp?",
+    "antwoord": "kleine details bekijken"
+  },
+  {
+    "id": "ELE007-V2",
+    "gereedschap_id": "ELE007",
+    "vraag": "Welke fout vermijd je bij Vergrootlamp?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ELE007-V3",
+    "gereedschap_id": "ELE007",
+    "vraag": "Welke veiligheidsregel geldt bij Vergrootlamp?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ELE008-V1",
+    "gereedschap_id": "ELE008",
+    "vraag": "Waarvoor gebruik je Printplaathouder?",
+    "antwoord": "printplaat vastzetten"
+  },
+  {
+    "id": "ELE008-V2",
+    "gereedschap_id": "ELE008",
+    "vraag": "Welke fout vermijd je bij Printplaathouder?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ELE008-V3",
+    "gereedschap_id": "ELE008",
+    "vraag": "Welke veiligheidsregel geldt bij Printplaathouder?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ELE009-V1",
+    "gereedschap_id": "ELE009",
+    "vraag": "Waarvoor gebruik je Microscoop?",
+    "antwoord": "kleine details inspecteren"
+  },
+  {
+    "id": "ELE009-V2",
+    "gereedschap_id": "ELE009",
+    "vraag": "Welke fout vermijd je bij Microscoop?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ELE009-V3",
+    "gereedschap_id": "ELE009",
+    "vraag": "Welke veiligheidsregel geldt bij Microscoop?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ELE010-V1",
+    "gereedschap_id": "ELE010",
+    "vraag": "Waarvoor gebruik je Soldeerbout?",
+    "antwoord": "elektronische verbindingen solderen"
+  },
+  {
+    "id": "ELE010-V2",
+    "gereedschap_id": "ELE010",
+    "vraag": "Welke fout vermijd je bij Soldeerbout?",
+    "antwoord": "Hete delen aanraken"
+  },
+  {
+    "id": "ELE010-V3",
+    "gereedschap_id": "ELE010",
+    "vraag": "Welke veiligheidsregel geldt bij Soldeerbout?",
+    "antwoord": "Gebruik afzuiging en oogbescherming; raak hete delen niet aan."
+  },
+  {
+    "id": "ELE011-V1",
+    "gereedschap_id": "ELE011",
+    "vraag": "Waarvoor gebruik je Soldeerstation?",
+    "antwoord": "temperatuurgeregeld solderen"
+  },
+  {
+    "id": "ELE011-V2",
+    "gereedschap_id": "ELE011",
+    "vraag": "Welke fout vermijd je bij Soldeerstation?",
+    "antwoord": "Hete delen aanraken"
+  },
+  {
+    "id": "ELE011-V3",
+    "gereedschap_id": "ELE011",
+    "vraag": "Welke veiligheidsregel geldt bij Soldeerstation?",
+    "antwoord": "Gebruik afzuiging en oogbescherming; raak hete delen niet aan."
+  },
+  {
+    "id": "ELE012-V1",
+    "gereedschap_id": "ELE012",
+    "vraag": "Waarvoor gebruik je Heteluchtsoldeerstation?",
+    "antwoord": "geschikte SMD-onderdelen bewerken"
+  },
+  {
+    "id": "ELE012-V2",
+    "gereedschap_id": "ELE012",
+    "vraag": "Welke fout vermijd je bij Heteluchtsoldeerstation?",
+    "antwoord": "Hete delen aanraken"
+  },
+  {
+    "id": "ELE012-V3",
+    "gereedschap_id": "ELE012",
+    "vraag": "Welke veiligheidsregel geldt bij Heteluchtsoldeerstation?",
+    "antwoord": "Gebruik afzuiging en oogbescherming; raak hete delen niet aan."
+  },
+  {
+    "id": "ELE013-V1",
+    "gereedschap_id": "ELE013",
+    "vraag": "Waarvoor gebruik je Desoldeerpomp?",
+    "antwoord": "vloeibaar soldeer verwijderen"
+  },
+  {
+    "id": "ELE013-V2",
+    "gereedschap_id": "ELE013",
+    "vraag": "Welke fout vermijd je bij Desoldeerpomp?",
+    "antwoord": "Hete delen aanraken"
+  },
+  {
+    "id": "ELE013-V3",
+    "gereedschap_id": "ELE013",
+    "vraag": "Welke veiligheidsregel geldt bij Desoldeerpomp?",
+    "antwoord": "Gebruik afzuiging en oogbescherming; raak hete delen niet aan."
+  },
+  {
+    "id": "ELE014-V1",
+    "gereedschap_id": "ELE014",
+    "vraag": "Waarvoor gebruik je Desoldeerlitze?",
+    "antwoord": "soldeer opnemen"
+  },
+  {
+    "id": "ELE014-V2",
+    "gereedschap_id": "ELE014",
+    "vraag": "Welke fout vermijd je bij Desoldeerlitze?",
+    "antwoord": "Hete delen aanraken"
+  },
+  {
+    "id": "ELE014-V3",
+    "gereedschap_id": "ELE014",
+    "vraag": "Welke veiligheidsregel geldt bij Desoldeerlitze?",
+    "antwoord": "Gebruik afzuiging en oogbescherming; raak hete delen niet aan."
+  },
+  {
+    "id": "ELE015-V1",
+    "gereedschap_id": "ELE015",
+    "vraag": "Waarvoor gebruik je Oscilloscoop?",
+    "antwoord": "signalen zichtbaar maken"
+  },
+  {
+    "id": "ELE015-V2",
+    "gereedschap_id": "ELE015",
+    "vraag": "Welke fout vermijd je bij Oscilloscoop?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELE015-V3",
+    "gereedschap_id": "ELE015",
+    "vraag": "Welke veiligheidsregel geldt bij Oscilloscoop?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELE016-V1",
+    "gereedschap_id": "ELE016",
+    "vraag": "Waarvoor gebruik je Labvoeding?",
+    "antwoord": "geschikte schakelingen voeden"
+  },
+  {
+    "id": "ELE016-V2",
+    "gereedschap_id": "ELE016",
+    "vraag": "Welke fout vermijd je bij Labvoeding?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELE016-V3",
+    "gereedschap_id": "ELE016",
+    "vraag": "Welke veiligheidsregel geldt bij Labvoeding?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELE017-V1",
+    "gereedschap_id": "ELE017",
+    "vraag": "Waarvoor gebruik je Componententester?",
+    "antwoord": "losse componenten testen"
+  },
+  {
+    "id": "ELE017-V2",
+    "gereedschap_id": "ELE017",
+    "vraag": "Welke fout vermijd je bij Componententester?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELE017-V3",
+    "gereedschap_id": "ELE017",
+    "vraag": "Welke veiligheidsregel geldt bij Componententester?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ELE018-V1",
+    "gereedschap_id": "ELE018",
+    "vraag": "Waarvoor gebruik je Logic analyzer?",
+    "antwoord": "digitale signalen analyseren"
+  },
+  {
+    "id": "ELE018-V2",
+    "gereedschap_id": "ELE018",
+    "vraag": "Welke fout vermijd je bij Logic analyzer?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ELE018-V3",
+    "gereedschap_id": "ELE018",
+    "vraag": "Welke veiligheidsregel geldt bij Logic analyzer?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ICT001-V1",
+    "gereedschap_id": "ICT001",
+    "vraag": "Waarvoor gebruik je Spudger?",
+    "antwoord": "behuizingen voorzichtig openen"
+  },
+  {
+    "id": "ICT001-V2",
+    "gereedschap_id": "ICT001",
+    "vraag": "Welke fout vermijd je bij Spudger?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ICT001-V3",
+    "gereedschap_id": "ICT001",
+    "vraag": "Welke veiligheidsregel geldt bij Spudger?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ICT002-V1",
+    "gereedschap_id": "ICT002",
+    "vraag": "Waarvoor gebruik je Openingsplectrum?",
+    "antwoord": "kunststof clips losmaken"
+  },
+  {
+    "id": "ICT002-V2",
+    "gereedschap_id": "ICT002",
+    "vraag": "Welke fout vermijd je bij Openingsplectrum?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ICT002-V3",
+    "gereedschap_id": "ICT002",
+    "vraag": "Welke veiligheidsregel geldt bij Openingsplectrum?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ICT003-V1",
+    "gereedschap_id": "ICT003",
+    "vraag": "Waarvoor gebruik je Zuignap?",
+    "antwoord": "geschikte schermen optillen"
+  },
+  {
+    "id": "ICT003-V2",
+    "gereedschap_id": "ICT003",
+    "vraag": "Welke fout vermijd je bij Zuignap?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ICT003-V3",
+    "gereedschap_id": "ICT003",
+    "vraag": "Welke veiligheidsregel geldt bij Zuignap?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ICT004-V1",
+    "gereedschap_id": "ICT004",
+    "vraag": "Waarvoor gebruik je Kunststof openingsgereedschap?",
+    "antwoord": "behuizingen openen"
+  },
+  {
+    "id": "ICT004-V2",
+    "gereedschap_id": "ICT004",
+    "vraag": "Welke fout vermijd je bij Kunststof openingsgereedschap?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ICT004-V3",
+    "gereedschap_id": "ICT004",
+    "vraag": "Welke veiligheidsregel geldt bij Kunststof openingsgereedschap?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ICT005-V1",
+    "gereedschap_id": "ICT005",
+    "vraag": "Waarvoor gebruik je Precisiebits?",
+    "antwoord": "kleine schroeven draaien"
+  },
+  {
+    "id": "ICT005-V2",
+    "gereedschap_id": "ICT005",
+    "vraag": "Welke fout vermijd je bij Precisiebits?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ICT005-V3",
+    "gereedschap_id": "ICT005",
+    "vraag": "Welke veiligheidsregel geldt bij Precisiebits?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ICT006-V1",
+    "gereedschap_id": "ICT006",
+    "vraag": "Waarvoor gebruik je Schroevenbakje?",
+    "antwoord": "schroeven sorteren"
+  },
+  {
+    "id": "ICT006-V2",
+    "gereedschap_id": "ICT006",
+    "vraag": "Welke fout vermijd je bij Schroevenbakje?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ICT006-V3",
+    "gereedschap_id": "ICT006",
+    "vraag": "Welke veiligheidsregel geldt bij Schroevenbakje?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ICT007-V1",
+    "gereedschap_id": "ICT007",
+    "vraag": "Waarvoor gebruik je Magnetische schroevenmat?",
+    "antwoord": "schroeven ordenen"
+  },
+  {
+    "id": "ICT007-V2",
+    "gereedschap_id": "ICT007",
+    "vraag": "Welke fout vermijd je bij Magnetische schroevenmat?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ICT007-V3",
+    "gereedschap_id": "ICT007",
+    "vraag": "Welke veiligheidsregel geldt bij Magnetische schroevenmat?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ICT008-V1",
+    "gereedschap_id": "ICT008",
+    "vraag": "Waarvoor gebruik je Schroevenpakker?",
+    "antwoord": "gevallen schroeven oppakken"
+  },
+  {
+    "id": "ICT008-V2",
+    "gereedschap_id": "ICT008",
+    "vraag": "Welke fout vermijd je bij Schroevenpakker?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ICT008-V3",
+    "gereedschap_id": "ICT008",
+    "vraag": "Welke veiligheidsregel geldt bij Schroevenpakker?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ICT009-V1",
+    "gereedschap_id": "ICT009",
+    "vraag": "Waarvoor gebruik je Antistatische borstel?",
+    "antwoord": "stof verwijderen"
+  },
+  {
+    "id": "ICT009-V2",
+    "gereedschap_id": "ICT009",
+    "vraag": "Welke fout vermijd je bij Antistatische borstel?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ICT009-V3",
+    "gereedschap_id": "ICT009",
+    "vraag": "Welke veiligheidsregel geldt bij Antistatische borstel?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ICT010-V1",
+    "gereedschap_id": "ICT010",
+    "vraag": "Waarvoor gebruik je Koelpastaspreader?",
+    "antwoord": "koelpasta verdelen"
+  },
+  {
+    "id": "ICT010-V2",
+    "gereedschap_id": "ICT010",
+    "vraag": "Welke fout vermijd je bij Koelpastaspreader?",
+    "antwoord": "Te veel kracht gebruiken"
+  },
+  {
+    "id": "ICT010-V3",
+    "gereedschap_id": "ICT010",
+    "vraag": "Welke veiligheidsregel geldt bij Koelpastaspreader?",
+    "antwoord": "Schakel apparatuur uit en volg ESD-instructies."
+  },
+  {
+    "id": "ICT011-V1",
+    "gereedschap_id": "ICT011",
+    "vraag": "Waarvoor gebruik je Voedingstester?",
+    "antwoord": "computervoeding controleren"
+  },
+  {
+    "id": "ICT011-V2",
+    "gereedschap_id": "ICT011",
+    "vraag": "Welke fout vermijd je bij Voedingstester?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ICT011-V3",
+    "gereedschap_id": "ICT011",
+    "vraag": "Welke veiligheidsregel geldt bij Voedingstester?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ICT012-V1",
+    "gereedschap_id": "ICT012",
+    "vraag": "Waarvoor gebruik je POST-testkaart?",
+    "antwoord": "opstartdiagnostiek ondersteunen"
+  },
+  {
+    "id": "ICT012-V2",
+    "gereedschap_id": "ICT012",
+    "vraag": "Welke fout vermijd je bij POST-testkaart?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ICT012-V3",
+    "gereedschap_id": "ICT012",
+    "vraag": "Welke veiligheidsregel geldt bij POST-testkaart?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ICT013-V1",
+    "gereedschap_id": "ICT013",
+    "vraag": "Waarvoor gebruik je USB-spanningsmeter?",
+    "antwoord": "USB-spanning meten"
+  },
+  {
+    "id": "ICT013-V2",
+    "gereedschap_id": "ICT013",
+    "vraag": "Welke fout vermijd je bij USB-spanningsmeter?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ICT013-V3",
+    "gereedschap_id": "ICT013",
+    "vraag": "Welke veiligheidsregel geldt bij USB-spanningsmeter?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ICT014-V1",
+    "gereedschap_id": "ICT014",
+    "vraag": "Waarvoor gebruik je ESD-tester?",
+    "antwoord": "ESD-middelen controleren"
+  },
+  {
+    "id": "ICT014-V2",
+    "gereedschap_id": "ICT014",
+    "vraag": "Welke fout vermijd je bij ESD-tester?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "ICT014-V3",
+    "gereedschap_id": "ICT014",
+    "vraag": "Welke veiligheidsregel geldt bij ESD-tester?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "ICT015-V1",
+    "gereedschap_id": "ICT015",
+    "vraag": "Waarvoor gebruik je Perslucht?",
+    "antwoord": "stof uit apparatuur verwijderen"
+  },
+  {
+    "id": "ICT015-V2",
+    "gereedschap_id": "ICT015",
+    "vraag": "Welke fout vermijd je bij Perslucht?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "ICT015-V3",
+    "gereedschap_id": "ICT015",
+    "vraag": "Welke veiligheidsregel geldt bij Perslucht?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "ICT016-V1",
+    "gereedschap_id": "ICT016",
+    "vraag": "Waarvoor gebruik je Elektrische luchtblazer?",
+    "antwoord": "stof wegblazen"
+  },
+  {
+    "id": "ICT016-V2",
+    "gereedschap_id": "ICT016",
+    "vraag": "Welke fout vermijd je bij Elektrische luchtblazer?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "ICT016-V3",
+    "gereedschap_id": "ICT016",
+    "vraag": "Welke veiligheidsregel geldt bij Elektrische luchtblazer?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "ICT017-V1",
+    "gereedschap_id": "ICT017",
+    "vraag": "Waarvoor gebruik je ESD-polsband?",
+    "antwoord": "elektrostatische ontlading beperken"
+  },
+  {
+    "id": "ICT017-V2",
+    "gereedschap_id": "ICT017",
+    "vraag": "Welke fout vermijd je bij ESD-polsband?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "ICT017-V3",
+    "gereedschap_id": "ICT017",
+    "vraag": "Welke veiligheidsregel geldt bij ESD-polsband?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "ICT018-V1",
+    "gereedschap_id": "ICT018",
+    "vraag": "Waarvoor gebruik je ESD-mat?",
+    "antwoord": "elektronica tegen statische ontlading beschermen"
+  },
+  {
+    "id": "ICT018-V2",
+    "gereedschap_id": "ICT018",
+    "vraag": "Welke fout vermijd je bij ESD-mat?",
+    "antwoord": "Zonder passende instructie beginnen"
+  },
+  {
+    "id": "ICT018-V3",
+    "gereedschap_id": "ICT018",
+    "vraag": "Welke veiligheidsregel geldt bij ESD-mat?",
+    "antwoord": "Oefen onder toezicht waar nodig; controleer de werkplek."
+  },
+  {
+    "id": "NET001-V1",
+    "gereedschap_id": "NET001",
+    "vraag": "Waarvoor gebruik je RJ45-krimptang?",
+    "antwoord": "RJ45-connectoren monteren"
+  },
+  {
+    "id": "NET001-V2",
+    "gereedschap_id": "NET001",
+    "vraag": "Welke fout vermijd je bij RJ45-krimptang?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "NET001-V3",
+    "gereedschap_id": "NET001",
+    "vraag": "Welke veiligheidsregel geldt bij RJ45-krimptang?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "NET002-V1",
+    "gereedschap_id": "NET002",
+    "vraag": "Waarvoor gebruik je LSA-tang?",
+    "antwoord": "aders in LSA-contacten plaatsen"
+  },
+  {
+    "id": "NET002-V2",
+    "gereedschap_id": "NET002",
+    "vraag": "Welke fout vermijd je bij LSA-tang?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "NET002-V3",
+    "gereedschap_id": "NET002",
+    "vraag": "Welke veiligheidsregel geldt bij LSA-tang?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "NET003-V1",
+    "gereedschap_id": "NET003",
+    "vraag": "Waarvoor gebruik je Netwerkkabelstripper?",
+    "antwoord": "kabelmantel verwijderen"
+  },
+  {
+    "id": "NET003-V2",
+    "gereedschap_id": "NET003",
+    "vraag": "Welke fout vermijd je bij Netwerkkabelstripper?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "NET003-V3",
+    "gereedschap_id": "NET003",
+    "vraag": "Welke veiligheidsregel geldt bij Netwerkkabelstripper?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "NET004-V1",
+    "gereedschap_id": "NET004",
+    "vraag": "Waarvoor gebruik je Netwerkkabelschaar?",
+    "antwoord": "netwerkkabel knippen"
+  },
+  {
+    "id": "NET004-V2",
+    "gereedschap_id": "NET004",
+    "vraag": "Welke fout vermijd je bij Netwerkkabelschaar?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "NET004-V3",
+    "gereedschap_id": "NET004",
+    "vraag": "Welke veiligheidsregel geldt bij Netwerkkabelschaar?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "NET005-V1",
+    "gereedschap_id": "NET005",
+    "vraag": "Waarvoor gebruik je Glasvezelstripper?",
+    "antwoord": "glasvezelcoating verwijderen"
+  },
+  {
+    "id": "NET005-V2",
+    "gereedschap_id": "NET005",
+    "vraag": "Welke fout vermijd je bij Glasvezelstripper?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "NET005-V3",
+    "gereedschap_id": "NET005",
+    "vraag": "Welke veiligheidsregel geldt bij Glasvezelstripper?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "NET006-V1",
+    "gereedschap_id": "NET006",
+    "vraag": "Waarvoor gebruik je Cleaver?",
+    "antwoord": "glasvezel nauwkeurig splijten"
+  },
+  {
+    "id": "NET006-V2",
+    "gereedschap_id": "NET006",
+    "vraag": "Welke fout vermijd je bij Cleaver?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "NET006-V3",
+    "gereedschap_id": "NET006",
+    "vraag": "Welke veiligheidsregel geldt bij Cleaver?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "NET007-V1",
+    "gereedschap_id": "NET007",
+    "vraag": "Waarvoor gebruik je Glasvezellasmachine?",
+    "antwoord": "glasvezels verbinden"
+  },
+  {
+    "id": "NET007-V2",
+    "gereedschap_id": "NET007",
+    "vraag": "Welke fout vermijd je bij Glasvezellasmachine?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "NET007-V3",
+    "gereedschap_id": "NET007",
+    "vraag": "Welke veiligheidsregel geldt bij Glasvezellasmachine?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "NET008-V1",
+    "gereedschap_id": "NET008",
+    "vraag": "Waarvoor gebruik je Glasvezelreiniger?",
+    "antwoord": "connectoren reinigen"
+  },
+  {
+    "id": "NET008-V2",
+    "gereedschap_id": "NET008",
+    "vraag": "Welke fout vermijd je bij Glasvezelreiniger?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "NET008-V3",
+    "gereedschap_id": "NET008",
+    "vraag": "Welke veiligheidsregel geldt bij Glasvezelreiniger?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "NET009-V1",
+    "gereedschap_id": "NET009",
+    "vraag": "Waarvoor gebruik je Kabelbindertang?",
+    "antwoord": "kabelbinders afwerken"
+  },
+  {
+    "id": "NET009-V2",
+    "gereedschap_id": "NET009",
+    "vraag": "Welke fout vermijd je bij Kabelbindertang?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "NET009-V3",
+    "gereedschap_id": "NET009",
+    "vraag": "Welke veiligheidsregel geldt bij Kabelbindertang?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "NET010-V1",
+    "gereedschap_id": "NET010",
+    "vraag": "Waarvoor gebruik je Labelprinter?",
+    "antwoord": "kabels labelen"
+  },
+  {
+    "id": "NET010-V2",
+    "gereedschap_id": "NET010",
+    "vraag": "Welke fout vermijd je bij Labelprinter?",
+    "antwoord": "Een ongeschikte maat gebruiken"
+  },
+  {
+    "id": "NET010-V3",
+    "gereedschap_id": "NET010",
+    "vraag": "Welke veiligheidsregel geldt bij Labelprinter?",
+    "antwoord": "Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden."
+  },
+  {
+    "id": "NET011-V1",
+    "gereedschap_id": "NET011",
+    "vraag": "Waarvoor gebruik je Netwerkkabeltester?",
+    "antwoord": "aderverbindingen controleren"
+  },
+  {
+    "id": "NET011-V2",
+    "gereedschap_id": "NET011",
+    "vraag": "Welke fout vermijd je bij Netwerkkabeltester?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "NET011-V3",
+    "gereedschap_id": "NET011",
+    "vraag": "Welke veiligheidsregel geldt bij Netwerkkabeltester?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "NET012-V1",
+    "gereedschap_id": "NET012",
+    "vraag": "Waarvoor gebruik je PoE-tester?",
+    "antwoord": "PoE-eigenschappen controleren"
+  },
+  {
+    "id": "NET012-V2",
+    "gereedschap_id": "NET012",
+    "vraag": "Welke fout vermijd je bij PoE-tester?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "NET012-V3",
+    "gereedschap_id": "NET012",
+    "vraag": "Welke veiligheidsregel geldt bij PoE-tester?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "NET013-V1",
+    "gereedschap_id": "NET013",
+    "vraag": "Waarvoor gebruik je Netwerkkabelcertificeerder?",
+    "antwoord": "bekabeling certificeren"
+  },
+  {
+    "id": "NET013-V2",
+    "gereedschap_id": "NET013",
+    "vraag": "Welke fout vermijd je bij Netwerkkabelcertificeerder?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "NET013-V3",
+    "gereedschap_id": "NET013",
+    "vraag": "Welke veiligheidsregel geldt bij Netwerkkabelcertificeerder?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "NET014-V1",
+    "gereedschap_id": "NET014",
+    "vraag": "Waarvoor gebruik je Kabelzoeker?",
+    "antwoord": "kabels identificeren"
+  },
+  {
+    "id": "NET014-V2",
+    "gereedschap_id": "NET014",
+    "vraag": "Welke fout vermijd je bij Kabelzoeker?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "NET014-V3",
+    "gereedschap_id": "NET014",
+    "vraag": "Welke veiligheidsregel geldt bij Kabelzoeker?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "NET015-V1",
+    "gereedschap_id": "NET015",
+    "vraag": "Waarvoor gebruik je Toongenerator?",
+    "antwoord": "zoeksignaal op kabel zetten"
+  },
+  {
+    "id": "NET015-V2",
+    "gereedschap_id": "NET015",
+    "vraag": "Welke fout vermijd je bij Toongenerator?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "NET015-V3",
+    "gereedschap_id": "NET015",
+    "vraag": "Welke veiligheidsregel geldt bij Toongenerator?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "NET016-V1",
+    "gereedschap_id": "NET016",
+    "vraag": "Waarvoor gebruik je Inductieve probe?",
+    "antwoord": "zoeksignaal detecteren"
+  },
+  {
+    "id": "NET016-V2",
+    "gereedschap_id": "NET016",
+    "vraag": "Welke fout vermijd je bij Inductieve probe?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "NET016-V3",
+    "gereedschap_id": "NET016",
+    "vraag": "Welke veiligheidsregel geldt bij Inductieve probe?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "NET017-V1",
+    "gereedschap_id": "NET017",
+    "vraag": "Waarvoor gebruik je Optische vermogensmeter?",
+    "antwoord": "optisch vermogen meten"
+  },
+  {
+    "id": "NET017-V2",
+    "gereedschap_id": "NET017",
+    "vraag": "Welke fout vermijd je bij Optische vermogensmeter?",
+    "antwoord": "Een ongeschikt meetmiddel gebruiken"
+  },
+  {
+    "id": "NET017-V3",
+    "gereedschap_id": "NET017",
+    "vraag": "Welke veiligheidsregel geldt bij Optische vermogensmeter?",
+    "antwoord": "Geen werkzaamheden aan netspanning door ongeschoolde studenten."
+  },
+  {
+    "id": "VEI001-V1",
+    "gereedschap_id": "VEI001",
+    "vraag": "Waarvoor gebruik je Veiligheidsbril?",
+    "antwoord": "ogen beschermen"
+  },
+  {
+    "id": "VEI001-V2",
+    "gereedschap_id": "VEI001",
+    "vraag": "Welke fout vermijd je bij Veiligheidsbril?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI001-V3",
+    "gereedschap_id": "VEI001",
+    "vraag": "Welke veiligheidsregel geldt bij Veiligheidsbril?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI002-V1",
+    "gereedschap_id": "VEI002",
+    "vraag": "Waarvoor gebruik je Gelaatsscherm?",
+    "antwoord": "gelaat beschermen"
+  },
+  {
+    "id": "VEI002-V2",
+    "gereedschap_id": "VEI002",
+    "vraag": "Welke fout vermijd je bij Gelaatsscherm?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI002-V3",
+    "gereedschap_id": "VEI002",
+    "vraag": "Welke veiligheidsregel geldt bij Gelaatsscherm?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI003-V1",
+    "gereedschap_id": "VEI003",
+    "vraag": "Waarvoor gebruik je Gehoorbescherming?",
+    "antwoord": "gehoor beschermen"
+  },
+  {
+    "id": "VEI003-V2",
+    "gereedschap_id": "VEI003",
+    "vraag": "Welke fout vermijd je bij Gehoorbescherming?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI003-V3",
+    "gereedschap_id": "VEI003",
+    "vraag": "Welke veiligheidsregel geldt bij Gehoorbescherming?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI004-V1",
+    "gereedschap_id": "VEI004",
+    "vraag": "Waarvoor gebruik je Werkhandschoenen?",
+    "antwoord": "handen bij geschikte klussen beschermen"
+  },
+  {
+    "id": "VEI004-V2",
+    "gereedschap_id": "VEI004",
+    "vraag": "Welke fout vermijd je bij Werkhandschoenen?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI004-V3",
+    "gereedschap_id": "VEI004",
+    "vraag": "Welke veiligheidsregel geldt bij Werkhandschoenen?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI005-V1",
+    "gereedschap_id": "VEI005",
+    "vraag": "Waarvoor gebruik je Veiligheidsschoenen?",
+    "antwoord": "voeten beschermen"
+  },
+  {
+    "id": "VEI005-V2",
+    "gereedschap_id": "VEI005",
+    "vraag": "Welke fout vermijd je bij Veiligheidsschoenen?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI005-V3",
+    "gereedschap_id": "VEI005",
+    "vraag": "Welke veiligheidsregel geldt bij Veiligheidsschoenen?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI006-V1",
+    "gereedschap_id": "VEI006",
+    "vraag": "Waarvoor gebruik je Stofmasker?",
+    "antwoord": "inademing van geschikt stof beperken"
+  },
+  {
+    "id": "VEI006-V2",
+    "gereedschap_id": "VEI006",
+    "vraag": "Welke fout vermijd je bij Stofmasker?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI006-V3",
+    "gereedschap_id": "VEI006",
+    "vraag": "Welke veiligheidsregel geldt bij Stofmasker?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI007-V1",
+    "gereedschap_id": "VEI007",
+    "vraag": "Waarvoor gebruik je Werkplaatslamp?",
+    "antwoord": "werkplek verlichten"
+  },
+  {
+    "id": "VEI007-V2",
+    "gereedschap_id": "VEI007",
+    "vraag": "Welke fout vermijd je bij Werkplaatslamp?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI007-V3",
+    "gereedschap_id": "VEI007",
+    "vraag": "Welke veiligheidsregel geldt bij Werkplaatslamp?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI008-V1",
+    "gereedschap_id": "VEI008",
+    "vraag": "Waarvoor gebruik je Afzuiging?",
+    "antwoord": "stof bij de bron afvangen"
+  },
+  {
+    "id": "VEI008-V2",
+    "gereedschap_id": "VEI008",
+    "vraag": "Welke fout vermijd je bij Afzuiging?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI008-V3",
+    "gereedschap_id": "VEI008",
+    "vraag": "Welke veiligheidsregel geldt bij Afzuiging?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI009-V1",
+    "gereedschap_id": "VEI009",
+    "vraag": "Waarvoor gebruik je Kabelhaspel?",
+    "antwoord": "stroomvoorziening verlengen"
+  },
+  {
+    "id": "VEI009-V2",
+    "gereedschap_id": "VEI009",
+    "vraag": "Welke fout vermijd je bij Kabelhaspel?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI009-V3",
+    "gereedschap_id": "VEI009",
+    "vraag": "Welke veiligheidsregel geldt bij Kabelhaspel?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI010-V1",
+    "gereedschap_id": "VEI010",
+    "vraag": "Waarvoor gebruik je EHBO-koffer?",
+    "antwoord": "eerste hulp ondersteunen"
+  },
+  {
+    "id": "VEI010-V2",
+    "gereedschap_id": "VEI010",
+    "vraag": "Welke fout vermijd je bij EHBO-koffer?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI010-V3",
+    "gereedschap_id": "VEI010",
+    "vraag": "Welke veiligheidsregel geldt bij EHBO-koffer?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI011-V1",
+    "gereedschap_id": "VEI011",
+    "vraag": "Waarvoor gebruik je Oogspoelfles?",
+    "antwoord": "ogen spoelen"
+  },
+  {
+    "id": "VEI011-V2",
+    "gereedschap_id": "VEI011",
+    "vraag": "Welke fout vermijd je bij Oogspoelfles?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI011-V3",
+    "gereedschap_id": "VEI011",
+    "vraag": "Welke veiligheidsregel geldt bij Oogspoelfles?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI012-V1",
+    "gereedschap_id": "VEI012",
+    "vraag": "Waarvoor gebruik je Brandblusser?",
+    "antwoord": "beginnende brand bestrijden indien veilig"
+  },
+  {
+    "id": "VEI012-V2",
+    "gereedschap_id": "VEI012",
+    "vraag": "Welke fout vermijd je bij Brandblusser?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI012-V3",
+    "gereedschap_id": "VEI012",
+    "vraag": "Welke veiligheidsregel geldt bij Brandblusser?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  },
+  {
+    "id": "VEI013-V1",
+    "gereedschap_id": "VEI013",
+    "vraag": "Waarvoor gebruik je Blusdeken?",
+    "antwoord": "geschikte kleine brand afdekken"
+  },
+  {
+    "id": "VEI013-V2",
+    "gereedschap_id": "VEI013",
+    "vraag": "Welke fout vermijd je bij Blusdeken?",
+    "antwoord": "Een beschadigd of ongeschikt middel gebruiken"
+  },
+  {
+    "id": "VEI013-V3",
+    "gereedschap_id": "VEI013",
+    "vraag": "Welke veiligheidsregel geldt bij Blusdeken?",
+    "antwoord": "Volg het veiligheidsprotocol van de werkplaats."
+  }
+]

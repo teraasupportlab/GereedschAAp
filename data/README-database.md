@@ -1,2 +1,1 @@
-# Database versie 1
-22 algemene gereedschappen. Conceptlesmateriaal; afbeeldingen en animaties ontbreken. Vragen zijn open vragen. Maten, varianten en afzonderlijke praktijkopdrachten volgen.
+Conceptdatabase. Bestaande IDs behouden. Nieuwe werkwijzen zijn grotendeels instructiefamilies, geen volledige gereedschapspecifieke instructies. Controleer veiligheid, varianten, vragen en opdrachten voor publicatie. Vragen en spraak zijn afgeleide bestanden van gereedschappen.json. Afbeeldingen ontbreken. Voortgang hoort later lokaal in de browser.

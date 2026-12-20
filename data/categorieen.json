@@ -1,0 +1,67 @@
+[
+  {
+    "id": "algemeen",
+    "naam": "Algemeen",
+    "aantal": 54
+  },
+  {
+    "id": "meten",
+    "naam": "Meten",
+    "aantal": 18
+  },
+  {
+    "id": "elektrisch",
+    "naam": "Elektrisch",
+    "aantal": 23
+  },
+  {
+    "id": "boren-en-bits",
+    "naam": "Boren en bits",
+    "aantal": 28
+  },
+  {
+    "id": "houtbewerking",
+    "naam": "Houtbewerking",
+    "aantal": 17
+  },
+  {
+    "id": "metaalbewerking",
+    "naam": "Metaalbewerking",
+    "aantal": 20
+  },
+  {
+    "id": "bouw",
+    "naam": "Bouw",
+    "aantal": 18
+  },
+  {
+    "id": "installatietechniek",
+    "naam": "Installatietechniek",
+    "aantal": 18
+  },
+  {
+    "id": "elektrotechniek",
+    "naam": "Elektrotechniek",
+    "aantal": 18
+  },
+  {
+    "id": "elektronica",
+    "naam": "Elektronica",
+    "aantal": 18
+  },
+  {
+    "id": "computertechniek",
+    "naam": "Computertechniek",
+    "aantal": 18
+  },
+  {
+    "id": "netwerktechniek",
+    "naam": "Netwerktechniek",
+    "aantal": 17
+  },
+  {
+    "id": "veiligheid",
+    "naam": "Veiligheid",
+    "aantal": 13
+  }
+]

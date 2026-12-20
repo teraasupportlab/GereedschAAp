@@ -1,0 +1,63 @@
+[
+  {
+    "id": "OPD001",
+    "titel": "Schilderij ophangen",
+    "omschrijving": "Meet en markeer een positie op een oefenwand.",
+    "gereedschap_ids": [
+      "ALG015",
+      "ALG017",
+      "ALG001"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD002",
+    "titel": "Schroefverbinding",
+    "omschrijving": "Kies gereedschap voor een PH-schroef op een oefenbord.",
+    "gereedschap_ids": [
+      "ALG004"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD003",
+    "titel": "Buis voorbereiden",
+    "omschrijving": "Buig een lege kunststof oefenbuis en trek oefendraad.",
+    "gereedschap_ids": [
+      "INS001",
+      "INS010"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD004",
+    "titel": "Netwerkkabel",
+    "omschrijving": "Monteer en test een oefenkabel.",
+    "gereedschap_ids": [
+      "NET001",
+      "NET003",
+      "NET011"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD005",
+    "titel": "Maat controleren",
+    "omschrijving": "Meet de buitendiameter van een los onderdeel.",
+    "gereedschap_ids": [
+      "MET005"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD006",
+    "titel": "Computer openen",
+    "omschrijving": "Selecteer gereedschap voor een uitgeschakelde oefencomputer.",
+    "gereedschap_ids": [
+      "ELE001",
+      "ICT017",
+      "ICT006"
+    ],
+    "status": "concept"
+  }
+]

@@ -1,0 +1,1402 @@
+[
+  {
+    "gereedschap_id": "ALG001",
+    "pad": "assets/gereedschappen/klauwhamer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG002",
+    "pad": "assets/gereedschappen/moker.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG003",
+    "pad": "assets/gereedschappen/platte-schroevendraaier.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG004",
+    "pad": "assets/gereedschappen/phillips-schroevendraaier.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG005",
+    "pad": "assets/gereedschappen/pozidriv-schroevendraaier.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG006",
+    "pad": "assets/gereedschappen/torx-schroevendraaier.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG007",
+    "pad": "assets/gereedschappen/combinatietang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG008",
+    "pad": "assets/gereedschappen/waterpomptang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG009",
+    "pad": "assets/gereedschappen/zijkniptang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG010",
+    "pad": "assets/gereedschappen/punttang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG011",
+    "pad": "assets/gereedschappen/steeksleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG012",
+    "pad": "assets/gereedschappen/ringsleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG013",
+    "pad": "assets/gereedschappen/verstelbare-moersleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG014",
+    "pad": "assets/gereedschappen/inbussleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG015",
+    "pad": "assets/gereedschappen/rolmaat.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG016",
+    "pad": "assets/gereedschappen/duimstok.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG017",
+    "pad": "assets/gereedschappen/waterpas.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG018",
+    "pad": "assets/gereedschappen/stanleymes.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG019",
+    "pad": "assets/gereedschappen/handzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG020",
+    "pad": "assets/gereedschappen/ijzerzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG021",
+    "pad": "assets/gereedschappen/vijl.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG022",
+    "pad": "assets/gereedschappen/accuboormachine.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG023",
+    "pad": "assets/gereedschappen/bankhamer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG024",
+    "pad": "assets/gereedschappen/rubberhamer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG025",
+    "pad": "assets/gereedschappen/houten-hamer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG026",
+    "pad": "assets/gereedschappen/kunststofhamer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG027",
+    "pad": "assets/gereedschappen/drevel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG028",
+    "pad": "assets/gereedschappen/doorslag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG029",
+    "pad": "assets/gereedschappen/centerpons.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG030",
+    "pad": "assets/gereedschappen/koudbeitel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG031",
+    "pad": "assets/gereedschappen/veiligheidstorx.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG032",
+    "pad": "assets/gereedschappen/zeskantschroevendraaier.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG033",
+    "pad": "assets/gereedschappen/ratelschroevendraaier.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG034",
+    "pad": "assets/gereedschappen/slagschroevendraaier-handmatig.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG035",
+    "pad": "assets/gereedschappen/platbektang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG036",
+    "pad": "assets/gereedschappen/griptang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG037",
+    "pad": "assets/gereedschappen/nijptang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG038",
+    "pad": "assets/gereedschappen/rondbektang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG039",
+    "pad": "assets/gereedschappen/borgveertang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG040",
+    "pad": "assets/gereedschappen/kabelschaar.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG041",
+    "pad": "assets/gereedschappen/ringsteeksleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG042",
+    "pad": "assets/gereedschappen/pijpsleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG043",
+    "pad": "assets/gereedschappen/dopsleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG044",
+    "pad": "assets/gereedschappen/ratel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG045",
+    "pad": "assets/gereedschappen/momentsleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG046",
+    "pad": "assets/gereedschappen/torxsleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG047",
+    "pad": "assets/gereedschappen/bankschroef.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG048",
+    "pad": "assets/gereedschappen/lijmklem.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG049",
+    "pad": "assets/gereedschappen/snelspanklem.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG050",
+    "pad": "assets/gereedschappen/veerklem.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG051",
+    "pad": "assets/gereedschappen/hoekklem.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG052",
+    "pad": "assets/gereedschappen/afbreekmes.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG053",
+    "pad": "assets/gereedschappen/schaar.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ALG054",
+    "pad": "assets/gereedschappen/schraper.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET001",
+    "pad": "assets/gereedschappen/meetlint.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET002",
+    "pad": "assets/gereedschappen/stalen-liniaal.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET003",
+    "pad": "assets/gereedschappen/laserafstandsmeter.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET004",
+    "pad": "assets/gereedschappen/analoge-schuifmaat.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET005",
+    "pad": "assets/gereedschappen/digitale-schuifmaat.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET006",
+    "pad": "assets/gereedschappen/micrometer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET007",
+    "pad": "assets/gereedschappen/voelermaat.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET008",
+    "pad": "assets/gereedschappen/winkelhaak.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET009",
+    "pad": "assets/gereedschappen/zwaaihaak.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET010",
+    "pad": "assets/gereedschappen/gradenboog.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET011",
+    "pad": "assets/gereedschappen/digitale-hoekmeter.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET012",
+    "pad": "assets/gereedschappen/laserwaterpas.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET013",
+    "pad": "assets/gereedschappen/schietlood.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET014",
+    "pad": "assets/gereedschappen/timmermanspotlood.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET015",
+    "pad": "assets/gereedschappen/kraspen.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET016",
+    "pad": "assets/gereedschappen/slaglijnmolen.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET017",
+    "pad": "assets/gereedschappen/passer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MET018",
+    "pad": "assets/gereedschappen/kruishout.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM001",
+    "pad": "assets/gereedschappen/klopboormachine.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM002",
+    "pad": "assets/gereedschappen/boorhamer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM003",
+    "pad": "assets/gereedschappen/kolomboormachine.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM004",
+    "pad": "assets/gereedschappen/accuschroevendraaier.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM005",
+    "pad": "assets/gereedschappen/elektrische-slagschroevendraaier.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM006",
+    "pad": "assets/gereedschappen/slagmoersleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM007",
+    "pad": "assets/gereedschappen/decoupeerzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM008",
+    "pad": "assets/gereedschappen/cirkelzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM009",
+    "pad": "assets/gereedschappen/reciprozaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM010",
+    "pad": "assets/gereedschappen/afkortzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM011",
+    "pad": "assets/gereedschappen/tafelzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM012",
+    "pad": "assets/gereedschappen/invalzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM013",
+    "pad": "assets/gereedschappen/vlakschuurmachine.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM014",
+    "pad": "assets/gereedschappen/bandschuurmachine.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM015",
+    "pad": "assets/gereedschappen/excentrische-schuurmachine.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM016",
+    "pad": "assets/gereedschappen/deltaschuurmachine.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM017",
+    "pad": "assets/gereedschappen/haakse-slijper.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM018",
+    "pad": "assets/gereedschappen/multitool.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM019",
+    "pad": "assets/gereedschappen/bovenfrees.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM020",
+    "pad": "assets/gereedschappen/elektrische-schaaf.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM021",
+    "pad": "assets/gereedschappen/heteluchtpistool.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM022",
+    "pad": "assets/gereedschappen/minitool.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELM023",
+    "pad": "assets/gereedschappen/lijmpistool.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR001",
+    "pad": "assets/gereedschappen/houtboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR002",
+    "pad": "assets/gereedschappen/metaalboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR003",
+    "pad": "assets/gereedschappen/steenboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR004",
+    "pad": "assets/gereedschappen/betonboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR005",
+    "pad": "assets/gereedschappen/glasboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR006",
+    "pad": "assets/gereedschappen/tegelboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR007",
+    "pad": "assets/gereedschappen/speedboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR008",
+    "pad": "assets/gereedschappen/slangenboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR009",
+    "pad": "assets/gereedschappen/forstnerboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR010",
+    "pad": "assets/gereedschappen/stappenboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR011",
+    "pad": "assets/gereedschappen/verzinkboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR012",
+    "pad": "assets/gereedschappen/centreerboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR013",
+    "pad": "assets/gereedschappen/zevengatenzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR014",
+    "pad": "assets/gereedschappen/gatenzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR015",
+    "pad": "assets/gereedschappen/dozenboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR016",
+    "pad": "assets/gereedschappen/diamantboor.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR017",
+    "pad": "assets/gereedschappen/platte-bit.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR018",
+    "pad": "assets/gereedschappen/phillips-bit.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR019",
+    "pad": "assets/gereedschappen/pozidriv-bit.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR020",
+    "pad": "assets/gereedschappen/torx-bit.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR021",
+    "pad": "assets/gereedschappen/inbusbit.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR022",
+    "pad": "assets/gereedschappen/veiligheidstorxbit.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR023",
+    "pad": "assets/gereedschappen/bithouder.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR024",
+    "pad": "assets/gereedschappen/magnetische-bithouder.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR025",
+    "pad": "assets/gereedschappen/bitverlenger.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR026",
+    "pad": "assets/gereedschappen/hoekadapter.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR027",
+    "pad": "assets/gereedschappen/diepteaanslag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOR028",
+    "pad": "assets/gereedschappen/boorhouder.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU001",
+    "pad": "assets/gereedschappen/kapzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU002",
+    "pad": "assets/gereedschappen/figuurzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU003",
+    "pad": "assets/gereedschappen/verstekzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU004",
+    "pad": "assets/gereedschappen/schrobzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU005",
+    "pad": "assets/gereedschappen/houtbeitel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU006",
+    "pad": "assets/gereedschappen/guts.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU007",
+    "pad": "assets/gereedschappen/handschaaf.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU008",
+    "pad": "assets/gereedschappen/blokschaaf.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU009",
+    "pad": "assets/gereedschappen/rasp.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU010",
+    "pad": "assets/gereedschappen/houtvijl.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU011",
+    "pad": "assets/gereedschappen/schuurblok.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU012",
+    "pad": "assets/gereedschappen/tacker.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU013",
+    "pad": "assets/gereedschappen/deuvelmal.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU014",
+    "pad": "assets/gereedschappen/deuvelmarkeerder.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU015",
+    "pad": "assets/gereedschappen/verstekbak.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU016",
+    "pad": "assets/gereedschappen/spijkertrekker.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "HOU017",
+    "pad": "assets/gereedschappen/koevoet.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL001",
+    "pad": "assets/gereedschappen/metaalschaar.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL002",
+    "pad": "assets/gereedschappen/blikschaar.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL003",
+    "pad": "assets/gereedschappen/betonstaalschaar.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL004",
+    "pad": "assets/gereedschappen/betonschaar.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL005",
+    "pad": "assets/gereedschappen/plaatschaar.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL006",
+    "pad": "assets/gereedschappen/junior-ijzerzaag.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL007",
+    "pad": "assets/gereedschappen/platte-vijl.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL008",
+    "pad": "assets/gereedschappen/ronde-vijl.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL009",
+    "pad": "assets/gereedschappen/halfronde-vijl.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL010",
+    "pad": "assets/gereedschappen/driehoeksvijl.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL011",
+    "pad": "assets/gereedschappen/naaldvijl.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL012",
+    "pad": "assets/gereedschappen/ontbramer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL013",
+    "pad": "assets/gereedschappen/draadtap.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL014",
+    "pad": "assets/gereedschappen/snijplaat.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL015",
+    "pad": "assets/gereedschappen/wringijzer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL016",
+    "pad": "assets/gereedschappen/snijplaathouder.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL017",
+    "pad": "assets/gereedschappen/popnageltang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL018",
+    "pad": "assets/gereedschappen/blindklinkmoertang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL019",
+    "pad": "assets/gereedschappen/plaatbuigtang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "MTL020",
+    "pad": "assets/gereedschappen/buigijzer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU001",
+    "pad": "assets/gereedschappen/metseltroffel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU002",
+    "pad": "assets/gereedschappen/voegspijker.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU003",
+    "pad": "assets/gereedschappen/voegtroffel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU004",
+    "pad": "assets/gereedschappen/pleisterspaan.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU005",
+    "pad": "assets/gereedschappen/raapspaan.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU006",
+    "pad": "assets/gereedschappen/rei.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU007",
+    "pad": "assets/gereedschappen/tegelsnijder.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU008",
+    "pad": "assets/gereedschappen/tegeltang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU009",
+    "pad": "assets/gereedschappen/lijmkam.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU010",
+    "pad": "assets/gereedschappen/voegspaan.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU011",
+    "pad": "assets/gereedschappen/plamuurmes.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU012",
+    "pad": "assets/gereedschappen/kitpistool.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU013",
+    "pad": "assets/gereedschappen/kitstrijker.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU014",
+    "pad": "assets/gereedschappen/verfkrabber.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU015",
+    "pad": "assets/gereedschappen/kwast.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU016",
+    "pad": "assets/gereedschappen/verfroller.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU017",
+    "pad": "assets/gereedschappen/verfbak.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "BOU018",
+    "pad": "assets/gereedschappen/roerstaaf.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS001",
+    "pad": "assets/gereedschappen/buigveer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS002",
+    "pad": "assets/gereedschappen/pijpenbuiger.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS003",
+    "pad": "assets/gereedschappen/buigtang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS004",
+    "pad": "assets/gereedschappen/pijpsnijder.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS005",
+    "pad": "assets/gereedschappen/kunststofbuisschaar.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS006",
+    "pad": "assets/gereedschappen/pijptang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS007",
+    "pad": "assets/gereedschappen/perstang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS008",
+    "pad": "assets/gereedschappen/felsgereedschap.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS009",
+    "pad": "assets/gereedschappen/buisontbramer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS010",
+    "pad": "assets/gereedschappen/trekveer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS011",
+    "pad": "assets/gereedschappen/kabeltrekstokken.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS012",
+    "pad": "assets/gereedschappen/kabeltrekkous.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS013",
+    "pad": "assets/gereedschappen/wartelsleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS014",
+    "pad": "assets/gereedschappen/kraansleutel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS015",
+    "pad": "assets/gereedschappen/wastafeltang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS016",
+    "pad": "assets/gereedschappen/inspectiespiegel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS017",
+    "pad": "assets/gereedschappen/inspectiecamera.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "INS018",
+    "pad": "assets/gereedschappen/sleuvenfrees.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT001",
+    "pad": "assets/gereedschappen/striptang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT002",
+    "pad": "assets/gereedschappen/automatische-striptang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT003",
+    "pad": "assets/gereedschappen/ontmantelmes.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT004",
+    "pad": "assets/gereedschappen/kabelmes.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT005",
+    "pad": "assets/gereedschappen/adereindhulzentang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT006",
+    "pad": "assets/gereedschappen/kabelschoentang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT007",
+    "pad": "assets/gereedschappen/krimptang-elektrisch.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT008",
+    "pad": "assets/gereedschappen/vde-schroevendraaier.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT009",
+    "pad": "assets/gereedschappen/vde-combinatietang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT010",
+    "pad": "assets/gereedschappen/vde-zijkniptang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT011",
+    "pad": "assets/gereedschappen/vde-punttang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT012",
+    "pad": "assets/gereedschappen/enkelpolige-spanningszoeker.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT013",
+    "pad": "assets/gereedschappen/contactloze-spanningszoeker.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT014",
+    "pad": "assets/gereedschappen/tweepolige-spanningstester.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT015",
+    "pad": "assets/gereedschappen/multimeter.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT016",
+    "pad": "assets/gereedschappen/stroomtang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT017",
+    "pad": "assets/gereedschappen/continuiteitstester.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELT018",
+    "pad": "assets/gereedschappen/isolatieweerstandsmeter.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE001",
+    "pad": "assets/gereedschappen/precisieschroevendraaier.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE002",
+    "pad": "assets/gereedschappen/elektronicatang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE003",
+    "pad": "assets/gereedschappen/precisiezijkniptang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE004",
+    "pad": "assets/gereedschappen/pincet.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE005",
+    "pad": "assets/gereedschappen/antistatisch-pincet.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE006",
+    "pad": "assets/gereedschappen/derde-hand.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE007",
+    "pad": "assets/gereedschappen/vergrootlamp.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE008",
+    "pad": "assets/gereedschappen/printplaathouder.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE009",
+    "pad": "assets/gereedschappen/microscoop.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE010",
+    "pad": "assets/gereedschappen/soldeerbout.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE011",
+    "pad": "assets/gereedschappen/soldeerstation.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE012",
+    "pad": "assets/gereedschappen/heteluchtsoldeerstation.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE013",
+    "pad": "assets/gereedschappen/desoldeerpomp.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE014",
+    "pad": "assets/gereedschappen/desoldeerlitze.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE015",
+    "pad": "assets/gereedschappen/oscilloscoop.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE016",
+    "pad": "assets/gereedschappen/labvoeding.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE017",
+    "pad": "assets/gereedschappen/componententester.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ELE018",
+    "pad": "assets/gereedschappen/logic-analyzer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT001",
+    "pad": "assets/gereedschappen/spudger.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT002",
+    "pad": "assets/gereedschappen/openingsplectrum.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT003",
+    "pad": "assets/gereedschappen/zuignap.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT004",
+    "pad": "assets/gereedschappen/kunststof-openingsgereedschap.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT005",
+    "pad": "assets/gereedschappen/precisiebits.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT006",
+    "pad": "assets/gereedschappen/schroevenbakje.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT007",
+    "pad": "assets/gereedschappen/magnetische-schroevenmat.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT008",
+    "pad": "assets/gereedschappen/schroevenpakker.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT009",
+    "pad": "assets/gereedschappen/antistatische-borstel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT010",
+    "pad": "assets/gereedschappen/koelpastaspreader.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT011",
+    "pad": "assets/gereedschappen/voedingstester.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT012",
+    "pad": "assets/gereedschappen/post-testkaart.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT013",
+    "pad": "assets/gereedschappen/usb-spanningsmeter.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT014",
+    "pad": "assets/gereedschappen/esd-tester.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT015",
+    "pad": "assets/gereedschappen/perslucht.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT016",
+    "pad": "assets/gereedschappen/elektrische-luchtblazer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT017",
+    "pad": "assets/gereedschappen/esd-polsband.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "ICT018",
+    "pad": "assets/gereedschappen/esd-mat.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET001",
+    "pad": "assets/gereedschappen/rj45-krimptang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET002",
+    "pad": "assets/gereedschappen/lsa-tang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET003",
+    "pad": "assets/gereedschappen/netwerkkabelstripper.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET004",
+    "pad": "assets/gereedschappen/netwerkkabelschaar.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET005",
+    "pad": "assets/gereedschappen/glasvezelstripper.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET006",
+    "pad": "assets/gereedschappen/cleaver.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET007",
+    "pad": "assets/gereedschappen/glasvezellasmachine.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET008",
+    "pad": "assets/gereedschappen/glasvezelreiniger.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET009",
+    "pad": "assets/gereedschappen/kabelbindertang.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET010",
+    "pad": "assets/gereedschappen/labelprinter.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET011",
+    "pad": "assets/gereedschappen/netwerkkabeltester.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET012",
+    "pad": "assets/gereedschappen/poe-tester.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET013",
+    "pad": "assets/gereedschappen/netwerkkabelcertificeerder.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET014",
+    "pad": "assets/gereedschappen/kabelzoeker.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET015",
+    "pad": "assets/gereedschappen/toongenerator.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET016",
+    "pad": "assets/gereedschappen/inductieve-probe.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "NET017",
+    "pad": "assets/gereedschappen/optische-vermogensmeter.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI001",
+    "pad": "assets/gereedschappen/veiligheidsbril.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI002",
+    "pad": "assets/gereedschappen/gelaatsscherm.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI003",
+    "pad": "assets/gereedschappen/gehoorbescherming.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI004",
+    "pad": "assets/gereedschappen/werkhandschoenen.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI005",
+    "pad": "assets/gereedschappen/veiligheidsschoenen.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI006",
+    "pad": "assets/gereedschappen/stofmasker.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI007",
+    "pad": "assets/gereedschappen/werkplaatslamp.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI008",
+    "pad": "assets/gereedschappen/afzuiging.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI009",
+    "pad": "assets/gereedschappen/kabelhaspel.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI010",
+    "pad": "assets/gereedschappen/ehbo-koffer.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI011",
+    "pad": "assets/gereedschappen/oogspoelfles.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI012",
+    "pad": "assets/gereedschappen/brandblusser.webp",
+    "status": "nog-te-maken"
+  },
+  {
+    "gereedschap_id": "VEI013",
+    "pad": "assets/gereedschappen/blusdeken.webp",
+    "status": "nog-te-maken"
+  }
+]

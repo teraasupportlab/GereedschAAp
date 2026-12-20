@@ -1,0 +1,778 @@
+[
+  {
+    "id": "ALG001",
+    "naam": "Klauwhamer",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om spijkers inslaan en verwijderen.",
+    "wanneer": "spijkers inslaan en verwijderen",
+    "werkwijze": [
+      "Houd de steel stevig vast",
+      "Tik de spijker eerst voorzichtig vast",
+      "Sla recht op de kop",
+      "Gebruik de klauw om een spijker uit te trekken"
+    ],
+    "veiligheid": "Gebruik een veiligheidsbril en controleer de steel",
+    "veelgemaakte_fouten": [
+      "Slaan met de zijkant van de kop"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/klauwhamer.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de klauwhamer. Gebruik dit gereedschap om spijkers inslaan en verwijderen. Gebruik een veiligheidsbril en controleer de steel.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een klauwhamer?",
+        "antwoord": "spijkers inslaan en verwijderen"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Slaan met de zijkant van de kop"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Gebruik een veiligheidsbril en controleer de steel"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG002",
+    "naam": "Moker",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om zwaar slagwerk met een geschikte beitel.",
+    "wanneer": "zwaar slagwerk met een geschikte beitel",
+    "werkwijze": [
+      "Controleer kop en steel",
+      "Zet het werkstuk stabiel vast",
+      "Sla gecontroleerd op het geschikte slaggereedschap"
+    ],
+    "veiligheid": "Draag oogbescherming en houd omstanders op afstand",
+    "veelgemaakte_fouten": [
+      "Een beschadigde beitel gebruiken"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/moker.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de moker. Gebruik dit gereedschap om zwaar slagwerk met een geschikte beitel. Draag oogbescherming en houd omstanders op afstand.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een moker?",
+        "antwoord": "zwaar slagwerk met een geschikte beitel"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Een beschadigde beitel gebruiken"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Draag oogbescherming en houd omstanders op afstand"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG003",
+    "naam": "Platte schroevendraaier",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om sleufschroeven draaien.",
+    "wanneer": "sleufschroeven draaien",
+    "werkwijze": [
+      "Kies een passende bladbreedte",
+      "Plaats het blad volledig in de sleuf",
+      "Draai met gecontroleerde druk"
+    ],
+    "veiligheid": "Gebruik niet als beitel of hefboom",
+    "veelgemaakte_fouten": [
+      "Een te smal blad kiezen"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/platte-schroevendraaier.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de platte schroevendraaier. Gebruik dit gereedschap om sleufschroeven draaien. Gebruik niet als beitel of hefboom.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een platte schroevendraaier?",
+        "antwoord": "sleufschroeven draaien"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Een te smal blad kiezen"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Gebruik niet als beitel of hefboom"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG004",
+    "naam": "Phillips-schroevendraaier",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om PH-kruiskopschroeven draaien.",
+    "wanneer": "PH-kruiskopschroeven draaien",
+    "werkwijze": [
+      "Kies de passende PH-maat",
+      "Plaats de punt recht in de kop",
+      "Draai met lichte axiale druk"
+    ],
+    "veiligheid": "Zet het werkstuk vast",
+    "veelgemaakte_fouten": [
+      "Een PZ-bit gebruiken"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/phillips-schroevendraaier.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de phillips-schroevendraaier. Gebruik dit gereedschap om PH-kruiskopschroeven draaien. Zet het werkstuk vast.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een phillips-schroevendraaier?",
+        "antwoord": "PH-kruiskopschroeven draaien"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Een PZ-bit gebruiken"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Zet het werkstuk vast"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG005",
+    "naam": "Pozidriv-schroevendraaier",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om PZ-kruiskopschroeven draaien.",
+    "wanneer": "PZ-kruiskopschroeven draaien",
+    "werkwijze": [
+      "Herken de extra markeringen op de schroefkop",
+      "Kies de juiste PZ-maat",
+      "Draai recht op de schroef"
+    ],
+    "veiligheid": "Gebruik een onbeschadigde punt",
+    "veelgemaakte_fouten": [
+      "PH en PZ verwisselen"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/pozidriv-schroevendraaier.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de pozidriv-schroevendraaier. Gebruik dit gereedschap om PZ-kruiskopschroeven draaien. Gebruik een onbeschadigde punt.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een pozidriv-schroevendraaier?",
+        "antwoord": "PZ-kruiskopschroeven draaien"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "PH en PZ verwisselen"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Gebruik een onbeschadigde punt"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG006",
+    "naam": "Torx-schroevendraaier",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om schroeven met een zespuntige ster draaien.",
+    "wanneer": "schroeven met een zespuntige ster draaien",
+    "werkwijze": [
+      "Kies de passende T-maat",
+      "Steek de punt volledig in de kop",
+      "Draai gecontroleerd"
+    ],
+    "veiligheid": "Forceer een vastzittende schroef niet",
+    "veelgemaakte_fouten": [
+      "Een te kleine maat gebruiken"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/torx-schroevendraaier.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de torx-schroevendraaier. Gebruik dit gereedschap om schroeven met een zespuntige ster draaien. Forceer een vastzittende schroef niet.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een torx-schroevendraaier?",
+        "antwoord": "schroeven met een zespuntige ster draaien"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Een te kleine maat gebruiken"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Forceer een vastzittende schroef niet"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG007",
+    "naam": "Combinatietang",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om kleine onderdelen vastpakken en geschikte draad knippen.",
+    "wanneer": "kleine onderdelen vastpakken en geschikte draad knippen",
+    "werkwijze": [
+      "Kies het grijpvlak of snijvlak",
+      "Plaats het materiaal tussen de bekken",
+      "Knijp gecontroleerd"
+    ],
+    "veiligheid": "Werk niet aan onder spanning staande delen",
+    "veelgemaakte_fouten": [
+      "Moeren beschadigen met de bekken"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/combinatietang.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de combinatietang. Gebruik dit gereedschap om kleine onderdelen vastpakken en geschikte draad knippen. Werk niet aan onder spanning staande delen.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een combinatietang?",
+        "antwoord": "kleine onderdelen vastpakken en geschikte draad knippen"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Moeren beschadigen met de bekken"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Werk niet aan onder spanning staande delen"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG008",
+    "naam": "Waterpomptang",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om buizen en ronde onderdelen vastpakken.",
+    "wanneer": "buizen en ronde onderdelen vastpakken",
+    "werkwijze": [
+      "Stel de bekopening in",
+      "Plaats de bekken om het onderdeel",
+      "Knijp en draai gecontroleerd"
+    ],
+    "veiligheid": "Let op knelgevaar",
+    "veelgemaakte_fouten": [
+      "Een passende sleutel vervangen door de tang"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/waterpomptang.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de waterpomptang. Gebruik dit gereedschap om buizen en ronde onderdelen vastpakken. Let op knelgevaar.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een waterpomptang?",
+        "antwoord": "buizen en ronde onderdelen vastpakken"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Een passende sleutel vervangen door de tang"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Let op knelgevaar"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG009",
+    "naam": "Zijkniptang",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om geschikte draad afknippen.",
+    "wanneer": "geschikte draad afknippen",
+    "werkwijze": [
+      "Controleer de toegestane draaddikte",
+      "Plaats de draad tussen de snijkanten",
+      "Knip gecontroleerd"
+    ],
+    "veiligheid": "Draag oogbescherming tegen wegschietende stukjes",
+    "veelgemaakte_fouten": [
+      "Gehard staal knippen met een ongeschikte tang"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/zijkniptang.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de zijkniptang. Gebruik dit gereedschap om geschikte draad afknippen. Draag oogbescherming tegen wegschietende stukjes.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een zijkniptang?",
+        "antwoord": "geschikte draad afknippen"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Gehard staal knippen met een ongeschikte tang"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Draag oogbescherming tegen wegschietende stukjes"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG010",
+    "naam": "Punttang",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om kleine onderdelen op moeilijk bereikbare plaatsen grijpen.",
+    "wanneer": "kleine onderdelen op moeilijk bereikbare plaatsen grijpen",
+    "werkwijze": [
+      "Plaats de punten rond het onderdeel",
+      "Knijp voorzichtig",
+      "Verplaats het onderdeel"
+    ],
+    "veiligheid": "Vermijd spanningvoerende delen",
+    "veelgemaakte_fouten": [
+      "De punten als hefboom gebruiken"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/punttang.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de punttang. Gebruik dit gereedschap om kleine onderdelen op moeilijk bereikbare plaatsen grijpen. Vermijd spanningvoerende delen.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een punttang?",
+        "antwoord": "kleine onderdelen op moeilijk bereikbare plaatsen grijpen"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "De punten als hefboom gebruiken"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Vermijd spanningvoerende delen"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG011",
+    "naam": "Steeksleutel",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om zeskantmoeren en bouten draaien.",
+    "wanneer": "zeskantmoeren en bouten draaien",
+    "werkwijze": [
+      "Kies de juiste sleutelmaat",
+      "Schuif de bek volledig om de moer",
+      "Draai gecontroleerd"
+    ],
+    "veiligheid": "Trek waar mogelijk naar je toe met vrije bewegingsruimte",
+    "veelgemaakte_fouten": [
+      "Een te grote sleutel gebruiken"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/steeksleutel.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de steeksleutel. Gebruik dit gereedschap om zeskantmoeren en bouten draaien. Trek waar mogelijk naar je toe met vrije bewegingsruimte.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een steeksleutel?",
+        "antwoord": "zeskantmoeren en bouten draaien"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Een te grote sleutel gebruiken"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Trek waar mogelijk naar je toe met vrije bewegingsruimte"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG012",
+    "naam": "Ringsleutel",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om zeskantmoeren stevig omsluiten en draaien.",
+    "wanneer": "zeskantmoeren stevig omsluiten en draaien",
+    "werkwijze": [
+      "Kies de juiste maat",
+      "Plaats de ring volledig over de moer",
+      "Draai gecontroleerd"
+    ],
+    "veiligheid": "Gebruik geen geïmproviseerde verlenging",
+    "veelgemaakte_fouten": [
+      "De ring slechts gedeeltelijk plaatsen"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/ringsleutel.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de ringsleutel. Gebruik dit gereedschap om zeskantmoeren stevig omsluiten en draaien. Gebruik geen geïmproviseerde verlenging.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een ringsleutel?",
+        "antwoord": "zeskantmoeren stevig omsluiten en draaien"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "De ring slechts gedeeltelijk plaatsen"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Gebruik geen geïmproviseerde verlenging"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG013",
+    "naam": "Verstelbare moersleutel",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om moeren van verschillende maten draaien.",
+    "wanneer": "moeren van verschillende maten draaien",
+    "werkwijze": [
+      "Stel de bek zonder speling af",
+      "Plaats de sleutel volledig",
+      "Belast volgens de aangegeven richting"
+    ],
+    "veiligheid": "Controleer de verstelbare bek",
+    "veelgemaakte_fouten": [
+      "Met speling draaien"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/verstelbare-moersleutel.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de verstelbare moersleutel. Gebruik dit gereedschap om moeren van verschillende maten draaien. Controleer de verstelbare bek.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een verstelbare moersleutel?",
+        "antwoord": "moeren van verschillende maten draaien"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Met speling draaien"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Controleer de verstelbare bek"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG014",
+    "naam": "Inbussleutel",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om schroeven met binnenzeskant draaien.",
+    "wanneer": "schroeven met binnenzeskant draaien",
+    "werkwijze": [
+      "Kies de juiste maat",
+      "Steek de sleutel volledig in de kop",
+      "Draai gecontroleerd"
+    ],
+    "veiligheid": "Gebruik geen buis als verlenging",
+    "veelgemaakte_fouten": [
+      "Metrische en inchmaten verwisselen"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/inbussleutel.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de inbussleutel. Gebruik dit gereedschap om schroeven met binnenzeskant draaien. Gebruik geen buis als verlenging.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een inbussleutel?",
+        "antwoord": "schroeven met binnenzeskant draaien"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Metrische en inchmaten verwisselen"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Gebruik geen buis als verlenging"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG015",
+    "naam": "Rolmaat",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om lengtes en afstanden meten.",
+    "wanneer": "lengtes en afstanden meten",
+    "werkwijze": [
+      "Haak het uiteinde aan de rand",
+      "Trek het lint recht",
+      "Lees de maat af",
+      "Laat het lint rustig teruglopen"
+    ],
+    "veiligheid": "Let op scherpe lintranden",
+    "veelgemaakte_fouten": [
+      "Schuin meten"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/rolmaat.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de rolmaat. Gebruik dit gereedschap om lengtes en afstanden meten. Let op scherpe lintranden.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een rolmaat?",
+        "antwoord": "lengtes en afstanden meten"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Schuin meten"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Let op scherpe lintranden"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG016",
+    "naam": "Duimstok",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om lengtes meten met een uitklapbare maatlat.",
+    "wanneer": "lengtes meten met een uitklapbare maatlat",
+    "werkwijze": [
+      "Klap de benodigde delen uit",
+      "Leg de maatlat recht langs het werkstuk",
+      "Lees de maat af"
+    ],
+    "veiligheid": "Let op vingers bij het inklappen",
+    "veelgemaakte_fouten": [
+      "Met een scheef scharnier meten"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/duimstok.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de duimstok. Gebruik dit gereedschap om lengtes meten met een uitklapbare maatlat. Let op vingers bij het inklappen.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een duimstok?",
+        "antwoord": "lengtes meten met een uitklapbare maatlat"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Met een scheef scharnier meten"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Let op vingers bij het inklappen"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG017",
+    "naam": "Waterpas",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om horizontale en verticale uitlijning controleren.",
+    "wanneer": "horizontale en verticale uitlijning controleren",
+    "werkwijze": [
+      "Plaats op een schoon vlak",
+      "Kies de juiste libel",
+      "Stel bij tot de bel tussen de strepen staat"
+    ],
+    "veiligheid": "Controleer of de waterpas onbeschadigd is",
+    "veelgemaakte_fouten": [
+      "Op vuil of een oneffen rand meten"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/waterpas.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de waterpas. Gebruik dit gereedschap om horizontale en verticale uitlijning controleren. Controleer of de waterpas onbeschadigd is.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een waterpas?",
+        "antwoord": "horizontale en verticale uitlijning controleren"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Op vuil of een oneffen rand meten"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Controleer of de waterpas onbeschadigd is"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG018",
+    "naam": "Stanleymes",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om geschikt plaatmateriaal en verpakkingen snijden.",
+    "wanneer": "geschikt plaatmateriaal en verpakkingen snijden",
+    "werkwijze": [
+      "Gebruik een scherp geschikt mes",
+      "Leg materiaal op een snijmat",
+      "Snijd van het lichaam af",
+      "Berg het mes veilig op"
+    ],
+    "veiligheid": "Houd de vrije hand buiten de snijlijn",
+    "veelgemaakte_fouten": [
+      "Met te veel uitgeschoven mes snijden"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/stanleymes.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de stanleymes. Gebruik dit gereedschap om geschikt plaatmateriaal en verpakkingen snijden. Houd de vrije hand buiten de snijlijn.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een stanleymes?",
+        "antwoord": "geschikt plaatmateriaal en verpakkingen snijden"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Met te veel uitgeschoven mes snijden"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Houd de vrije hand buiten de snijlijn"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG019",
+    "naam": "Handzaag",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om hout op maat zagen.",
+    "wanneer": "hout op maat zagen",
+    "werkwijze": [
+      "Teken de zaaglijn af",
+      "Klem het hout vast",
+      "Begin met rustige slagen",
+      "Zaag langs de lijn"
+    ],
+    "veiligheid": "Houd handen buiten de zaaglijn",
+    "veelgemaakte_fouten": [
+      "Los materiaal zagen"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/handzaag.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de handzaag. Gebruik dit gereedschap om hout op maat zagen. Houd handen buiten de zaaglijn.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een handzaag?",
+        "antwoord": "hout op maat zagen"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Los materiaal zagen"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Houd handen buiten de zaaglijn"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG020",
+    "naam": "IJzerzaag",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om geschikte metalen profielen zagen.",
+    "wanneer": "geschikte metalen profielen zagen",
+    "werkwijze": [
+      "Kies een geschikt zaagblad",
+      "Span het blad volgens de houder",
+      "Klem het werkstuk",
+      "Zaag gelijkmatig"
+    ],
+    "veiligheid": "Draag oogbescherming",
+    "veelgemaakte_fouten": [
+      "Een los zaagblad gebruiken"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/ijzerzaag.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de ijzerzaag. Gebruik dit gereedschap om geschikte metalen profielen zagen. Draag oogbescherming.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een ijzerzaag?",
+        "antwoord": "geschikte metalen profielen zagen"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Een los zaagblad gebruiken"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Draag oogbescherming"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG021",
+    "naam": "Vijl",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om bramen verwijderen en materiaal bijwerken.",
+    "wanneer": "bramen verwijderen en materiaal bijwerken",
+    "werkwijze": [
+      "Kies de juiste vijl",
+      "Klem het werkstuk",
+      "Vijl met gecontroleerde slagen"
+    ],
+    "veiligheid": "Gebruik een vijl met stevig handvat",
+    "veelgemaakte_fouten": [
+      "Een vijl zonder handvat gebruiken"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/vijl.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de vijl. Gebruik dit gereedschap om bramen verwijderen en materiaal bijwerken. Gebruik een vijl met stevig handvat.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een vijl?",
+        "antwoord": "bramen verwijderen en materiaal bijwerken"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Een vijl zonder handvat gebruiken"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Gebruik een vijl met stevig handvat"
+      }
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "ALG022",
+    "naam": "Accuboormachine",
+    "categorie": "algemeen",
+    "waarom": "Gebruik dit gereedschap om gaten boren en schroeven indraaien.",
+    "wanneer": "gaten boren en schroeven indraaien",
+    "werkwijze": [
+      "Kies passende boor of bit",
+      "Plaats deze stevig",
+      "Stel snelheid en functie in",
+      "Werk gecontroleerd"
+    ],
+    "veiligheid": "Verwijder de accu bij wisselen van hulpstukken en draag oogbescherming",
+    "veelgemaakte_fouten": [
+      "Een verkeerde boor voor het materiaal kiezen"
+    ],
+    "onderhoud": "Maak schoon na gebruik, controleer op beschadigingen en berg droog op.",
+    "afbeelding": "assets/gereedschappen/accuboormachine.webp",
+    "animatie": null,
+    "uitspraak": "Dit is de accuboormachine. Gebruik dit gereedschap om gaten boren en schroeven indraaien. Verwijder de accu bij wisselen van hulpstukken en draag oogbescherming.",
+    "vragen": [
+      {
+        "vraag": "Waarvoor gebruik je een accuboormachine?",
+        "antwoord": "gaten boren en schroeven indraaien"
+      },
+      {
+        "vraag": "Welke fout moet je vermijden bij dit gereedschap?",
+        "antwoord": "Een verkeerde boor voor het materiaal kiezen"
+      },
+      {
+        "vraag": "Welke veiligheidsmaatregel geldt hier?",
+        "antwoord": "Verwijder de accu bij wisselen van hulpstukken en draag oogbescherming"
+      }
+    ],
+    "status": "concept"
+  }
+]

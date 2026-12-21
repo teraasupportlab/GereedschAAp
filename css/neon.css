@@ -287,3 +287,74 @@ nav button.active,nav button.active:hover{
 @media(prefers-reduced-motion:reduce){
   button,.button{transition:none}
 }
+
+/* V8 – kleurrijke lichtomgeving over de gehele werkplaats.
+   Elke ruimte heeft een eigen verzadigd, maar leesbaar kleurverloop. */
+#frame {
+  --room-left:#126177;
+  --room-mid:#274e91;
+  --room-right:#633d86;
+}
+#frame:has(nav [data-view="home"].active) {
+  --room-left:#116e82;--room-mid:#285ba1;--room-right:#73418c;
+}
+#frame:has(nav [data-view="catalog"].active) {
+  --room-left:#126d80;--room-mid:#216792;--room-right:#364ca1;
+}
+#frame:has(nav [data-view="instruct"].active) {
+  --room-left:#145d8f;--room-mid:#3655aa;--room-right:#6744a0;
+}
+#frame:has(nav [data-view="bench"].active) {
+  --room-left:#8b4a32;--room-mid:#764566;--room-right:#3d508f;
+}
+#frame:has(nav [data-view="quiz"].active) {
+  --room-left:#84416f;--room-mid:#6c4a99;--room-right:#355ca0;
+}
+#frame:has(nav [data-view="tasks"].active) {
+  --room-left:#65468f;--room-mid:#5545a6;--room-right:#236a9a;
+}
+#frame:has(nav [data-view="stock"].active) {
+  --room-left:#146d58;--room-mid:#216b80;--room-right:#3656a0;
+}
+#frame:has(nav [data-view="progress"].active) {
+  --room-left:#7d5c2e;--room-mid:#4b5984;--room-right:#236b89;
+}
+body {
+  background:
+    radial-gradient(ellipse at 10% 12%,#15bde747,transparent 58%),
+    radial-gradient(ellipse at 88% 88%,#a154ed48,transparent 58%),
+    linear-gradient(130deg,#165a7c 0%,#1d386b 52%,#553779 100%);
+}
+#content {
+  background:
+    radial-gradient(ellipse at 99% 7%,rgb(var(--accent-rgb) / .31),transparent 47%),
+    radial-gradient(ellipse at 0% 100%,#6acbff36,transparent 55%),
+    linear-gradient(116deg,var(--room-left) 0%,var(--room-mid) 53%,var(--room-right) 100%);
+}
+nav {
+  background:linear-gradient(164deg,#185c74 0%,#274977 55%,#44366f 100%);
+}
+.topbar {
+  background:linear-gradient(106deg,#14617b 0%,#254982 52%,#573778 100%);
+}
+footer {
+  background:linear-gradient(98deg,#175a70 0%,#294771 65%,#513973 100%);
+}
+.home-hero {
+  background:
+    linear-gradient(90deg,#174968e8 0%,#254c8ca0 53%,#8d4a9a60 100%),
+    radial-gradient(ellipse at right,#ffca7557,transparent 58%),
+    url(../assets/achtergronden/werkplaats.png) center 48%/cover no-repeat;
+}
+.intro-stage {
+  /* Kleurlicht op de originele werkplaatsfoto, zonder de afbeelding te vervangen. */
+  background:
+    radial-gradient(ellipse at 13% 8%,#28deff82,transparent 54%),
+    radial-gradient(ellipse at 88% 84%,#d26bfa73,transparent 48%),
+    radial-gradient(ellipse at 80% 6%,#ffb85056,transparent 40%),
+    linear-gradient(108deg,#145b8bb8 0%,#3f56a97d 51%,#653b9885 100%),
+    url(../assets/achtergronden/werkplaats.png) center/cover no-repeat;
+}
+.intro-panel {
+  background:linear-gradient(125deg,#225b78f5 0%,#2b4978f7 65%,#513f78f0 100%);
+}

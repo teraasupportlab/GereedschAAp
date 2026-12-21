@@ -43,85 +43,119 @@ window.GereedschapDemonstraties=(()=>{
  }
  function lcd(c,x,y,w,h,value){
   rnd(c,x,y,w,h,3,gradient(c,0,y,0,y+h,[[0,'#a2b9a2'],[.16,'#c4d2ba'],[.45,'#becfb7'],[.95,'#a7bba5']]),'#43584f');
-  const str=value.toFixed(2),sc=Math.min(1.05,h/23),len=str.replace('.','').length*(12*sc)+4*sc;let dx=x+w-18-len,dy=y+(h-17*sc)/2;
+  const str=(Math.abs(value)<.005?0:value).toFixed(2),sc=Math.min(1.05,h/23),len=str.replace('.','').length*(12*sc)+4*sc;let dx=x+w-18-len,dy=y+(h-17*sc)/2;
   for(const a of str){if(a==='.'){circle(c,dx+1.6*sc,dy+17*sc,1.2*sc,'#202c25');dx+=4*sc}else{lcdDigit(c,dx,dy,sc,a);dx+=12*sc}}
   label(c,'mm',x+w-7,y+6,'#293b31',6.5,'right',true);
   line(c,x+3,y+2,x+w-3,y+2,'#dce7d4',.6)
  }
  function block(c,x,y,w,h){
   shadow(c,()=>rect(c,x,y,w,h,'#8d969b'),5);
-  poly(c,[[x,y],[x+5,y-5],[x+w+5,y-5],[x+w,y]],'#d0d5d6','#dee6e6');
-  poly(c,[[x+w,y],[x+w+5,y-5],[x+w+5,y+h-5],[x+w,y+h]],'#526772','#b9c9cf');
+  poly(c,[[x,y],[x+5,y-5],[x+w-5,y-5],[x+w,y]],'#d0d5d6','#dee6e6');
   rect(c,x,y,w,h,gradient(c,0,y,0,y+h,[[0,'#72858d'],[.28,'#8e9ba1'],[.75,'#4c6069'],[1,'#697d86']]),'#d5e0e1');
   brushed(c,x+1,y+1,w-2,h-2);label(c,'Werkstuk',x+w/2,y+h/2,'#e1e9ed',7.4);
  }
- function caliper(c,s,p){
-  // Scale geometry: 2.25 drawing pixels per mm, so the 24 mm sample = 54 pixels.
-  const scale=2.25,datum=59,inside=s===3,opening=inside?6+26*ease(p):s===0?16*(1-ease(p)):s===1?52-28*ease(p):24;
-  const x=datum+opening*scale,bt=69,railEnd=392;
-  // Flat stainless beam behind the moving carriage. Printed ticks correspond to its mk/mm scale.
+ // The internal and external measuring faces share one geometric datum.
+ // The internal blades are offset in thickness and nest at zero.
+ const caliperScale=2.05,caliperDatum=55,caliperTarget=32;
+ function caliperPosition(s,p,options={}){
+  const inset=s===3,manual=Number.isFinite(options.opening);
+  const opening=manual?Math.max(s===1||s===2?24:0,Math.min(s===3?32:s===0?16:52,options.opening)):
+   inset?32*ease((p-.34)/.58):s===0?16*(1-ease(p/.94)):s===1?52-28*ease(p):24;
+  const insertion=inset?(manual?1:ease(p/.34)):1;
+  return {opening,insertion,value:Math.max(0,opening)+(options.offset||0)};
+ }
+ function caliper(c,s,p,options={}){
+  const pos=caliperPosition(s,p,options),{opening,insertion,value}=pos,inside=s===3,scale=caliperScale;
+  const left=caliperDatum,right=left+caliperTarget*scale,mid=(left+right)/2;
+  const offsetX=inside?(32-opening)*scale/2:0,offsetY=inside?29*(1-insertion):0;
+  const d=caliperDatum,x=d+opening*scale,bt=69,railEnd=363;
+  if(inside){
+   // Cutaway of ONE hollow cylindrical sleeve. Only the rear half and the two
+   // sectioned walls are drawn, so the two internal jaws remain visible.
+   const wall=15,top=21,bottom=52,cx=mid,rx=(right-left)/2+wall;
+   c.save();
+   ellipse(c,cx,top,rx,7,'#8fa6b0','#d3e2e8');
+   rect(c,left-wall,top,2*rx,bottom-top,gradient(c,0,top,0,bottom,[[0,'#506c7a'],[.47,'#324b59'],[1,'#78929d']]));
+   ellipse(c,cx,bottom,rx,7,'#3b5562','#a3bac7');
+   rect(c,left,top,right-left,bottom-top,gradient(c,left,0,right,0,[[0,'#263b49'],[.5,'#4e6775'],[1,'#283f4c']]));
+   ellipse(c,cx,top,(right-left)/2,4.7,'#2d424f','#a8bec8');
+   for(const a of [left-wall,right]){
+    rect(c,a,top,wall,bottom-top,steel(c,top,bottom-top),'#d0dce1');
+    c.save();c.beginPath();c.rect(a,top,wall,bottom-top);c.clip();for(let j=-wall;j<bottom-top+wall;j+=5)line(c,a,top+j,a+wall,top+j-wall,'#55727e',.6);c.restore();
+   }
+   line(c,left,top,left,bottom,'#f3f6f7',1.25);line(c,right,top,right,bottom,'#f3f6f7',1.25);
+   c.restore();
+   label(c,'Doorsnede van een buis',155,11,C.ink,9.5,'left',true);
+   arrow(c,154,17,right+7,27,C.muted);
+   // Independent, perpendicular top view: same tip positions and actual hole.
+   const bx=337,by=31,r=20.5,ir=15.5;
+   circle(c,bx,by,r,steel(c,by-r,r*2),'#cbdde5');
+   circle(c,bx,by,ir,'#223b49','#9ab4c3');
+   line(c,bx-ir,by,bx+ir,by,'#8fa9bb',.7,[2,2]);
+   if(insertion>.95){
+    const sw=opening/32*ir;
+    line(c,bx-sw,by,bx+sw,by,C.cyan,1.1);
+    circle(c,bx-sw,by,2,opening>31.95?C.green:C.cyan);
+    circle(c,bx+sw,by,2,opening>31.95?C.green:C.cyan);
+   }
+   label(c,'Bovenaanzicht boring',bx,57,C.ink,7.3);
+   label(c,'Binnenmaat meten',212,24,C.ink,11.5,'center',true);
+   label(c,insertion<.95?'Bekken inbrengen':opening<31.95?'Openen tot beide wanden':'Beide meetvlakken raken',212,37,opening>31.95?C.green:C.cyan,8.5);
+  }
+  c.save();c.translate(offsetX,offsetY);
+  // Stainless main beam, with matching distances in millimetres.
   shadow(c,()=>rnd(c,29,bt,railEnd-29,23,2,steel(c,bt,23),'#d8e1e3'),4);
   brushed(c,31,bt+1,railEnd-33,22);
-  for(let n=0;n<=147;n++){const q=datum+n*scale;if(q>railEnd-1)break;const tall=n%10===0?10:n%5===0?7:4;line(c,q,bt+1,q,bt+1+tall,'#344950',n%10===0?.85:.45);if(n%10===0)label(c,String(n),q,bt+16,'#30434c',6.4)}
+  for(let n=0;n<=150;n++){const q=d+n*scale;if(q>railEnd-1)break;const tall=n%10===0?10:n%5===0?7:4;line(c,q,bt+1,q,bt+1+tall,'#344950',n%10===0?.85:.45);if(n%10===0)label(c,String(n),q,bt+16,'#30434c',6.4)}
   line(c,31,bt+21,railEnd-2,bt+21,'#5e767f',.9);
-  // Fixed jaw: working face right at datum. Inside jaw has a pointed outward-facing nose.
-  metalPoly(c,[[29,70],[36,61],[45,60],[59,72],[59,144],[52,151],[42,147],[36,131],[29,112]],60,91);
-  // The narrow tips face OUTWARDS. The left working face lies at datum, the right at x.
-  // The overlapping tips at zero are depth-offset on an M-type caliper.
-  if(inside){
-   const right=datum+32*scale;
-   // Cross-section of a slotted block: the two inner walls are exactly 32 mm apart.
-   for(const [a,w] of [[datum-25,25],[right,25]]){
-    shadow(c,()=>rect(c,a,21,w,23,'#68808a'),3);
-    rect(c,a,21,w,23,gradient(c,0,21,0,44,[[0,'#a5bac1'],[.4,'#748e98'],[1,'#4e646e']]),'#c6d4da');
-    brushed(c,a+1,22,w-2,21);
-   }
-   line(c,datum,21,datum,44,'#dae9ec',1.3);line(c,right,21,right,44,'#dae9ec',1.3);
-  }
-  metalPoly(c,[[39,72],[39,58],[49,47],[59,42],[59,26],[64,26],[64,43],[59,52],[59,72]],26,46);
-  if(s===1||s===2)block(c,datum,105,24*scale,32);
-  // The moving jaw, small inside jaw, slider, LCD and thumb wheel are one translating assembly.
-  metalPoly(c,[[x,73],[x+18,64],[x+31,71],[x+31,107],[x+21,129],[x+13,148],[x+7,151],[x,145]],64,87);
-  metalPoly(c,[[x,72],[x,54],[x-5,43],[x-5,26],[x,26],[x,42],[x+10,47],[x+20,58],[x+20,73]],26,47);
-  // Movable housing with beveled edges and locking screw.
+  // Integral fixed head; lower right face and upper left face are the
+  // measuring edges. The blade tips taper as in real M-type calipers.
+  metalPoly(c,[[29,69],[35,64],[43,64],[43,58],[d,54],[d,24],[d+3,33],[d+10,47],[d+10,64],[d,70],[d,148],[d-8,157],[d-16,150],[29,114]],24,133);
+  // Polished external measuring land.
+  poly(c,[[d-7,112],[d,112],[d,148],[d-7,155]],gradient(c,d-7,0,d,0,[[0,'#70858f'],[1,'#c7d7dc']]),'#c6d6dc');
+  if(s===1||s===2)block(c,d,105,24*scale,32);
+  // The moving upper blade mirrors the fixed blade. Both distinct working
+  // tips are at their common datum at zero, thickness offset in depth.
+  metalPoly(c,[[x,24],[x,54],[x+11,58],[x+11,64],[x+29,68],[x+31,101],[x+24,117],[x+15,148],[x+8,157],[x,148],[x,70],[x-10,64],[x-10,47],[x-3,33]],24,133);
+  poly(c,[[x,112],[x+7,112],[x+7,155],[x,148]],gradient(c,x,0,x+7,0,[[0,'#ccd8df'],[1,'#728992']]),'#c6d6dc');
+  // Real slider and display move with both jaws.
   shadow(c,()=>rnd(c,x+6,53,91,55,7,'#394249','#1a262c'),5);
   rnd(c,x+5,51,91,55,6,gradient(c,x,51,x+94,106,[[0,'#494f53'],[.22,'#1d262c'],[.7,'#333b40'],[1,'#11191e']]),'#697b83');
-  rnd(c,x+10,56,81,31,4,'#0e191d','#58696e');lcd(c,x+13,59,75,25,opening);
-  // Three physical buttons and a small lock nut.
+  rnd(c,x+10,56,81,31,4,'#0e191d','#58696e');lcd(c,x+13,59,75,25,value);
   for(const [i,n] of ['OFF','ON','ZERO'].entries()){rnd(c,x+13+i*25,91,21,10,3,i===2?'#d3a855':'#72858e','#14232b');label(c,n,x+23.5+i*25,96,i===2?'#362e1c':'#f4fafb',5.9,'center',true)}
   rect(c,x+43,47,10,5,'#bbcad0','#556975');rnd(c,x+41,42,14,7,2,steel(c,42,7),'#677d85');
   shadow(c,()=>circle(c,x+82,109,9,steel(c,100,18),'#34464e'),3);
   for(let i=0;i<10;i++){const a=i*Math.PI/5;line(c,x+82+Math.cos(a)*5,109+Math.sin(a)*5,x+82+Math.cos(a)*8,109+Math.sin(a)*8,'#465a63',.65)}
   circle(c,x+82,109,3,'#748b96','#d4e0e3');
-  // Contact and measuring annotations outside the geometry; the jaws never pass through the sample.
   if(s===0){
    label(c,'Nulcontrole',200,13,C.ink,12,'center',true);
-   if(p>.96){line(c,datum,111,datum,145,C.green,1.4);label(c,'Meetvlakken gesloten · 0,00 mm',215,171,C.green,11,'center',true)}
-   else{arrow(c,x+12,160,datum+2,160,C.cyan);label(c,'Sluit de buitenbekken rustig',214,171,C.ink,11)}
-  }else if(s===1){
-   label(c,'Buitenmaat meten',200,13,C.ink,12,'center',true);
-   if(p>.96){line(c,datum,105,datum,137,C.green,1.1);line(c,x,105,x,137,C.green,1.1);dimension(c,datum,x,159,'24,00 mm')}
-   else{arrow(c,x,158,datum+24*scale,158,C.cyan);label(c,'Bek beweegt naar werkstuk',244,173,C.ink,10)}
-  }else if(s===2){
-   // Zoomed readable LCD, separate from the real moving display.
-   label(c,'Meetwaarde aflezen',200,13,C.ink,12,'center',true);
-   dimension(c,datum,x,159,'24,00 mm');
-   c.save();c.globalAlpha=.45+.55*ease(p);rnd(c,253,119,135,51,6,'#202c32','#a0b7bc');lcd(c,259,125,123,30,24);label(c,'digitale aflezing',320,163,C.green,9);c.restore();
-   line(c,x+78,83,275,119,C.cyan,.8,[3,3])
-  }else{
-   const right=datum+32*scale;
-   label(c,'Binnenmaat meten',277,14,C.ink,12,'center',true);
-   label(c,'Opening in werkstuk',220,36,C.muted,9.5,'left');arrow(c,215,36,right+15,34,C.cyan);
-   if(p>.96){
-    line(c,datum,27,datum,41,C.green,1.8);line(c,right,27,right,41,C.green,1.8);
-    line(c,datum,11,right,11,C.cyan,1);
-    arrow(c,(datum+right)/2,11,datum,11,C.cyan);arrow(c,(datum+right)/2,11,right,11,C.cyan);
-    label(c,'32,00 mm',(datum+right)/2,5,C.cyan,8,'center',true);
-    rnd(c,253,119,135,51,6,'#202c32','#a0b7bc');lcd(c,259,125,123,30,32);
-    label(c,'digitale aflezing',320,163,C.green,9);
-   }else{arrow(c,x+2,49,right-1,49,C.cyan);label(c,'Open de kleine bekken in de opening',222,171,C.ink,10.5)}
-   if(p>.96)label(c,'Buitenste meetvlakken raken de binnenwanden',190,181,C.green,10.5,'center',true);
+   if(opening<.005){
+    line(c,d,112,d,146,C.green,1.6);
+    label(c,Math.abs(value)<.005?'Meetvlakken gesloten · 0,00 mm':'Bekken gesloten · druk op ZERO',218,175,Math.abs(value)<.005?C.green:C.gold,11,'center',true);
+   }else{arrow(c,x+12,161,d+2,161,C.cyan);label(c,'Sluit de buitenbekken rustig',214,175,C.ink,11)}
+  }else if(s===1||s===2){
+   label(c,s===1?'Buitenmaat meten':'Meetwaarde aflezen',200,13,C.ink,12,'center',true);
+   if(opening<24.005){
+    line(c,d,112,d,137,C.green,1.1);line(c,x,112,x,137,C.green,1.1);dimension(c,d,x,165,'24,00 mm');
+   }else{arrow(c,x,160,d+24*scale,160,C.cyan);label(c,'Bek beweegt naar werkstuk',244,175,C.ink,10)}
   }
+  c.restore();
+  if(s===2||inside){
+   rnd(c,255,124,134,48,5,'#202c32','#a0b7bc');lcd(c,261,129,122,29,value);
+   label(c,'digitale aflezing',322,165,Math.abs(options.offset||0)<.005?C.green:C.gold,9);
+  }
+  if(inside&&insertion>.98){
+   const lx=d+offsetX,rx=x+offsetX;
+   if(opening<31.95){
+    arrow(c,lx-1,15,left,15,C.cyan);arrow(c,rx+1,15,right,15,C.cyan);
+   }else{
+    line(c,left,27,left,47,C.green,1.7);line(c,right,27,right,47,C.green,1.7);
+    line(c,left,15,right,15,C.cyan,1);arrow(c,mid,15,left,15,C.cyan);arrow(c,mid,15,right,15,C.cyan);
+    label(c,'32,00 mm',mid,7,C.cyan,8,'center',true);
+   }
+   label(c,opening>31.95?'Binnenbekken raken de wanden':'Beweeg de bovenbekken uit elkaar',165,181,opening>31.95?C.green:C.ink,10.5,'center',true);
+  }
+  return {...pos,zeroRect:[x+63+offsetX,91+offsetY,21,10]};
  }
  // Recesses have bevelled walls and a dark floor. Pozidriv's four extra marks are visible.
  function recess(c,x,y,r,pz){
@@ -381,6 +415,261 @@ window.GereedschapDemonstraties=(()=>{
   label(c,['Houtboor met centreerpunt','Metaalspiraalboor','Steenboor met hardmetalen punt'][s],200,163,C.ink,12,'center',true);
   if(p>.4)circle(c,tip-8,y,27,'#00000000',C.cyan)
  }
- const drawers={schuifmaat:caliper,schroefprofiel:screws,strippen:strip,veren:springs,esd,wiremap,rolmaat:tape,waterpas:level,winkelhaak:square,profielen:profiles,ontbramen:deburr,schroeven:screwsMat,kabelzoeken:cableSearch,boortypes:drill};
- return {draw(canvas,id,step,p){if(!canvas||!drawers[id])return;const c=canvas.getContext('2d');if(!c)return;const d=canvas.width/400;c.setTransform(d,0,0,d,0,0);bg(c);drawers[id](c,step,clamp(p))}};
+ // V20 — interactieve technische modellen. Bewegingen en contactpunten delen
+ // dezelfde geometrie; schermwaarden zijn demonstratiewaarden, geen meetapparaat.
+ const val=(o,def)=>Number.isFinite(o?.value)?o.value:def;
+ const pick=(o,def)=>o?.choice||def;
+ const grad=(c,y,h,a,b,d)=>gradient(c,0,y,0,y+h,[[0,a],[.28,b],[1,d]]);
+ function badge(c,t,ok,x=200,y=176){label(c,t,x,y,ok?C.green:C.gold,10.5,'center',true)}
+ function zoom(c,x,y,k,fn){c.save();c.translate(x,y);c.scale(k,k);c.translate(-x,-y);fn();c.restore()}
+ function screwHead(c,x,y,r,kind){if(kind==='PH'||kind==='PZ'){recess(c,x,y,r,kind==='PZ');return}
+  shadow(c,()=>circle(c,x,y,r,'#647b87'),3);
+  circle(c,x,y,r,radial(c,x,y,r,[[0,'#e9edef'],[.76,'#a5bac4'],[1,'#607e8b']]),'#e5ecee');circle(c,x,y,r-3,'#b3c2c8','#778c95');profileShape(c,x,y,r*.58,kind==='torx','#20313a','#5d7783')
+ }
+ function endBit(c,x,y,r,kind){if(kind==='PH'||kind==='PZ'){c.save();c.translate(x,y);c.scale(r/19,r/19);bit(c,0,0,kind==='PZ');c.restore()}else profileShape(c,x,y,r,kind==='torx',steel(c,y-r,r*2),'#e1ebee')}
+ const pname=k=>({PH:'PH2',PZ:'PZ2',inbus:'Inbus',torx:'Torx'})[k];
+ function driverDemo(c,s,p,o,hex=false){
+  const kinds=hex?['inbus','torx']:['PH','PZ'],target=kinds[s===2?1:0],chosen=pick(o,s===0?kinds[1]:target);
+  if(s===0){
+   const angle=val(o,p*45)*Math.PI/180;
+   kinds.forEach((k,i)=>{const x=105+190*i; c.save();c.translate(x,91);c.rotate(k===chosen?angle:0);screwHead(c,0,0,49,k);c.restore();
+    if(k===chosen)circle(c,x,91,54,'#00000000',C.cyan);
+    label(c,pname(k),x,155,C.ink,13,'center',true)});
+   label(c,hex?'Zeskant versus zes afgeronde lobben':'Kruisprofiel en vier PZ-markeringen',200,15,C.ink,11.5,'center',true);
+   return;
+  }
+  const f=clamp(val(o,p*100)/100),correct=chosen===target,travel=f*(correct?1:.73),y=58+40*travel;
+  // Left: view along the axis. Right: enlarged cutaway of driver seating.
+  screwHead(c,99,102,40,target);endBit(c,99,102,21,chosen);
+  if(f>.9)circle(c,99,102,45,'#00000000',correct?C.green:C.red);
+  label(c,'Bovenaanzicht passing',99,155,C.ink,9.5);label(c,pname(chosen)+' / '+pname(target),99,26,C.ink,12,'center',true);
+  const x=268;
+  // Recess opening in a screw head; cutaway walls and thread form.
+  for(const [a,w] of [[x-53,43],[x+10,43]])metalPoly(c,[[a,112],[a+w,112],[a+w,139],[a+5,139],[a,131]],112,27);
+  rect(c,x-13,139,26,23,steel(c,139,23),'#c3d0d5');for(let i=0;i<5;i++)line(c,x-15,142+i*4,x+15,144+i*4,'#7d929d',1.8);
+  const tip=y+25,shaftY=y-37;
+  shadow(c,()=>rnd(c,x-12,shaftY,24,44,3,steel(c,shaftY,44),'#c7d7e0'),3);
+  // Narrow hardened working end fits the pocket, mismatch stops short.
+  metalPoly(c,[[x-12,y],[x+12,y],[x+8,tip],[x-8,tip]],y,25);
+  line(c,x,y+1,x,tip-1,'#eff5f5',1);
+  if(f<.99)arrow(c,x+42,tip-21,x+42,111,C.cyan);
+  if(f>.9){const col=correct?C.green:C.red;line(c,x-9,correct?114:tip,x-9,correct?124:tip+5,col,1.8);line(c,x+9,correct?114:tip,x+9,correct?124:tip+5,col,1.8)}
+  label(c,'Doorsnede schroefkop',x,17,C.ink,10.5);
+  badge(c,f>.9?(correct?'Passend profiel · goede aansluiting':'Onjuiste combinatie · kans op beschadiging'):'Breng de gekozen punt in de kop',f>.9&&correct);
+ }
+ function strip20(c,s,p,o){
+  if(s===0){
+   const len=val(o,6+4*p),x=349-len*8.5;
+   shadow(c,()=>cylinder(c,28,95,321,25,'blue'),4);
+   ellipse(c,349,95,5,12.5,'#1c5f9a','#9acde8');ellipse(c,349,95,3,5,'#bd884c','#f9d1a0');
+   line(c,x,65,x,129,C.gold,1,[3,3]);dimension(c,x,349,138,len+' mm');
+   label(c,'Losse, niet-aangesloten oefenader',200,20,C.ink,12,'center',true);
+   label(c,'Stripgrens',x,55,C.gold,10);return;
+  }
+  if(s===2){
+   const bad=pick(o,'fout')==='fout',f=val(o,p*100)/100,k=1+.42*f;
+   zoom(c,192,96,k,()=>{cylinder(c,60,96,235,12,'copper');cylinder(c,60,96,135,30,'blue');
+    if(bad){poly(c,[[232,90],[243,90],[238,99]],'#273843','#594739');arrow(c,257,61,238,93,C.red)}
+   });
+   label(c,bad?'Inkeping in de geleider':'Geleider onbeschadigd',200,16,C.ink,12,'center',true);
+   badge(c,bad?'Afgekeurd · gebruik deze ader niet':'Visuele controle: isolatie en geleider intact',!bad);return
+  }
+  const f=clamp(val(o,p*100)/100),close=ease(f/.38),travel=70*ease((f-.4)/.6),start=238+travel;
+  // Close-up: opposed stripping jaws move no farther in than the jacket,
+  // then carry the free sleeve away from the core. Real handle/pivot view.
+  cylinder(c,28,96,275,10,'copper');cylinder(c,28,96,210,25,'blue');cylinder(c,start,96,65,25,'blue');
+  const g=22*(1-close),jx=start+4;
+  for(const sign of [-1,1]){
+   const y=96+sign*(12.5+g);metalPoly(c,[[jx-15,y],[jx+15,y],[jx+30,y+sign*20],[jx-13,y+sign*20]],Math.min(y,y+sign*20),20);line(c,jx-13,y,jx+13,y,'#edf6f7',1.4);
+   if(f<.99){c.save();c.translate(jx+12,y+sign*20);c.rotate(sign*(.6-.32*close));rnd(c,-55,-6,57,12,5,grad(c,-6,12,'#233a48','#ca613b','#6c3022'),'#b98d77');c.restore()}
+  }
+  if(f>.4)arrow(c,238,49,330,49,C.cyan);
+  label(c,f<.38?'Stripbekken sluiten om de isolatie':f<.98?'Isolatiehulsje wordt afgeschoven':'Geleider blijft intact',200,17,C.ink,11.5,'center',true);
+  badge(c,f>.98?'Stripresultaat controleren':'Doorsnede · bekken stoppen bij de geleider',f>.98)
+ }
+ function dynRoute(c,pts,color,w){c.save();c.lineCap='round';c.lineJoin='round';c.strokeStyle=color;c.lineWidth=w;c.beginPath();pts.forEach((q,i)=>i?c.lineTo(q.x,q.y):c.moveTo(q.x,q.y));c.stroke();c.restore()}
+ function bendSample(a){const pts=[],t=a*Math.PI/180,r=t>0?98/t:0;
+  for(let i=0;i<30;i++)pts.push({x:37+i*3.2,y:142,a:0});
+  for(let i=0;i<=60;i++){let th=t*i/60;pts.push({x:133+(t>0?r*Math.sin(th):98*i/60),y:142-(t>0?r*(1-Math.cos(th)):0),a:-th})}
+  const q=pts.at(-1),end={...q};for(let i=1;i<=20;i++)pts.push({x:end.x+i*2.1*Math.cos(t),y:end.y-i*2.1*Math.sin(t),a:-t});return pts}
+ function springs20(c,s,p,o){
+  if(s===0){
+   const buig=pick(o,'buig')==='buig',z=.85+.25*val(o,p*100)/100;
+   zoom(c,200,94,z,()=>{if(buig){shadow(c,()=>line(c,55,94,345,94,'#665b44',21),4);for(let x=55;x<=345;x+=4.5)coil(c,x,94,0,2.1,10)}
+   else{line(c,55,94,330,94,'#175980',8);line(c,55,92,330,92,'#86d2ed',2);ellipse(c,337,94,12,5,steel(c,89,10),'#c4d5dc')}});
+   label(c,buig?'Spiraalvormige buigveer':'Flexibele trekveer met geleidetip',200,18,C.ink,12,'center',true);
+   badge(c,buig?'Ondersteunt de wand van een geschikte buis':'Volgt een bestaande lege buisroute',true);return;
+  }
+  if(s===1){
+   const angle=val(o,p*90),pts=bendSample(angle);
+   for(const [co,w] of [['#546771',34],['#e2e4df',31],['#b9c9c7',25],['#526975',19],['#635942',12]])dynRoute(c,pts,co,w);
+   let dist=0;for(let i=1;i<pts.length;i++){dist+=Math.hypot(pts[i].x-pts[i-1].x,pts[i].y-pts[i-1].y);if(dist>=4.5){const q=pts[i];coil(c,q.x,q.y,q.a,2,7);dist=0}}
+   label(c,'Buis met ondersteunende buigveer',200,11,C.ink,12,'center',true);
+   badge(c,Math.round(angle)+'° · veer volgt de bocht',true);return;
+  }
+  const f=clamp(val(o,p*100)/100),q=at(length*f);for(const [co,w] of [['#536772',34],['#d8dfdf',31],['#aabdc1',25],['#344751',15]])routeStroke(c,co,w);
+  routeStroke(c,'#135a85',7,length*f);routeStroke(c,'#8bd6ff',2.4,length*f);
+  c.save();c.translate(q.x,q.y);c.rotate(q.a);ellipse(c,0,0,7,3.8,steel(c,-4,8),'#f6e2aa');c.restore();
+  label(c,'Trekveer volgt de bestaande bochten',150,15,C.ink,11,'center',true);
+  badge(c,f>.99?'Geleidetip bereikt het uiteinde':Math.round(f*100)+'% van de modelroute',f>.99)
+ }
+ function esd20(c,s,p,o){
+  const f=clamp(val(o,p*100)/100);
+  if(s===0){
+   const protectedWork=pick(o,'los')==='esd';
+   if(protectedWork)rnd(c,60,61,280,104,7,'#315a61','#93b3b0');
+   pcb(c,109,91,182,57);
+   const y=24+45*f;finger(c,181,y,38,23);if(!protectedWork&&f>.8){line(c,200,y+23,190,92,C.gold,2);line(c,190,92,210,81,C.gold,2)}
+   label(c,protectedWork?'Goedgekeurde ESD-werkplek':'Onbeschermde werkplek',200,14,C.ink,12,'center',true);
+   badge(c,protectedWork?'Model: ESD-bescherming van componenten':f>.8?'Risico op elektrostatische ontlading':'Breng de hand naar de losse component',protectedWork);return
+  }
+  if(s===1){
+   rnd(c,29,25,345,139,9,'#254751','#92aaae');for(let i=0;i<80;i++)line(c,35+i*4.2,32,35+i*4.2,157,'#3b6068',.5);
+   pcb(c,102,61,180,57);circle(c,50,140,8,steel(c,132,16),'#e0e7e8');circle(c,50,140,3,'#47555a');
+   ellipse(c,326,50,16,12,'#314b60','#8aa5b2');ellipse(c,326,50,9,6,'#627c88','#91adb6');
+   const px=110-60*f,py=124+16*f;
+   c.save();c.strokeStyle='#151f26';c.lineWidth=3.1;c.beginPath();c.moveTo(326,62);c.bezierCurveTo(365,151,284,151,px,py);c.stroke();c.restore();
+   circle(c,px,py,6,steel(c,py-6,12),'#d7e3e7');label(c,'ESD-polsband',322,16,C.ink,10);label(c,'Aansluitpunt',62,154,C.cyan,9);
+   if(f>.98)circle(c,50,140,12,'#00000000',C.green);
+   badge(c,f>.98?'Aangesloten · laat de ESD-opstelling controleren':'Verbind met het daarvoor bedoelde ESD-punt',f>.98,215,181);return
+  }
+  pcb(c,105,66,190,65);const correct=pick(o,'rand')==='rand';
+  if(correct){finger(c,28+38*f,82,39,26);finger(c,333-38*f,82,39,26,true);if(f>.9){line(c,105,82,105,108,C.green,1.5);line(c,295,82,295,108,C.green,1.5)}}
+  else{finger(c,144,150-35*f,39,26);finger(c,217,150-35*f,39,26,true);if(f>.9)line(c,144,121,256,121,C.red,2)}
+  label(c,'Geheugenmodule hanteren',200,21,C.ink,12,'center',true);
+  badge(c,f>.9?(correct?'Goed: vasthouden bij de zijkanten':'Niet goed: raak de contactstrook niet aan'):'Beweeg de vingers naar de module',correct&&f>.9)
+ }
+ function plug(c,x,y,flip=false){
+  c.save();c.translate(x,y);if(flip)c.rotate(Math.PI);
+  rnd(c,-17,-7,31,14,2,'#809ba4','#c0d8dd');rect(c,-13,-5,18,10,'#b1c8cc','#e2eceb');for(let i=0;i<8;i++)rect(c,6,-5+i*1.4,6,1,'#cfb26b');rect(c,-24,-5,9,10,'#263f4a');c.restore();
+ }
+ function realTester(c,x,y,name,pin,bad,connected){
+  rnd(c,x,y,343,60,8,grad(c,y,60,'#4e5860','#343f46','#171e23'),'#8296a0');rnd(c,x+7,y+7,329,46,5,'#131d22','#5c7079');
+  label(c,name,x+16,y+14,C.ink,8.5,'left',true);
+  for(let i=1;i<=8;i++){const xx=x+67+(i-1)*35,live=connected&&i===pin&&i!==bad;label(c,''+i,xx,y+15,C.ink,9);
+   circle(c,xx,y+35,7,'#243235','#65777e');circle(c,xx,y+35,5,live?radial(c,xx,y+35,5,[[0,'#edffd7'],[.5,'#9bfa74'],[1,'#398b37']]):'#3b5148');
+   if(live)circle(c,xx,y+35,8,'#00000000',C.green);
+   if(i===bad&&i===pin&&connected)circle(c,xx,y+35,8,'#00000000',C.red)
+  }
+ }
+ function wire20(c,s,p,o){
+  if(s===0){
+   const f=clamp(val(o,p*100)/100),x1=127-10*f,x2=273+10*f;
+   for(const [x,name] of [[33,'MAIN'],[283,'REMOTE']]){rnd(c,x,42,84,108,9,grad(c,42,108,'#4f5c64','#34434c','#1d282e'),'#91a4ad');label(c,name,x+42,54,C.ink,9.5,'center',true);for(let j=0;j<8;j++){circle(c,x+42,68+j*8,2.7,'#37534b','#5b7772')}rnd(c,x===33?x+73:x-8,89,17,18,3,'#101a21','#77939d')}
+   c.save();c.strokeStyle='#5184ad';c.lineWidth=7;c.lineCap='round';c.beginPath();c.moveTo(x1,98);c.bezierCurveTo(173,98,227,98,x2,98);c.stroke();c.restore();plug(c,x1+3,98,true);plug(c,x2-3,98);
+   label(c,'Losse patchkabel op beide testdelen',200,17,C.ink,12,'center',true);badge(c,f>.95?'Aangesloten · nog niet getest':'Sluit de beide uiteinden aan',f>.95);return
+  }
+  const pin=Math.min(8,Math.max(1,Math.round(val(o,1+p*7)))),bad=s===2?4:0;
+  realTester(c,28,19,'MAIN',pin,0,true);realTester(c,28,96,'REMOTE',pin,bad,true);
+  label(c,'Pin '+pin+' — '+(bad===pin?'geen verbinding':'verbinding gedetecteerd'),200,168,bad===pin?C.red:C.green,11,'center',true);
+  if(bad)label(c,pin===8?'Pin 4 onderbroken · exacte foutlocatie onbekend':'Bekijk pin 4 · exacte foutlocatie onbekend',200,183,C.muted,9.5);
+ }
+ function tape20(c,s,p,o){
+  const origin=35,y=78,cm=val(o,s===0?12*p:60*p),k=4.25,end=origin+cm*k,target=origin+60*k;
+  if(s>0){shadow(c,()=>rect(c,origin,98,target-origin,39,'#9b7955'),4);rect(c,origin,98,target-origin,39,grad(c,98,39,'#dbc19b','#b89a6d','#876a46'),'#dfc4a0');for(let i=0;i<8;i++){c.save();c.strokeStyle='#8c704a70';c.beginPath();c.moveTo(origin,101+i*4);c.bezierCurveTo(origin+60,98+i*4,origin+170,105+i*4,target,101+i*4);c.stroke();c.restore()}}
+  if(cm>0){rect(c,origin,y,end-origin,22,grad(c,y,22,'#fff0a7','#e8c54d','#bda338'),'#fff1a8');for(let n=0;n<=Math.floor(cm*10);n++){const x=origin+n*k/10;if(n%10===0||cm<21)line(c,x,y,x,y+(n%100===0?12:n%10===0?9:n%5===0?6:3),'#454238',n%10===0?.8:.45);if(n%100===0&&n>0)label(c,String(n/10),x> end-5?x-5:x,y+17,'#363e35',8)}}
+  metalPoly(c,[[origin-4,y],[origin+7,y],[origin+7,y+6],[origin,y+6],[origin,y+26],[origin-4,y+26]],y,26);circle(c,origin+3,y+3,1.4,'#667b83');
+  shadow(c,()=>rnd(c,end,60,55,72,12,'#232a2f','#9daab0'),5);rnd(c,end+4,65,47,63,9,grad(c,65,63,'#f5d365','#dfab29','#ab7819'),'#ffe3a1');rnd(c,end+11,77,32,31,9,'#35424a','#68757d');rnd(c,end+17,62,20,7,3,'#222b31');for(let j=0;j<5;j++)line(c,end+44,86+j*5,end+48,86+j*5,'#4e4934',1.2);
+  if(s===0){arrow(c,94,37,origin+1,y,C.cyan);label(c,'Eindhaak bij het nulpunt',133,28,C.ink,11);badge(c,Math.round(cm)+' cm meetband buiten de behuizing',true)}
+  else{label(c,s===1?'Meetband recht langs de rand':'Aflezen bij het uiteinde',200,24,C.ink,12,'center',true);line(c,target,66,target,139,Math.abs(cm-60)<.1?C.green:C.cyan,1.2,[3,3]);dimension(c,origin,target,150,'Werkstuk 60 cm');badge(c,Math.abs(cm-60)<.1?'Eindmarkering 60 cm bereikt':'Uittrekwaarde '+Math.round(cm)+' cm',Math.abs(cm-60)<.1)}
+ }
+ function level20(c,s,p,o){
+  const angle=val(o,s===0?-4+4*p:s===1?-8+16*p:-8+8*p),a=angle*Math.PI/180;
+  c.save();c.translate(200,88);c.rotate(a);
+  shadow(c,()=>rect(c,-168,26,336,27,'#957650'),5);rect(c,-168,26,336,27,grad(c,26,27,'#cfb28a','#a4825b','#775b3c'),'#d7b897');
+  shadow(c,()=>rnd(c,-144,-20,288,44,4,'#252e32'),3);rnd(c,-144,-20,288,44,4,grad(c,-20,44,'#ffec82','#e3b82d','#9e7319'),'#fae695');
+  rect(c,-144,-18,8,40,'#303a3e');rect(c,136,-18,8,40,'#303a3e');
+  // Milled metal rails, vertical vial windows and the main horizontal vial.
+  line(c,-132,-16,132,-16,'#f9ea9c',1);line(c,-132,20,132,20,'#856a21',1.6);
+  for(const x of [-103,103]){rnd(c,x-13,-15,26,34,8,'#3b4441','#787e4d');rnd(c,x-7,-11,14,26,7,grad(c,-11,26,'#dbe87d','#95b33c','#749629'),'#e5edd0');line(c,x-7,1,x+7,1,'#476236',1)}
+  rnd(c,-65,-14,130,32,13,'#273b3d','#697c68');rnd(c,-58,-9,116,22,11,grad(c,-9,22,'#eef5a1','#bad64e','#77992e'),'#eef5bc');
+  const bubble=-angle*3.4;ellipse(c,bubble,2,12,8,'#f0f9cb','#f8fad9');for(const x of [-15,15])line(c,x,-8,x,12,'#3f5530',1.8);
+  c.restore();
+  const ok=Math.abs(angle)<.4;label(c,'Waterpas op het oefenoppervlak',200,14,C.ink,12,'center',true);
+  badge(c,ok?'Horizontaal: luchtbel tussen de strepen':'Luchtbel beweegt naar de hoge zijde',ok,200,176);
+ }
+ function square20(c,s,p,o){
+  if(s===0){const angle=val(o,-15+15*p);c.save();c.translate(175,93);c.rotate(angle*Math.PI/180);squareTool(c,-50,-45,.9);c.restore();
+   label(c,'Vaste referentiehoek: 90°',200,18,C.ink,12,'center',true);badge(c,'De twee meetvlakken bewegen als één geheel',true);return}
+  if(s===1){
+   const f=clamp(val(o,100*p)/100),x=44-25*(1-f);
+   rect(c,69,52,207,96,grad(c,52,96,'#dac29f','#b0926c','#886842'),'#dac6a8');
+   squareTool(c,x,35,1);if(f>.98){line(c,69,52,69,146,C.green,1.6);line(c,69,52,155,52,C.green,1.6)}
+   label(c,'Aanslag langs de referentierand',200,16,C.ink,12,'center',true);badge(c,f>.98?'Beide meetranden sluiten aan':'Schuif de aanslag tegen het werkstuk',f>.98);return
+  }
+  const a=val(o,p*6),gap=Math.tan(a*Math.PI/180)*95,shift=gap<0?-gap:0,x=69+shift;
+  poly(c,[[x,52],[x+202,52],[x+202,148],[x+gap,148]],grad(c,52,96,'#c9ac83','#ad8e64','#8b704d'),'#dac6a8');squareTool(c,44,35,1);
+  if(Math.abs(a)>.1){const y=gap<0?55:145;arrow(c,110,y,69+Math.abs(gap),y,C.red);line(c,69,y,69+Math.abs(gap),y,C.red,1.5)}
+  else{line(c,69,52,69,148,C.green,1.5);line(c,69,52,155,52,C.green,1.5)}
+  label(c,'Haaksheid vergelijken',200,18,C.ink,12,'center',true);
+  badge(c,Math.abs(a)<.1?'Haakse aansluiting · geen zichtbare spleet':'Zichtbare spleet · afwijking in het oefenmodel',Math.abs(a)<.1)
+ }
+ function deburr20(c,s,p,o){
+  const f=clamp(val(o,p*100)/100);
+  if(s===0||s===2){const burr=s===0||pick(o,'na')==='voor';zoom(c,200,105,1+.42*f,()=>{hole(c,77,101,246,35,burr?14:0);if(burr){arrow(c,255,67,228,88,C.gold)}});
+   label(c,burr?'Opstaande braam rond boorgat':'Afgewerkte rand rond boorgat',200,17,C.ink,12,'center',true);badge(c,burr?'Scherpe rand: visueel controleren':'Rand afgewerkt · diameter blijft gelijk',!burr);return}
+  // Tool is a manual hooked swivel-blade deburrer: the model shows its
+  // cutting edge at the rim in cross section, not a fictional drill bit.
+  const contact=ease(f/.38),done=ease((f-.38)/.62),[a,b]=hole(c,46,103,308,34,14*(1-done)),
+   theta=-.53+.15*Math.sin(done*Math.PI*2),tipX=-5*Math.cos(theta)-36*Math.sin(theta),tipY=-5*Math.sin(theta)+36*Math.cos(theta),x=b-tipX+28*(1-contact),y=103-14*(1-done)-tipY-8*(1-contact);
+  c.save();c.translate(x,y);c.rotate(theta);
+  shadow(c,()=>rnd(c,-12,-50,24,49,11,'#3d5969','#92b4bd'),4);rnd(c,-11,-49,22,48,9,grad(c,-49,48,'#5f86a0','#37637f','#234053'),'#89afc3');rect(c,-5,-1,10,19,steel(c,-1,19),'#b2c7d1');
+  metalPoly(c,[[-3,17],[3,17],[3,30],[-5,36],[-11,30],[-5,27]],17,19);c.restore();
+  if(f>.38&&f<.98)arrow(c,b+35,81,b+6,91,C.cyan);
+  label(c,'Handontbramer',80,13,C.ink,11,'center',true);label(c,'Draaibaar haakmes',80,27,C.muted,9.5);badge(c,done>.98?'Afgewerkte rand · gatmaat behouden':'Model: snijrand volgt de scherpe rand',done>.98)
+ }
+ function screwsMat20(c,s,p,o){
+  const positions=[[61,55],[150,55],[61,117],[150,117]],dst=positions.map(([x,y])=>[x+187,y]),sel=Number(pick(o,'0')),f=clamp(val(o,p*100)/100);
+  rnd(c,27,29,158,130,7,grad(c,29,130,'#8499a5','#5f7783','#3c535f'),'#b9c9d0');rnd(c,214,29,158,130,6,'#253d49','#9db8c6');
+  for(let i=0;i<4;i++){const [x,y]=positions[i],[a,b]=dst[i],len=i%2?25:14;
+   circle(c,x,y,8,'#293943','#98a9b5');label(c,'ABCD'[i],x+18,y,C.ink,10);line(c,a-20,b+18,a+20,b+18,'#8eacbb',.8);label(c,'ABCD'[i],a+17,b-14,C.ink,10);
+   let t=s===0?0:s===2?1:o?.placements?.[i]??clamp(p*4-i);
+   if(i===sel){circle(c,x,y,12,'#00000000',C.cyan);if(s>0)circle(c,a,b,12,'#00000000',C.cyan)}
+   screwTop(c,x+(a-x)*t,y+(b-y)*t,len);
+  }
+  label(c,'Oorspronkelijke posities',105,17,C.ink,10.5);label(c,'Schroevenmat',293,17,C.ink,11);
+  if(s===0||s===2){const [x,y]=s===0?positions[sel]:dst[sel],len=sel%2?25:14;const k=1+f*.42;zoom(c,x,y,k,()=>screwTop(c,x,y,len));if(s===2){line(c,positions[sel][0],positions[sel][1],x,y,C.green,.8,[3,3])}badge(c,'ABCD'[sel]+' · '+(sel%2?'langere':'kortere')+' schroef',true)}
+  else {const all=(o?.placements||Array.from({length:4},(_,i)=>clamp(p*4-i))).every(v=>v>.98);badge(c,all?'Alle vier op overeenkomstige posities':'Verplaats '+('ABCD'[sel])+' naar de bijbehorende positie',all)}
+ }
+ function cables20(c,s,p,o){
+  if(s===2){wire20(c,1,p,o);return}
+  const f=clamp(val(o,p*100)/100),choice=Number(pick(o,'2')),yy=[52,96,140],x=s===0?84+10*(1-f):84;
+  for(let i=0;i<3;i++){
+   c.save();c.strokeStyle=s===1&&i===1&&f>.8&&choice===2?'#8cd9f1':'#547383';c.lineWidth=7;c.lineCap='round';c.beginPath();c.moveTo(i===1?x:84,yy[i]);c.bezierCurveTo(143,yy[i],241,96+(i-1)*15,315,yy[i]);c.stroke();c.restore();plug(c,320,yy[i]);label(c,String(i+1),343,yy[i]-10,C.ink,9)
+  }
+  rnd(c,27,72,54,49,7,grad(c,72,49,'#465760','#2f3e49','#1d282e'),'#b2c5cf');label(c,'ZENDER',54,86,C.ink,9,'center',true);circle(c,54,106,5,s===1||f>.95?C.green:'#516c75');
+  if(s===1){const y=yy[choice-1],px=360-11*f,signal=choice===2&&f>.65;
+   rnd(c,px-4,y-8,43,17,6,'#314b60','#92b6d2');line(c,px-4,y,px-17,y,C.gold,2.4);circle(c,px+26,y,3,signal?C.green:'#6b7d83');
+   if(signal){circle(c,320,y,13,'#00000000',C.green);for(let i=0;i<3;i++)rect(c,353+i*7,y+15-i*2,4,6+i*2,C.green)}
+   badge(c,signal?'Signaal bij kabel 2':f>.65?'Geen bijbehorend signaal':'Probe naar gekozen uiteinde bewegen',signal)
+  }else badge(c,f>.95?'Zender aangesloten op losse kabel':'Verbind de zender met de losse oefenkabel',f>.95)
+  label(c,s===0?'Kabelroute identificeren':'Kies een kabeluiteinde en nader met de probe',200,16,C.ink,11.5,'center',true)
+ }
+ function drill20(c,s,p,o){
+  const angle=val(o,p*360)*Math.PI/180,x=35,y=98,r=15,end=293,tip=end+28;
+  // Real cylindrical shank with a smooth transition into spiral flutes.
+  shadow(c,()=>rnd(c,x,y-r,end-x,2*r,3,'#607581'),5);
+  rnd(c,x,y-r,end-x,2*r,3,grad(c,y-r,2*r,'#879da9','#e1e9ed','#536b79'),'#c4d2da');
+  rect(c,x+3,y-r+2,43,r*2-4,grad(c,y-r,2*r,'#8599a5','#dce5e9','#657984'));
+  line(c,x+43,y-r,x+43,y+r,'#657c89',.75);
+  c.save();c.beginPath();c.rect(x+46,y-r,end-x-46,2*r);c.clip();for(let n=x-10;n<end+65;n+=43){
+   const q=n+angle/(Math.PI*2)*43;c.beginPath();c.moveTo(q,y-r-1);c.bezierCurveTo(q+29,y-r+2,q+2,y+r-3,q+35,y+r+1);c.lineWidth=13;c.strokeStyle='#435867';c.stroke();c.lineWidth=3;c.strokeStyle='#8ca1ac';c.stroke()
+  }c.restore();
+  if(s===0){metalPoly(c,[[end,y-r],[end+10,y-r-3],[end+10,y-4],[tip,y],[end+10,y+4],[end+10,y+r+3],[end,y+r]],y-r-3,2*r+6)}
+  if(s===1){metalPoly(c,[[end,y-r],[tip,y],[end,y+r]],y-r,2*r);line(c,end+1,y-r+2,tip,y,'#e6eef1',1.2)}
+  if(s===2){metalPoly(c,[[end,y-r],[end+12,y-r-2],[tip,y],[end+12,y+r+2],[end,y+r]],y-r-2,2*r+4);poly(c,[[end+8,y-r-2],[end+15,y-r-5],[tip,y],[end+15,y+r+5],[end+8,y+r+2]],'#c2b9a2','#f2e7ca')}
+  // End view rotates independently about the same shaft axis.
+  const cx=355,cy=56;circle(c,cx,cy,26,'#1c3441','#b6c8d1');
+  c.save();c.translate(cx,cy);c.rotate(angle);
+  circle(c,0,0,20,steel(c,-20,40),'#97afb9');
+  if(s===0){line(c,-18,0,18,0,'#677e88',4);circle(c,0,0,5,'#dce4e7','#606f79');line(c,-18,-5,-18,5,'#e9edf0',2);line(c,18,-5,18,5,'#e9edf0',2)}
+  else if(s===1){line(c,-17,0,0,-1,'#4b606c',4);line(c,0,1,17,0,'#4b606c',4);line(c,-17,-3,17,-3,'#dce7eb',1)}
+  else rnd(c,-20,-4,40,8,2,'#c2b9a2','#eae2ca');
+  c.restore();
+  label(c,'Puntaanzicht',cx,29,C.ink,9.5);label(c,['Houtboor · centreerpunt en voorsnijders','Metaalboor · twee snijkanten','Steenboor · hardmetalen inzet'][s],200,15,C.ink,11.5,'center',true);
+  arrow(c,275,44,tip-3,y-3,C.gold);label(c,['Centreerpunt','Geslepen punt','Hardmetalen inzet'][s],246,35,C.gold,9.5);
+  badge(c,'Draai het losse boormodel om de punt te bekijken',true)
+ }
+ const drawers={schuifmaat:caliper,schroefprofiel:(c,s,p,o)=>driverDemo(c,s,p,o,false),strippen:strip20,veren:springs20,esd:esd20,wiremap:wire20,rolmaat:tape20,waterpas:level20,winkelhaak:square20,profielen:(c,s,p,o)=>driverDemo(c,s,p,o,true),ontbramen:deburr20,schroeven:screwsMat20,kabelzoeken:cables20,boortypes:drill20};
+ return {draw(canvas,id,step,p,options){if(!canvas||!drawers[id])return;const c=canvas.getContext('2d');if(!c)return;const d=canvas.width/400;c.setTransform(d,0,0,d,0,0);bg(c);return drawers[id](c,step,clamp(p),options)}};
 })();

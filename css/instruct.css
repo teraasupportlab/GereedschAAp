@@ -1,4 +1,4 @@
-/* GereedschAAp · Instructieruimte v18. De bestaande omlijsting blijft 1000 × 500. */
+/* GereedschAAp · Instructieruimte v20. De bestaande omlijsting blijft 1000 × 500. */
 .in-app{height:100%;display:flex;flex-direction:column;gap:8px;min-height:0;min-width:0;color:#eaf8ff;font-size:13px}
 .in-app p{margin:0;line-height:1.28}
 .in-app button{font:inherit;border-radius:4px;padding:5px 8px}
@@ -81,3 +81,16 @@
 .in-app .in-category{font-size:10.5px;font-weight:700;line-height:1.06;min-width:0;padding:1px 3px;overflow-wrap:anywhere;box-shadow:none}
 .in-app .in-all{min-width:84px;flex-shrink:0;font-size:11px;font-weight:700;padding:2px 5px;background:linear-gradient(125deg,#ffe49c,#ffb655);border-color:#ffe6ad;color:#2d221b}
 .in-app .in-lesson-thumb.on,.in-app .in-category.on{border-color:#99edff;background:linear-gradient(145deg,#467894,#2f5e79);box-shadow:0 0 9px #67e1ff75,inset 0 0 0 1px #b4f4ff5d;color:#fff}
+/* V19 — bedienbare nulinstelling en handmatig verschuiven van de meetbekken */
+.in-cal-controls{display:flex;align-items:center;gap:7px;min-width:0;width:100%;height:34px}
+.in-cal-controls label{font-size:11px;color:#dcf4ff;white-space:nowrap}
+.in-cal-controls input[type=range]{accent-color:#83d8f8;flex:1;min-width:25px;height:24px;padding:0;cursor:ew-resize}
+.in-cal-controls output{font-size:11px;white-space:nowrap;font-variant-numeric:tabular-nums;min-width:60px;text-align:right}
+.in-app .in-zero{flex-shrink:0;font-size:11px;font-weight:800;background:linear-gradient(145deg,#ffe4a3,#dca149);color:#32240c;border-color:#ffe3a2;min-width:52px}
+.in-app .in-zero:disabled{opacity:.42;cursor:not-allowed}
+/* V20: eigen bediening per instructiestap, in dezelfde ruimte als de schuifmaat. */
+.in-motor-controls{display:flex;width:100%;height:34px;align-items:center;gap:6px;min-width:0}
+.in-motor-controls label{font-size:11px;white-space:nowrap;color:#dcf4ff}
+.in-motor-controls input[type=range]{accent-color:#83d8f8;flex:1;min-width:35px;height:24px;padding:0;cursor:ew-resize}
+.in-motor-controls select{flex-shrink:0;max-width:110px;min-width:48px;color:#edfbff;background:#23485d;border:1px solid #8fc5e4;border-radius:4px;padding:4px 3px;font-size:11px}
+.in-motor-controls output{color:#d7f0ff;white-space:nowrap;font-size:11px;min-width:37px;text-align:right;font-variant-numeric:tabular-nums}

@@ -2,10 +2,10 @@
 // Eerste lesopzet. Alle waarden en afbeeldingen in de demonstraties zijn illustratief.
 window.GereedschapLessen=[
  {id:'schuifmaat',title:'Meten met een schuifmaat',area:'Meettechniek',tools:['MET005'],intro:'Buiten- en binnenmaten meten en de digitale waarde aflezen.',steps:[
- ['Nulcontrole','Voorbereiden','Controleer de meetvlakken volgens de handleiding. Breng de schone buitenbekken zonder kracht bij elkaar en controleer de nulwaarde.','Begin niet met meten als de nulcontrole niet klopt.'],
+ ['Nulcontrole','Voorbereiden','Sluit de schone buitenbekken met de schuifregelaar. In dit model wijkt de uitlezing 0,20 mm af. Druk bij gesloten bekken op ZERO: de uitlezing wordt 0,00 mm. Open en sluit opnieuw als controle.','Stel alleen bij schone, volledig gesloten bekken nul voor een gewone absolute maat. Begin niet met meten als de nulcontrole niet klopt.'],
  ['Werkstuk meten','Buitenmaat','Plaats het oefenblok tussen de grote buitenbekken. Houd de meetvlakken recht tegen het werkstuk en sluit de bewegende bek met lichte, gelijkmatige kracht.','De bekken moeten goed aanliggen, niet scheef staan of het materiaal indrukken.'],
- ['Waarde aflezen','Meetresultaat','Lees de digitale waarde en de eenheid af. In dit voorbeeld is de buitenmaat 24,00 mm. Noteer waarde én eenheid.','Een display met twee decimalen betekent niet dat de meting automatisch exact tot op 0,01 mm betrouwbaar is.'],
- ['Binnenmaat meten','Binnenbekken','Plaats de kleine bovenste bekken in de opening. Open de schuifmaat rustig tot de buitenste meetvlakken van deze bekken tegen de binnenwanden liggen. De voorbeeldopening is 32,00 mm.','Houd de bekken recht en gebruik lichte meetkracht. De kleine bekken meten de binnenmaat; de grote bekken zijn voor buitenmaten.']
+ ['Waarde aflezen','Meetresultaat','Lees de digitale waarde en de eenheid af. Als de nulinstelling klopt, is de buitenmaat in dit model 24,00 mm. Noteer waarde én eenheid.','Een display met twee decimalen betekent niet dat de meting automatisch exact tot op 0,01 mm betrouwbaar is.'],
+ ['Binnenmaat meten','Binnenbekken','Bekijk hoe de gesloten bovenbekken in de buis komen. Open ze met de schuifregelaar tot de buitenste meetvlakken tegen beide binnenwanden liggen. Na de nulinstelling lees je 32,00 mm af.','Houd de bekken recht en gebruik lichte meetkracht. De kleine bekken meten de binnenmaat; de grote bekken zijn voor buitenmaten.']
  ]},
  {id:'schroefprofiel',title:'Phillips of Pozidriv?',area:'Gereedschapstechniek',tools:['ALG004','ALG005'],intro:'Herken de kruiskop en kies een passende punt.',steps:[
  ['Profielen herkennen','Vergelijk de schroefkoppen','Een Phillips-schroef (PH) heeft een kruissleuf. Bij een gangbare Pozidriv-schroef (PZ) zie je ook vier kleine diagonale markeringen.','De schematische koppen laten het herkenningsverschil zien; controleer altijd ook de opgegeven profielcode.'],
@@ -13,7 +13,7 @@ window.GereedschapLessen=[
  ['Goed aansluiten','Controleer de passing','De passende punt zit stabiel in de schroefkop. Houd de schroevendraaier in de richting van de schroef. Stop als de punt niet goed aansluit of wegglijdt.','Een verkeerde punt kan de schroefkop beschadigen.']
  ]},
  {id:'strippen',title:'Een oefenader strippen',area:'Elektrotechniek',tools:['ELT001','ELT002'],intro:'Isolatie verwijderen zonder de geleider te beschadigen.',steps:[
- ['Stripmaat kiezen','Voorbereiden','Gebruik uitsluitend een losse, niet-aangesloten oefenader. Kies een striptang die bij het adertype en de diameter of doorsnede past. De gewenste striplengte volgt uit de aangesloten component.','Laat de docent de gekozen stripmaat en striplengte controleren.'],
+ ['Stripmaat kiezen','Voorbereiden','Gebruik uitsluitend een losse, niet-aangesloten oefenader. Kies een passende striptang; verander de striplengte met de schuifregelaar. De gewenste striplengte volgt uit de aangesloten component.','Laat de docent de gekozen stripmaat en striplengte controleren.'],
  ['Isolatie verwijderen','Functie van de striptang','De striptang maakt de isolatie bij de ingestelde lengte los. De demonstratie toont het isolatiehulsje dat van de oefenader wordt verwijderd.','Volg bij het echte gereedschap de handleiding; knip of beschadig de geleider niet.'],
  ['Resultaat inspecteren','Controle','Controleer visueel of de isolatie netjes eindigt en de geleider niet is ingesneden of beschadigd. Vergelijk het goede en het afgekeurde voorbeeld.','Een beschadigde geleider gebruik je niet zonder overleg met de begeleider.']
  ]},
@@ -29,8 +29,8 @@ window.GereedschapLessen=[
  ]},
  {id:'wiremap',title:'Een kabeltester aflezen',area:'Netwerkbeheer',tools:['NET011'],intro:'Herken een normale wiremap en een onderbroken ader.',steps:[
  ['Waarom deze test?','Acht verbindingen','Een eenvoudige kabeltester controleert bij een losse, niet-actieve patchkabel welke pinnen aan beide uiteinden elektrisch zijn verbonden.','Een wiremap is geen volledige certificering van de netwerkkabel.'],
- ['Correcte verbinding','Pin voor pin','In dit oefenvoorbeeld is pin 1 verbonden met pin 1, pin 2 met pin 2, enzovoort. De twee rijen geven de gedetecteerde verbindingen aan.','De weergave is een schematische wiremap, niet de interface van een specifiek merk tester.'],
- ['Onderbreking herkennen','Pin 4 ontbreekt','Pin 4 is aan de andere zijde niet gedetecteerd. Dat wijst op een onderbreking in die verbinding. De eenvoudige tester vertelt niet of stekker A, stekker B of de kabel zelf de oorzaak is.','Registreer de meetbevinding; geef geen hersteladvies op basis van deze informatie alleen.']
+ ['Correcte verbinding','Pin voor pin','In dit oefenvoorbeeld is pin 1 verbonden met pin 1, pin 2 met pin 2, enzovoort. Kies met de schuifregelaar een pin; de twee rijen tonen de verbinding van die pin.','De weergave is een schematische wiremap, niet de interface van een specifiek merk tester.'],
+ ['Onderbreking herkennen','Pin 4 ontbreekt','Kies pin 4 met de schuifregelaar: deze wordt aan de andere zijde niet gedetecteerd. Dat wijst op een onderbreking in die verbinding. De eenvoudige tester vertelt niet of stekker A, stekker B of de kabel zelf de oorzaak is.','Registreer de meetbevinding; geef geen hersteladvies op basis van deze informatie alleen.']
  ]},
  {id:'rolmaat',title:'Meten met een rolmaat',area:'Meettechniek',tools:['ALG015'],intro:'Meet een lengte vanaf het juiste referentiepunt.',steps:[
  ['Nulpunt','Meetband en haak','Controleer de band en eindhaak. Gebruik de juiste stand van de haak voor de meting en controleer waar het nulpunt ligt.','Een beschadigde of loszittende haak kan een onbetrouwbare meting geven; enige ontworpen speling kan normaal zijn.'],
@@ -40,7 +40,7 @@ window.GereedschapLessen=[
  {id:'waterpas',title:'Horizontaal stellen',area:'Meettechniek',tools:['ALG017'],intro:'Lees de luchtbel van een waterpas af.',steps:[
  ['Plaatsen','Meetvlak','Leg de waterpas met het juiste meetvlak op een schoon, stabiel oefenoppervlak. Bekijk de horizontale libel.','Vuil tussen waterpas en werkstuk verstoort de meting.'],
  ['Luchtbel beoordelen','Scheefstand','De libel heeft twee referentiestrepen. Als de luchtbel naar één kant beweegt, ligt het oppervlak niet horizontaal.','De luchtbel beweegt naar de hogere zijde; lees het instrument vanuit een geschikte kijkhoek af.'],
- ['Horizontaal','Controle','In deze demonstratie wordt het oppervlak horizontaal gesteld. De luchtbel komt tussen de twee referentiestrepen.','Controleer volgens de werkorder altijd de richting waarin je meet.']
+ ['Horizontaal','Controle','Verander de helling met de schuifregelaar totdat de waterpas horizontaal staat. De luchtbel komt tussen de twee referentiestrepen.','Controleer volgens de werkorder altijd de richting waarin je meet.']
  ]},
  {id:'winkelhaak',title:'Haaksheid controleren',area:'Meettechniek',tools:['MET008'],intro:'Controleer een hoek tegen een vaste rechte hoek.',steps:[
  ['Referentie','90 graden','De winkelhaak heeft een vaste rechte hoek. Zorg dat het aanslagvlak en het werkstuk schoon zijn.','Gebruik geen beschadigde winkelhaak als maatcontrole.'],
@@ -64,7 +64,7 @@ window.GereedschapLessen=[
  ]},
  {id:'kabelzoeken',title:'Kabelzoeker en kabeltester',area:'Netwerkbeheer',tools:['NET014','NET011'],intro:'Herken het verschil tussen lokaliseren en controleren.',steps:[
  ['Onbekende route','Kabel identificeren','Een losse, niet-actieve kabel verdwijnt in een bundel. Het doel is bepalen welk uiteinde erbij hoort.','Gebruik een voor deze kabel en omgeving geschikte kabelzoeker.'],
- ['Signaal volgen','Kabelzoeker','Het oefenmodel toont een zender op één uiteinde en een probe bij de mogelijke andere uiteinden. Alleen het bijbehorende kabeluiteinde is gemarkeerd.','Een zoektoon bewijst niet dat alle aders correct zijn aangesloten.'],
+ ['Signaal volgen','Kabelzoeker','Kies een van de drie uiteinden en breng de probe dichterbij. Alleen het bijbehorende uiteinde geeft een signaal.','Een zoektoon bewijst niet dat alle aders correct zijn aangesloten.'],
  ['Verbinding controleren','Kabeltester','De netwerkkabeltester heeft een andere functie: hij controleert het pin-naar-pin-verbindingspatroon van de losse patchkabel.','Een eenvoudige tester geeft geen automatische diagnose van de exacte plek van een onderbreking.']
  ]},
  {id:'boortypes',title:'Boren voor verschillende materialen',area:'Gereedschapstechniek',tools:['BOR001','BOR002','BOR003'],intro:'Herken hout-, metaal- en steenboren aan de vorm van de punt.',steps:[
@@ -74,3 +74,27 @@ window.GereedschapLessen=[
  ]}
 
 ];
+
+// Bedieningsmodel per lesstap. De waarden zijn fictieve leerwaarden:
+// geen parameters voor een echte machine of een netspanningsinstallatie.
+window.GereedschapBediening=(()=>{
+ const r=(label,min,max,inc,unit,from,to,choices=null,choice='')=>({label,min,max,inc,unit,from,to,choices,choice});
+ const ph=[['PH','PH2'],['PZ','PZ2']],hex=[['inbus','Inbus'],['torx','Torx']];
+ const ab=[['0','A'],['1','B'],['2','C'],['3','D']];
+ const end=[['1','1'],['2','2'],['3','3']];
+ return {
+  schroefprofiel:[r('Draaien',0,90,5,'°',0,45,ph,'PZ'),r('Inzetten',0,100,1,'%',0,100,ph,'PH'),r('Inzetten',0,100,1,'%',0,100,ph,'PZ')],
+  strippen:[r('Striplengte',6,15,1,' mm',6,10),r('Strippen',0,100,1,'%',0,100),r('Vergroten',0,100,1,'%',0,100,[['goed','Intact'],['fout','Inkeping']],'fout')],
+  veren:[r('Vergroten',0,100,1,'%',0,100,[['buig','Buigveer'],['trek','Trekveer']],'buig'),r('Bocht',0,90,1,'°',0,90),r('Doorvoeren',0,100,1,'%',0,100)],
+  esd:[r('Naderen',0,100,1,'%',0,100,[['los','Onbeschermd'],['esd','ESD-werkplek']],'los'),r('Aansluiten',0,100,1,'%',0,100),r('Vasthouden',0,100,1,'%',0,100,[['rand','Randen'],['contact','Contacten']],'rand')],
+  wiremap:[r('Aansluiten',0,100,1,'%',0,100),r('Pin',1,8,1,'',1,8),r('Pin',1,8,1,'',1,8)],
+  rolmaat:[r('Uittrekken',0,20,1,' cm',0,12),r('Uittrekken',0,70,1,' cm',0,60),r('Aflezen',0,70,1,' cm',10,60)],
+  waterpas:[r('Helling',-9,9,.5,'°',-4,0),r('Helling',-9,9,.5,'°',-8,8),r('Helling',-9,9,.5,'°',-8,0)],
+  winkelhaak:[r('Draaien',-20,20,1,'°',-15,0),r('Aanschuiven',0,100,1,'%',0,100),r('Afwijking',-8,8,.5,'°',0,6)],
+  profielen:[r('Draaien',0,60,5,'°',0,30,hex,'torx'),r('Inzetten',0,100,1,'%',0,100,hex,'inbus'),r('Inzetten',0,100,1,'%',0,100,hex,'torx')],
+  ontbramen:[r('Vergroten',0,100,1,'%',0,100),r('Ontbramen',0,100,1,'%',0,100),r('Vergroten',0,100,1,'%',0,100,[['voor','Vóór'],['na','Na']],'na')],
+  schroeven:[r('Inspectie',0,100,1,'%',0,100,ab,'0'),r('Verplaatsen',0,100,1,'%',0,100,ab,'0'),r('Inspectie',0,100,1,'%',0,100,ab,'1')],
+  kabelzoeken:[r('Aansluiten',0,100,1,'%',0,100),r('Naderen',0,100,1,'%',0,100,end,'2'),r('Pin',1,8,1,'',1,8)],
+  boortypes:[0,1,2].map(()=>r('Draaien',0,360,5,'°',0,360))
+ };
+})();

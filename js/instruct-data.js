@@ -71,7 +71,58 @@ window.GereedschapLessen=[
  ['Houtboor','Centreerpunt','Draai de houtboor. Bekijk de centreerpunt, de twee voorsnijders en de snijvlakken. De spaangroeven voeren de houtspanen af.','Dit is gereedschapsherkenning, geen instructie om een boormachine te bedienen.'],
  ['Metaalboor','Spiraal en snijkant','Draai de metaalspiraalboor. In het vergrote punt- en vooraanzicht zie je de twee hoofdsnijkanten, vrijloopvlakken en doorlopende spaangroeven.','Gebruik bij praktijkwerk alleen instellingen en bevestiging die de begeleider heeft vrijgegeven.'],
  ['Steenboor','Hardmetalen punt','Draai de steenboor. De hardmetalen snijplaat zit aan de punt; de groeven daarachter helpen het boorgruis af te voeren.','Steen en beton vragen niet altijd hetzelfde boortype of dezelfde machine-instelling.']
+ ]},
+ {id:'hamers',title:'Hamers voor verschillende klussen',area:'Gereedschapstechniek',tools:['ALG001','ALG002','ALG024'],intro:'Vergelijk klauwhamer, moker en rubberhamer; bekijk vorm en contactvlak.',steps:[
+ ['Klauwhamer','Spijkers slaan en trekken','De vlakke baan dient om een geschikte spijker te slaan; de gebogen klauw kan een spijker vasthouden bij het uittrekken. Bekijk in het model de beweging van de hamer.','Een hamer met beschadigde steel of kop gebruik je niet.'],
+ ['Moker','Zwaar slagwerk','Een moker heeft een relatief zware, brede kop en korte steel. Vergroot het model en bekijk beide slagvlakken.','Gebruik alleen het juiste gewicht en een voor slagwerk geschikt werkstuk of hulpmiddel.'],
+ ['Rubberhamer','Minder kans op afdrukken','De rubberen kop is geschikt voor voorzichtig positioneren van passende werkstukken. In het model komt een blok netjes tegen een aanslag.','Ook een rubberhamer kan schade veroorzaken: gebruik passende kracht.']
+ ]},
+ {id:'tangen',title:'Vasthouden, buigen en knippen',area:'Gereedschapstechniek',tools:['ALG007','ALG010','ELE003'],intro:'Bedien de combinatietang, punttang en precisiezijkniptang.',steps:[
+ ['Combinatietang','Gekartelde grijpbekken','Sluit de bekken om het oefenonderdeel. De brede, gekartelde vlakken geven grip; dichter bij het scharnier vind je bij veel modellen de snijkanten.','Kies een tang passend bij de afmetingen en het materiaal.'],
+ ['Punttang','Smal en nauwkeurig','De lange, smalle bekken kunnen bij kleine onderdelen komen. Sluit de punten om het dunne oefenonderdeel.','Gebruik de punten niet als schroevendraaier of hefboom.'],
+ ['Elektronicazijkniptang','Nauwkeurig knippen','Laat de snijkanten sluiten rond de losse oefendraad. Bij het contactpunt worden de getekende draad en het reststuk gescheiden.','Uitsluitend losse, niet-aangesloten oefendraden; kies het materiaal binnen de capaciteit van de tang.']
+ ]},
+ {id:'scharenmetaal',title:'Metaalschaar en betonstaalschaar',area:'Metaalbewerking',tools:['MTL001','MTL003'],intro:'Vergelijk plaat knippen met staven knippen en zie de verschillende snijkanten.',steps:[
+ ['Metaalschaar','Plaatmateriaal','De bladen schuiven langs elkaar zodat een geschikte dunne plaat plaatselijk wordt gescheiden. Bedien de schaar in dit doorsnedemodel.','Het materiaal en de dikte moeten passen bij het gereedschap. Randen kunnen scherp zijn.'],
+ ['Betonstaalschaar','Samengestelde hefboom','De lange armen en extra draaipunten brengen de kracht naar de korte snijbekken. Sluit de bekken rond een fictieve oefenstaaf.','Kies het juiste type en de toegestane capaciteit; een echte kniphandeling vereist begeleiding.'],
+ ['Vergelijking','Kies het juiste gereedschap','Selecteer een schaar. Vergroot de snijzone en vergelijk de lange, overlappende plaatbladen met de korte bekken voor geschikte staven.','Gebruik een plaatschaar niet voor betonstaal en ga nooit voorbij de opgegeven capaciteit.']
+ ]},
+ {id:'sleutels',title:'Steeksleutel, verstelbare sleutel en ratel',area:'Gereedschapstechniek',tools:['ALG011','ALG013','ALG044','ALG043'],intro:'Plaats een passende sleutel, verstel de bek en bedien een ratel.',steps:[
+ ['Steeksleutel','Passende sleutelwijdte','Kies de maat bij de getekende zeskant van 13 mm. Plaats de sleutel op de vlakke zijden; een te kleine of te ruime sleutel geeft geen goede passing.','Gebruik de aangegeven maat en houd het gereedschap recht op de bevestiging.'],
+ ['Verstelbare moersleutel','Bekken instellen','Draai in het model aan het wormwiel; de beweegbare bek schuift naar de moer. Stel de sleutelwijdte op 13 mm in.','De bekken moeten zonder noemenswaardige speling op de vlakke zijden passen.'],
+ ['Ratel en dop','Aandrijving en terugslag','Kies linksom of rechtsom en beweeg de ratel door de getekende slag. In de werkende richting draait de dop mee; bij de terugslag blijft de dop staan.','Voor een voorgeschreven aanhaalmoment gebruik je een geschikte momentsleutel.']
+ ]},
+ {id:'micrometer',title:'Meten met een buitenmicrometer',area:'Meettechniek',tools:['MET006'],intro:'Draai de trommel, sluit de meetvlakken en lees de huls en de trommel af.',steps:[
+ ['Meetvlakken sluiten','Nulcontrole','Draai de trommel van de fictieve 0–25 mm buitenmicrometer naar nul. De spindel beweegt in de richting van het vaste aambeeld.','Gebruik de door de fabrikant bedoelde ratel of meetkrachtvoorziening; forceer de spindel niet.'],
+ ['Werkstuk meten','Spindel verplaatsen','Plaats het oefenblok tussen de vlakke meetvlakken. Sluit tot het beweegbare vlak aan het werkstuk van 12,35 mm raakt.','Meet uitsluitend met schone, onbeschadigde meetvlakken en passende meetkracht.'],
+ ['Schaal aflezen','Huls plus trommel','Lees eerst de hele en halve millimeters op de huls. Tel de honderdsten op de trommel erbij. Dit onderwijsmodel gebruikt een spoed van 0,5 mm per omwenteling.','De maat op het scherm is een fictieve leerwaarde, geen echte meetuitkomst.']
+ ]},
+ {id:'voelermaat',title:'Een spleet meten met een voelermaat',area:'Meettechniek',tools:['MET007'],intro:'Kies een blad en vergelijk de bladdikte met een bekende oefenspleet.',steps:[
+ ['Bladen herkennen','Dikte kiezen','Kies een blad van 0,10, 0,20 of 0,30 mm uit het setje. Klap het uit de houder en bekijk de dikteaanduiding.','Bladen moeten schoon, vlak en onbeschadigd zijn.'],
+ ['Spleet controleren','Blad invoeren','Schuif het gekozen blad in de fictieve spleet van 0,20 mm. Een te dik blad kan niet worden ingevoerd.','Forceer geen blad; de werkelijke passing beoordeel je volgens de voorgeschreven methode.'],
+ ['Resultaat vergelijken','Passend of te dun','Vergelijk het blad in doorsnede. Een dunner blad geeft ruimte, een passend blad vult de oefenspleet, een dikker blad stopt bij de ingang.','In de praktijk kunnen toleranties en meetkracht de beoordeling beïnvloeden.']
+ ]},
+ {id:'gatenboren',title:'Speedboor, Forstnerboor en zevengatenzaag',area:'Gereedschapstechniek',tools:['BOR007','BOR009','BOR013'],intro:'Draai drie verschillende gereedschappen voor grote gaten en vergelijk hun snijgeometrie.',steps:[
+ ['Speedboor','Vlakke boorkop','Draai de platte houtboor. Bekijk de centreerpunt, vlakke vorm en de snijkanten langs de voorzijde.','Herkenning van het gereedschap, geen instructie voor machine-instellingen.'],
+ ['Forstnerboor','Rand en binnenste snijkanten','Draai de komvormige boorkop. De snijrand en binnenste snijkanten maken een brede, relatief vlakke bodem mogelijk.','Kies het boortype op basis van materiaal, diameter en gewenste afwerking.'],
+ ['Zevengatenzaag','Verwisselbare zaagring','Draai het model van de houder met één geplaatste getande ring en de centreerboor. De ring snijdt langs de omtrek; in het midden blijft een kern achter.','Gebruik alleen een goed passende ring en houder volgens de handleiding.']
+ ]},
+ {id:'rj45krimpen',title:'Een RJ45-stekker krimpen',area:'Netwerkbeheer',tools:['NET001','NET003'],intro:'Bekijk hoe aders, stekkercontacten en trekontlasting samenwerken.',steps:[
+ ['Stekker herkennen','Acht contactposities','Vergroot de stekker. Bekijk de acht metalen contacten en de acht aansluitposities. De lip dient voor de vergrendeling in de aansluiting.','Gebruik passende stekkers, kabel en krimptang; dit is een niet-aangesloten oefenkabel.'],
+ ['Kabel plaatsen','Aders tot de voorzijde','Schuif de oefenkabel in het transparante stekkermodel. De acht geordende aders lopen tot de voorzijde en de mantel komt onder de trekontlasting.','Volg de gekozen kabelstandaard en stekkerhandleiding. De kleursamenstelling in dit model is T568B.'],
+ ['Krimpen','Contacten en trekontlasting','Bedien de modelbek. De contactmesjes worden naar de aders gedrukt en de trekontlasting grijpt de kabelmantel. De draadvolgorde blijft gelijk.','Controleer de gemaakte verbinding met een geschikte kabeltester; krimpen alleen garandeert geen goede kabel.']
+ ]},
+ {id:'popnagelen',title:'Blindklinken met een popnageltang',area:'Metaalbewerking',tools:['MTL017'],intro:'Bekijk het doorsnedemodel van een blindklinknagel, trekpen en vervorming.',steps:[
+ ['Nagel plaatsen','Twee lagen verbinden','Bekijk de twee voorbereide platen en schuif de getekende blindklinknagel door de passende opening. De flenskop blijft aan de bereikbare zijde.','Gebruik het voorgeschreven type, de juiste klemlengte en diameter.'],
+ ['Trekpen bewegen','Vervorming aan achterzijde','De popnageltang trekt de trekpen aan. Hierdoor vervormt de huls aan de achterzijde van de platen; in het model zie je de vorm veranderen.','Gebruik een geschikte tang en de door de fabrikant bedoelde neusstukmaat.'],
+ ['Eindcontrole','Gevormde achterkop','Bekijk hoe de trekpen in het model afbreekt op het voorziene breekpunt en de gevormde kop de platen tegen elkaar houdt.','Controleer de verbinding volgens de werkorder; een animatie geeft geen sterktebewijs.']
+ ]},
+ {id:'spanningszoekers',title:'Spanningszoekers herkennen',area:'Elektrotechniek',tools:['ELT012','ELT013','ELT014'],intro:'Vergelijk enkelpolige, contactloze en tweepolige testers zonder aan netspanning te werken.',steps:[
+ ['Enkelpolige zoekers','Herkennen aan de vorm','Vergroot het model van een enkelpolige spanningszoeker. Het instrument heeft één meetpunt en een aanraakcontact; het is geen geschikt middel om spanningsloosheid vast te stellen.','Dit is gereedschapsherkenning. Voer geen proef uit op een installatie onder spanning.'],
+ ['Contactloze zoeker','Indicatie, geen bewijs','Bekijk de sensor, batterijbehuizing en indicatielamp. De keuzelijst toont alleen een gesimuleerde indicatie. Geen licht is geen bewijs dat een installatie spanningsloos is.','Een contactloze tester kan zowel een gemiste als een onterechte aanwijzing geven.'],
+ ['Tweepolige tester','Gereedschap selecteren','Vergelijk de twee meetpennen en verbindingskabel. Een daarvoor geschikte tweepolige spanningstester wordt gebruikt bij een formele controle op spanningsloosheid door bevoegd personeel.','Voer geen netspanningsmeting uit met dit model. Volg de geldende werk- en veiligheidsprocedure onder begeleiding.']
  ]}
+
 
 ];
 
@@ -95,6 +146,16 @@ window.GereedschapBediening=(()=>{
   ontbramen:[r('Vergroten',0,100,1,'%',0,100),r('Ontbramen',0,100,1,'%',0,100),r('Vergroten',0,100,1,'%',0,100,[['voor','Vóór'],['na','Na']],'na')],
   schroeven:[r('Inspectie',0,100,1,'%',0,100,ab,'0'),r('Verplaatsen',0,100,1,'%',0,100,ab,'0'),r('Inspectie',0,100,1,'%',0,100,ab,'1')],
   kabelzoeken:[r('Aansluiten',0,100,1,'%',0,100),r('Naderen',0,100,1,'%',0,100,end,'2'),r('Pin',1,8,1,'',1,8)],
-  boortypes:[0,1,2].map(()=>r('Draaien',0,360,5,'°',0,360))
+  boortypes:[0,1,2].map(()=>r('Draaien',0,360,5,'°',0,360)),
+  hamers:[r('Beweging',0,100,1,'%',0,100),r('Draaien',0,360,5,'°',0,360),r('Positioneren',0,100,1,'%',0,100)],
+  tangen:[r('Bekken sluiten',0,100,1,'%',0,100),r('Bekken sluiten',0,100,1,'%',0,100),r('Bekken sluiten',0,100,1,'%',0,100)],
+  scharenmetaal:[r('Knippen',0,100,1,'%',0,100),r('Knippen',0,100,1,'%',0,100),r('Vergroten',0,100,1,'%',0,100,[['plaat','Metaalschaar'],['staaf','Betonstaalschaar']],'staaf')],
+  sleutels:[r('Plaatsen',0,100,1,'%',0,100,[['10','10 mm'],['13','13 mm'],['15','15 mm']],'13'),r('Sleutelwijdte',10,20,.5,' mm',20,13),r('Ratelslag',0,100,1,'%',0,100,[['rechts','Rechtsom'],['links','Linksom']],'rechts')],
+  micrometer:[r('Opening',0,25,.05,' mm',5,0),r('Opening',12.35,25,.05,' mm',25,12.35),r('Opening',0,25,.01,' mm',11,12.35)],
+  voelermaat:[0,1,2].map(i=>r(i===0?'Uitklappen':'Invoeren',0,100,1,'%',0,100,[['0.10','0,10 mm'],['0.20','0,20 mm'],['0.30','0,30 mm']],'0.20')),
+  gatenboren:[0,1,2].map(()=>r('Draaien',0,360,5,'°',0,360)),
+  rj45krimpen:[r('Vergroten',0,100,1,'%',0,100),r('Invoeren',0,100,1,'%',0,100),r('Bekken sluiten',0,100,1,'%',0,100)],
+  popnagelen:[0,1,2].map(i=>r(['Plaatsen','Trekpen','Afronden'][i],0,100,1,'%',0,100)),
+  spanningszoekers:[r('Vergroten',0,100,1,'%',0,100),r('Vergroten',0,100,1,'%',0,100,[['uit','Geen indicatie'],['aan','Indicatie']],'aan'),r('Vergroten',0,100,1,'%',0,100)]
  };
 })();

@@ -8,7 +8,7 @@ window.GereedschapInstruct=(()=>{
  // The caliper lesson gained a required step; keep all other historical progress.
  try{if(localStorage.getItem(revisionKey)!=='complete')completed.delete('schuifmaat')}catch{}
  const areas=[...new Set(lessons.map(l=>l.area))],gSize=5,tSize=7;
- const short={schuifmaat:'Schuifmaat',schroefprofiel:'PH / PZ',strippen:'Strippen',veren:'Buig- & trekveer',esd:'ESD',wiremap:'Kabeltester',rolmaat:'Rolmaat',waterpas:'Waterpas',winkelhaak:'Winkelhaak',profielen:'Inbus / Torx',ontbramen:'Ontbramen',schroeven:'Schroevenmat',kabelzoeken:'Kabelzoeker',boortypes:'Boortypes'};
+ const short={schuifmaat:'Schuifmaat',schroefprofiel:'PH / PZ',strippen:'Strippen',veren:'Buig- & trekveer',esd:'ESD',wiremap:'Kabeltester',rolmaat:'Rolmaat',waterpas:'Waterpas',winkelhaak:'Winkelhaak',profielen:'Inbus / Torx',ontbramen:'Ontbramen',schroeven:'Schroevenmat',kabelzoeken:'Kabelzoeker',boortypes:'Boortypes',hamers:'Hamers',tangen:'Tangen',scharenmetaal:'Metaalscharen',sleutels:'Sleutels / ratel',micrometer:'Micrometer',voelermaat:'Voelermaat',gatenboren:'Gaten boren',rj45krimpen:'RJ45 krimpen',popnagelen:'Popnageltang',spanningszoekers:'Spanningszoekers'};
  let filter='',gPage=0,tPage=0,preview=lessons[0]?.id;
  const list=()=>lessons.filter(l=>!filter||l.area===filter);
  const pageCount=(n,size)=>Math.max(1,Math.ceil(n/size));
@@ -27,7 +27,7 @@ window.GereedschapInstruct=(()=>{
  function syncMotor(v){
   const m=spec();if(!m)return;motorValue=v;
   const r=root?.querySelector?.('#in-motor-range'),out=root?.querySelector?.('#in-motor-value'),pick=root?.querySelector?.('#in-motor-choice');
-  if(r)r.value=String(v);if(out)out.textContent=String(Math.round(v*10)/10).replace('.',',')+m.unit;if(pick)pick.value=motorChoice;
+  if(r)r.value=String(v);if(out)out.textContent=String(Math.round(v*(m.inc<.1?100:10))/(m.inc<.1?100:10)).replace('.',',')+m.unit;if(pick)pick.value=motorChoice;
  }
  function drawMotor(v,choiceChanged=false){
   stopAnimation();const m=spec(),cv=root?.querySelector?.('#in-demo');if(!m||!cv)return;
@@ -63,7 +63,7 @@ window.GereedschapInstruct=(()=>{
   const id=current.id,st=step,m=spec();initMotor();
   const draw=p=>{
    let opts=id==='schuifmaat'?{offset:calOffset}:undefined;
-   if(m){let val=Math.round((m.from+(m.to-m.from)*p)/m.inc)*m.inc;val=Math.max(m.min,Math.min(m.max,val));
+   if(m){let val=Math.round((m.from+(m.to-m.from)*p-m.min)/m.inc)*m.inc+m.min;val=Math.max(m.min,Math.min(m.max,val));
     if(id==='schroeven'&&st===1){placements=placements.map((_,i)=>Math.min(1,Math.max(0,p*4-i)));motorChoice=String(Math.min(3,Math.floor(p*4)));val=placements[Number(motorChoice)]*100}
     if(id==='wiremap'&&st>0||id==='kabelzoeken'&&st===2)val=Math.min(8,Math.floor(p*8)+1);
     opts={value:val,choice:motorChoice,placements:[...placements],manual:false,complete:p>=.999};
@@ -89,7 +89,7 @@ window.GereedschapInstruct=(()=>{
  function renderLesson(){
   initMotor();
   const [title,sub,text,tip]=current.steps[step],last=step===current.steps.length-1, all=current.steps.every((_,i)=>visited.has(i));
-  root.innerHTML='<div class="in-app in-lesson"><div class="in-header"><div class="in-title">'+action('← Lessen','back','class="in-back"')+'<div><h2>'+esc(current.title)+'</h2><p>'+esc(current.area)+' · '+esc(sub)+'</p></div></div><span class="in-status">Stap '+(step+1)+' / '+current.steps.length+'</span></div><div class="in-main"><section class="in-visual" aria-label="Demonstratie"><div class="in-visual-top"><span>Interactieve demonstratie · v21</span>'+action('↻ Opnieuw afspelen','replay','class="in-replay"')+'</div><canvas id="in-demo" width="800" height="380" role="img" aria-label="'+esc(title+'. '+text)+'">'+esc(text)+'</canvas><div class="in-tools">'+(current.id==='schuifmaat'?calControls():spec()?motorControls():current.tools.map(id=>'<div class="in-tool-chip">'+photo(id,'in-small-photo')+'<span>'+esc(lookup.get(id)?.naam||id)+'</span></div>').join(''))+'</div></section><section class="in-explanation"><div class="in-step-title"><img src="assets/mascotte/maartin.png" alt=""><h3>'+esc(title)+'</h3></div><p class="in-step-text">'+esc(text)+'</p><div class="in-tip"><strong>Let op</strong><p>'+esc(tip)+'</p></div>'+action(speaking?'■ Stop uitleg':'▶ Luister naar mAArtin',speaking?'stop':'speak','class="in-voice"')+'</section></div><div class="in-footer">'+action('‹ Vorige','prev',step===0?'disabled':'')+'<div class="in-steps" style="--in-step-count:'+current.steps.length+'" aria-label="Lesstappen">'+current.steps.map((s,i)=>action((i+1)+'. '+s[0],'step:'+i,'class="in-step '+(i===step?'on':'')+'" aria-current="'+(i===step?'step':'false')+'"')).join('')+'</div>'+(last?action(completed.has(current.id)?'✓ Bekeken':'Les afronden','finish','class="primary" '+(!all?'disabled':'')):action('Volgende ›','next','class="primary"'))+'</div></div>';
+  root.innerHTML='<div class="in-app in-lesson"><div class="in-header"><div class="in-title">'+action('← Lessen','back','class="in-back"')+'<div><h2>'+esc(current.title)+'</h2><p>'+esc(current.area)+' · '+esc(sub)+'</p></div></div><span class="in-status">Stap '+(step+1)+' / '+current.steps.length+'</span></div><div class="in-main"><section class="in-visual" aria-label="Demonstratie"><div class="in-visual-top"><span>Interactieve demonstratie · v22</span>'+action('↻ Opnieuw afspelen','replay','class="in-replay"')+'</div><canvas id="in-demo" width="800" height="380" role="img" aria-label="'+esc(title+'. '+text)+'">'+esc(text)+'</canvas><div class="in-tools">'+(current.id==='schuifmaat'?calControls():spec()?motorControls():current.tools.map(id=>'<div class="in-tool-chip">'+photo(id,'in-small-photo')+'<span>'+esc(lookup.get(id)?.naam||id)+'</span></div>').join(''))+'</div></section><section class="in-explanation"><div class="in-step-title"><img src="assets/mascotte/maartin.png" alt=""><h3>'+esc(title)+'</h3></div><p class="in-step-text">'+esc(text)+'</p><div class="in-tip"><strong>Let op</strong><p>'+esc(tip)+'</p></div>'+action(speaking?'■ Stop uitleg':'▶ Luister naar mAArtin',speaking?'stop':'speak','class="in-voice"')+'</section></div><div class="in-footer">'+action('‹ Vorige','prev',step===0?'disabled':'')+'<div class="in-steps" style="--in-step-count:'+current.steps.length+'" aria-label="Lesstappen">'+current.steps.map((s,i)=>action((i+1)+'. '+s[0],'step:'+i,'class="in-step '+(i===step?'on':'')+'" aria-current="'+(i===step?'step':'false')+'"')).join('')+'</div>'+(last?action(completed.has(current.id)?'✓ Bekeken':'Les afronden','finish','class="primary" '+(!all?'disabled':'')):action('Volgende ›','next','class="primary"'))+'</div></div>';
   animate();
  }
  function render(){if(!active)return;current?renderLesson():renderList()}

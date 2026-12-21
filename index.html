@@ -1,7 +1,36 @@
 <!doctype html>
-<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GereedschAAp | Ter AA SupportLab</title><link rel="stylesheet" href="css/style.css"><script defer src="js/viewport.js"></script></head>
-<body><main id="frame" class="intro">
-<header class="topbar"><a class="brand" href="index.html">Gereedsch<span>AA</span>p</a><span class="brand-sub">SupportLab</span><img class="school-logo" src="assets/logos/ter-aa-logo.png" alt="Ter AA"></header>
-<section class="welcome"><div class="welcome-copy"><div class="accent-line"></div><h1>Welkom in de<br>werkplaats.</h1><p>Ik ben mAArtin. Samen ontdekken we het juiste gereedschap voor elke klus.</p><a class="button primary" href="menu.html">Open de werkplaats <span aria-hidden="true">→</span></a><p class="small welcome-note">Leren · oefenen · veilig werken</p></div><a class="mascot-link" href="menu.html" aria-label="Open de werkplaats met mAArtin"><img src="assets/mascotte/maartin.png" alt="mAArtin, robotmonteur met gereedschapsriem"></a></section>
-<footer><span>GereedschAAp</span><span>Leer veilig werken onder begeleiding.</span></footer>
-</main></body></html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GereedschAAp | Ter AA SupportLab</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/intro.css">
+  <script defer src="js/viewport.js"></script>
+  <script defer src="js/intro.js"></script>
+</head>
+<body>
+  <main id="frame" class="intro">
+    <header class="topbar">
+      <a class="brand" href="index.html">Gereedsch<span>AA</span>p</a>
+      <span class="brand-sub">SupportLab</span>
+      <img class="school-logo" src="assets/logos/ter-aa-logo.png" alt="Ter AA">
+    </header>
+    <section class="intro-stage">
+      <div class="intro-panel">
+        <canvas id="intro-killroy" width="450" height="420" aria-hidden="true" hidden></canvas>
+        <h1>Welkom in de werkplaats!</h1>
+        <p class="intro-lead">Ik ben <strong>mAArtin</strong>. Ik help je het juiste gereedschap voor iedere klus te vinden.</p>
+        <ul class="intro-list">
+          <li>Ontdek 280 algemene en specialistische gereedschappen.</li>
+          <li>Leer waarvoor en hoe je ze veilig gebruikt.</li>
+          <li>Oefen op de werkbank en test je kennis.</li>
+        </ul>
+        <a class="button primary intro-start" href="menu.html?start=1">Start de werkplaats <span aria-hidden="true">→</span></a>
+      </div>
+      <img class="intro-mascot" src="assets/mascotte/maartin.png" alt="mAArtin met zijn gereedschapsriem en moersleutel">
+    </section>
+    <footer><span>GereedschAAp</span><span>Leer veilig werken onder begeleiding.</span></footer>
+  </main>
+</body>
+</html>

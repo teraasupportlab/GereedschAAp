@@ -20,25 +20,11 @@ function photo(t,small=false){
  return '<span class="'+clazz+' no-photo" '+(!small?'id="photo"':'')+'>Afbeelding volgt</span>';
 }
 function loadIndividualPhoto(t){const slot=document.getElementById('photo');if(!slot||!t.afbeelding||t.afbeelding_status!=='bestand')return;const img=new Image();img.alt=t.naam;img.onload=()=>{if(current?.id===t.id&&document.getElementById('photo')===slot){slot.classList.remove('no-photo');slot.replaceChildren(img)}};img.src=t.afbeelding}
-function killroy(){
- if(played)return;played=true;
- if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- const canvas=document.getElementById('killroy');if(!canvas)return;
- const im=new Image();im.onload=()=>{
-  if(!canvas.isConnected)return;
-  // Crop the eight original transparent poses; exclude the inter-frame arrows.
-  const rects=[[0,0,420,391],[451,0,420,391],[899,0,420,391],[1346,0,428,391],[0,427,420,391],[451,427,420,391],[899,427,420,391],[1346,427,428,391]];
-  const durations=[480,230,230,650,650,650,220,420];
-  const ctx=canvas.getContext('2d');let i=0;
-  function show(){if(!canvas.isConnected)return;if(i===rects.length){canvas.style.display='none';return}const [x,y,w,h]=rects[i];ctx.clearRect(0,0,430,391);ctx.drawImage(im,x,y,w,h,0,0,w,h);canvas.style.display='block';setTimeout(show,durations[i++]);}
-  show();
- };im.src='assets/mascotte/maartin-killroy.png';
-}
 function render(){
  nav.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));updateProgress();
  if(view==='home'){
   const tiles=[['Gereedschapswand',tools.length+' gereedschappen ontdekken','catalog'],['Instructieruimte','Waarom, wanneer en hoe','instruct'],['Werkbank','Oefen een handeling','bench'],['Toetsruimte','Oefen je kennis','quiz'],['Gereedschapskoffer','Kies gereedschap voor een klus','tasks'],['Magazijn','Materialen en bevestiging','stock'],['Mijn voortgang','Bekijk wat je hebt geleerd','progress']];
-  el.innerHTML='<div class="home-hero"><div><h2>Welkom bij mAArtin</h2><p>Kies een onderdeel van de werkplaats en leer met het juiste gereedschap werken.</p></div><img class="home-robot" src="assets/mascotte/maartin.png" alt="mAArtin"><canvas id="killroy" width="430" height="391" aria-hidden="true"></canvas></div><div class="tiles">'+tiles.map(([n,d,v])=>'<button data-action="go:'+v+'">'+esc(n)+'<small>'+esc(d)+'</small></button>').join('')+'</div>';killroy();return;
+  el.innerHTML='<div class="home-hero"><div><h2>Welkom bij mAArtin</h2><p>Kies een onderdeel van de werkplaats en leer met het juiste gereedschap werken.</p></div><img class="home-robot" src="assets/mascotte/maartin.png" alt="mAArtin"></div><div class="tiles">'+tiles.map(([n,d,v])=>'<button data-action="go:'+v+'">'+esc(n)+'<small>'+esc(d)+'</small></button>').join('')+'</div>';return;
  }
  if(view==='catalog'||view==='instruct'){
   if(current){

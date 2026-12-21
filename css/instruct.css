@@ -1,0 +1,52 @@
+/* GereedschAAp · Instructieruimte v16. De bestaande omlijsting blijft 1000 × 500. */
+.in-app{height:100%;display:flex;flex-direction:column;gap:8px;min-height:0;min-width:0;color:#eaf8ff;font-size:13px}
+.in-app p{margin:0;line-height:1.28}
+.in-app button{font:inherit;border-radius:4px;padding:5px 8px}
+.in-app h2{color:#c7e4ff!important;font-size:23px;margin:0;line-height:1.1;letter-spacing:-.3px;text-shadow:0 0 10px #74bfff55!important}
+.in-header{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:43px;flex-shrink:0}
+.in-header p{margin-top:4px;color:#d4e6f4;font-size:12px}
+.in-status{color:#d4edff;font-size:12px;white-space:nowrap;flex-shrink:0}
+.in-lesson-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:8px;flex:1;min-height:0}
+.in-app .in-lesson-card{display:flex;flex-direction:column;align-items:stretch;gap:5px;min-width:0;min-height:0;text-align:left;background:linear-gradient(142deg,#244964f4,#1e3651f4);color:#eaf8ff;border:1px solid #8cc4e2a1;border-radius:5px;padding:8px;box-shadow:0 3px 8px #18304a57}
+.in-card-photos{display:flex;align-items:center;justify-content:center;gap:8px;min-height:0;flex:1;background:radial-gradient(ellipse at center,#a4d5ef2b,transparent 71%)}
+.in-photo,.in-small-photo{display:block;flex-shrink:0;background:#d6e4ec center/contain no-repeat;border-radius:4px;border:1px solid #abcbdc}
+.in-photo{width:53px;height:53px}
+.in-photo-missing{font-size:10px;display:grid;place-items:center;color:#26536a}
+.in-card-body{display:flex;flex-direction:column;gap:3px;min-width:0}
+.in-card-body small{font-size:10px;color:#b8dafa;font-weight:600}
+.in-card-body strong{color:#f3fbff;font-size:15px;line-height:1.13}
+.in-card-body span{font-size:11px;color:#cfe4f4;line-height:1.18}
+.in-list-bottom{display:flex;align-items:center;gap:9px;font-size:12px;flex-shrink:0;color:#dceeff;min-height:33px}
+.in-list-bottom img{width:31px;height:33px;object-fit:contain}
+.in-title{display:flex;gap:10px;align-items:center;min-width:0}
+.in-title>div{min-width:0}
+.in-title h2{font-size:21px}
+.in-app .in-back{font-size:12px;white-space:nowrap;flex-shrink:0}
+.in-main{display:grid;grid-template-columns:55% minmax(0,1fr);gap:10px;flex:1;min-height:0}
+.in-visual,.in-explanation{display:flex;flex-direction:column;min-height:0;min-width:0;border:1px solid #91bbd8a0;border-radius:6px;padding:8px;background:linear-gradient(142deg,#223d58ef,#152c43f4);box-shadow:0 3px 10px #102d4764}
+.in-visual{gap:7px;justify-content:flex-start}
+.in-visual-top{display:flex;align-items:center;justify-content:space-between;gap:5px;color:#c6e5f7;font-size:11px;min-height:23px}
+.in-app .in-replay{font-size:10.5px;padding:4px 5px}
+#in-demo{display:block;aspect-ratio:400/190;width:100%;height:auto;max-height:calc(100% - 77px);flex-shrink:1;object-fit:contain;border:1px solid #77b6d59c;border-radius:4px;background:#142d43}
+.in-tools{display:flex;align-items:center;gap:8px;flex:1;min-height:35px}
+.in-tool-chip{display:flex;align-items:center;gap:6px;min-width:0;flex:1;color:#d7eaf6;font-size:11px;line-height:1.12}
+.in-small-photo{width:35px;height:35px}
+.in-explanation{gap:8px;overflow:hidden;padding:10px}
+.in-step-title{display:flex;align-items:center;gap:8px;min-height:37px;flex-shrink:0}
+.in-step-title img{width:34px;height:37px;object-fit:contain;flex-shrink:0}
+.in-app .in-step-title h3{margin:0;font-size:19px;color:#d2edff;line-height:1.1}
+.in-step-text{font-size:14px;color:#f2faff;line-height:1.28!important}
+.in-tip{border:1px solid #d5ab7296;border-left:3px solid #ffd28e;border-radius:4px;background:#51453763;color:#ffeed6;padding:6px 7px;min-height:0}
+.in-tip strong{font-size:11px;display:block;margin-bottom:3px;color:#ffdca5}
+.in-tip p{font-size:12px;line-height:1.19}
+.in-app .in-voice{margin-top:auto;flex-shrink:0;background:linear-gradient(145deg,#345e88,#2a476a);border-color:#9fcafa;color:#ecf6ff;font-size:12px}
+.in-footer{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:36px;flex-shrink:0}
+.in-footer>button{flex-shrink:0;font-size:11.5px;white-space:nowrap}
+.in-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;min-width:0;flex:1}
+.in-app .in-step{padding:5px 4px;line-height:1.12;font-size:11px;text-align:center;min-width:0;height:35px;background:#253f5a;color:#cce2f8;border-color:#7898bf96}
+.in-app .in-step.on{background:#38628f;color:#fff;border-color:#b8e4ff;box-shadow:0 0 9px #88b8ff65}
+@media(prefers-reduced-motion:reduce){.in-app button{transition:none}}
+.in-step-text{font-size:13.5px;flex-shrink:0}
+.in-tip{flex-shrink:0}
+.in-tip p{font-size:11.5px}
+.in-explanation{overflow:auto;scrollbar-width:thin;scrollbar-color:#87b6d9 #1b3852}

@@ -11,7 +11,7 @@ const fields=[['Waarom','waarom'],['Wanneer','wanneer'],['Hoe','werkwijze'],['Ve
 let lookup = new Map(),quizMode='text';
 function stopSpeech(){if('speechSynthesis' in window)speechSynthesis.cancel()}
 function updateProgress(){document.getElementById('progress').textContent=done.size+' / '+tools.length+' bekeken'}
-function go(v){stopSpeech();window.GereedschapBench?.leave();window.GereedschapWall?.leave();view=v;page=0;current=null;quiz=null;task=null;selected.clear();taskFeedback='';material=null;bench=null;render()}
+function go(v){stopSpeech();window.GereedschapBench?.leave();window.GereedschapWall?.leave();window.GereedschapInstruct?.leave();view=v;page=0;current=null;quiz=null;task=null;selected.clear();taskFeedback='';material=null;bench=null;render()}
 function category(){return '<select id="cat" aria-label="Categorie"><option value="">Alle categorieën</option>'+cats.map(c=>'<option value="'+esc(c.id)+'" '+(cat===c.id?'selected':'')+'>'+esc(c.naam)+' ('+c.aantal+')</option>').join('')+'</select>'}
 function pager(n,size){return '<div class="pager">'+btn('← Vorige','prev',page===0?'disabled':'')+'<span>Pagina '+(n?page+1:0)+' / '+Math.ceil(n/size)+'</span>'+btn('Volgende →','next',(page+1)*size>=n?'disabled':'')+'</div>'}
 function photo(t,small=false){
@@ -23,10 +23,11 @@ function loadIndividualPhoto(t){const slot=document.getElementById('photo');if(!
 function render(){
  nav.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));updateProgress();
  if(view==='home'){
-  const tiles=[['Gereedschapswijzer',tools.length+' gereedschappen ontdekken','catalog'],['Instructieruimte','Waarom, wanneer en hoe','instruct'],['Werkbank','48 realistische gereedschapskeuzes','bench'],['Toetsruimte','Oefen je kennis','quiz'],['Gereedschapskoffer','Kies gereedschap voor een klus','tasks'],['Magazijn','Materialen en bevestiging','stock'],['Mijn voortgang','Bekijk wat je hebt geleerd','progress']];
+  const tiles=[['Gereedschapswijzer',tools.length+' gereedschappen ontdekken','catalog'],['Instructieruimte','Bekijk praktijkdemonstraties','instruct'],['Werkbank','48 realistische gereedschapskeuzes','bench'],['Toetsruimte','Oefen je kennis','quiz'],['Gereedschapskoffer','Kies gereedschap voor een klus','tasks'],['Magazijn','Materialen en bevestiging','stock'],['Mijn voortgang','Bekijk wat je hebt geleerd','progress']];
   el.innerHTML='<div class="home-hero"><div><h2>Welkom bij mAArtin</h2><p>Kies een onderdeel van de werkplaats en leer met het juiste gereedschap werken.</p></div><img class="home-robot" src="assets/mascotte/maartin.png" alt="mAArtin"></div><div class="tiles">'+tiles.map(([n,d,v])=>'<button data-action="go:'+v+'">'+esc(n)+'<small>'+esc(d)+'</small></button>').join('')+'</div>';return;
  }
  if(view==='catalog'&&window.GereedschapWall){window.GereedschapWall.mount(el,tools,cats,{isDone:id=>done.has(id),markDone:id=>{done.add(id);writeLocal('gereedschaap.done',[...done]);updateProgress()}});return}
+ if(view==='instruct'&&window.GereedschapInstruct){window.GereedschapInstruct.mount(el,tools);return}
  if(view==='catalog'||view==='instruct'){
   if(current){
    const f=fields[tab][1], value=current[f];
@@ -56,8 +57,8 @@ function render(){
   el.innerHTML='<h2>'+esc(task.titel)+'</h2><p>'+esc(task.omschrijving)+'</p><div class="items">'+task.choices.map(t=>btn((selected.has(t.id)?'✓ ':'')+t.naam,'pick:'+t.id,selected.has(t.id)?'class="active"':'')).join('')+'</div><div class="toolbar" style="margin-top:9px">'+btn('Controleer','checktask','class="primary"')+btn('Andere klus','backtask')+'</div><p class="task-feedback" id="feedback">'+esc(taskFeedback)+'</p>';return;
  }
  if(view==='progress'){
-  const wb=window.GereedschapBench?.summary()||{correct:0,first:0,practiced:0,total:48};
-  el.innerHTML='<h2>Mijn voortgang</h2><p><strong>'+done.size+' van '+tools.length+'</strong> gereedschappen bekeken.</p><progress class="prg" value="'+done.size+'" max="'+(tools.length||1)+'"></progress><p><strong>'+solved.size+' van '+tasks.length+'</strong> gereedschapskoffer-opdrachten goed.</p><p><strong>'+best+'%</strong> beste oefentoetsresultaat.</p><p><strong>Werkbank:</strong> '+wb.correct+' / '+wb.total+' juiste gereedschapskeuzes · '+wb.first+' in één keer zonder hint · '+wb.practiced+' geoefend.</p><p class="warning">Voortgang wordt lokaal in deze browser opgeslagen. Bekeken inhoud en oefenscores zijn geen bewijs van praktische beheersing.</p>';return;
+  const wb=window.GereedschapBench?.summary()||{correct:0,first:0,practiced:0,total:48}; const il=window.GereedschapInstruct?.summary()||{done:0,total:6};
+  el.innerHTML='<h2>Mijn voortgang</h2><p><strong>'+done.size+' van '+tools.length+'</strong> gereedschappen bekeken.</p><progress class="prg" value="'+done.size+'" max="'+(tools.length||1)+'"></progress><p><strong>'+solved.size+' van '+tasks.length+'</strong> gereedschapskoffer-opdrachten goed.</p><p><strong>'+best+'%</strong> beste oefentoetsresultaat.</p><p><strong>Werkbank:</strong> '+wb.correct+' / '+wb.total+' juiste gereedschapskeuzes · '+wb.first+' in één keer zonder hint · '+wb.practiced+' geoefend.</p><p><strong>Instructieruimte:</strong> '+il.done+' / '+il.total+' lessen bekeken.</p><p class="warning">Voortgang wordt lokaal in deze browser opgeslagen. Bekeken inhoud en oefenscores zijn geen bewijs van praktische beheersing.</p>';return;
  }
 }
 function options(){const q=quiz.q[quiz.i];if(quiz.mode==='photo'){const pool=tools.filter(t=>t.id!==q.gereedschap_id&&window.toolPhotos?.[t.id]&&t.categorie===lookup.get(q.gereedschap_id)?.categorie).map(t=>t.naam);const fallback=tools.filter(t=>t.id!==q.gereedschap_id&&window.toolPhotos?.[t.id]).map(t=>t.naam);quiz.options=shuffle([q.antwoord,...shuffle([...new Set(pool)]).concat(shuffle(fallback).filter(x=>!pool.includes(x))).slice(0,3)]);quiz.answered=false;quiz.chosen=-1;return}const kind=q.id.split('-').pop();const pool=questions.filter(x=>x.id.split('-').pop()===kind&&x.antwoord!==q.antwoord).map(x=>x.antwoord);quiz.options=shuffle([q.antwoord,...shuffle([...new Set(pool)]).slice(0,3)]);quiz.answered=false;quiz.chosen=-1}

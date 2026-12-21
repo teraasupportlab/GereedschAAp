@@ -645,31 +645,147 @@ window.GereedschapDemonstraties=(()=>{
   }else badge(c,f>.95?'Zender aangesloten op losse kabel':'Verbind de zender met de losse oefenkabel',f>.95)
   label(c,s===0?'Kabelroute identificeren':'Kies een kabeluiteinde en nader met de probe',200,16,C.ink,11.5,'center',true)
  }
- function drill20(c,s,p,o){
-  const angle=val(o,p*360)*Math.PI/180,x=35,y=98,r=15,end=293,tip=end+28;
-  // Real cylindrical shank with a smooth transition into spiral flutes.
-  shadow(c,()=>rnd(c,x,y-r,end-x,2*r,3,'#607581'),5);
-  rnd(c,x,y-r,end-x,2*r,3,grad(c,y-r,2*r,'#879da9','#e1e9ed','#536b79'),'#c4d2da');
-  rect(c,x+3,y-r+2,43,r*2-4,grad(c,y-r,2*r,'#8599a5','#dce5e9','#657984'));
-  line(c,x+43,y-r,x+43,y+r,'#657c89',.75);
-  c.save();c.beginPath();c.rect(x+46,y-r,end-x-46,2*r);c.clip();for(let n=x-10;n<end+65;n+=43){
-   const q=n+angle/(Math.PI*2)*43;c.beginPath();c.moveTo(q,y-r-1);c.bezierCurveTo(q+29,y-r+2,q+2,y+r-3,q+35,y+r+1);c.lineWidth=13;c.strokeStyle='#435867';c.stroke();c.lineWidth=3;c.strokeStyle='#8ca1ac';c.stroke()
-  }c.restore();
-  if(s===0){metalPoly(c,[[end,y-r],[end+10,y-r-3],[end+10,y-4],[tip,y],[end+10,y+4],[end+10,y+r+3],[end,y+r]],y-r-3,2*r+6)}
-  if(s===1){metalPoly(c,[[end,y-r],[tip,y],[end,y+r]],y-r,2*r);line(c,end+1,y-r+2,tip,y,'#e6eef1',1.2)}
-  if(s===2){metalPoly(c,[[end,y-r],[end+12,y-r-2],[tip,y],[end+12,y+r+2],[end,y+r]],y-r-2,2*r+4);poly(c,[[end+8,y-r-2],[end+15,y-r-5],[tip,y],[end+15,y+r+5],[end+8,y+r+2]],'#c2b9a2','#f2e7ca')}
-  // End view rotates independently about the same shaft axis.
-  const cx=355,cy=56;circle(c,cx,cy,26,'#1c3441','#b6c8d1');
-  c.save();c.translate(cx,cy);c.rotate(angle);
-  circle(c,0,0,20,steel(c,-20,40),'#97afb9');
-  if(s===0){line(c,-18,0,18,0,'#677e88',4);circle(c,0,0,5,'#dce4e7','#606f79');line(c,-18,-5,-18,5,'#e9edf0',2);line(c,18,-5,18,5,'#e9edf0',2)}
-  else if(s===1){line(c,-17,0,0,-1,'#4b606c',4);line(c,0,1,17,0,'#4b606c',4);line(c,-17,-3,17,-3,'#dce7eb',1)}
-  else rnd(c,-20,-4,40,8,2,'#c2b9a2','#eae2ca');
-  c.restore();
-  label(c,'Puntaanzicht',cx,29,C.ink,9.5);label(c,['Houtboor · centreerpunt en voorsnijders','Metaalboor · twee snijkanten','Steenboor · hardmetalen inzet'][s],200,15,C.ink,11.5,'center',true);
-  arrow(c,275,44,tip-3,y-3,C.gold);label(c,['Centreerpunt','Geslepen punt','Hardmetalen inzet'][s],246,35,C.gold,9.5);
-  badge(c,'Draai het losse boormodel om de punt te bekijken',true)
+ // V21 -- orthographic 3-D tool geometry. The two flutes are recessed
+ // surfaces in the mesh, not stripes painted on a cylinder. Each lip
+ // and the relief face are part of the end of the same model.
+ const drillMeshes=new Map(),DR=15.5,DL=222,TAU=Math.PI*2;
+ const dmod=(x,m)=>((x%m)+m)%m;
+ function fluteProfile(q){
+  const u=dmod(q,Math.PI);
+  // Sharp land edge, steep rake flank, rounded groove and gradual return
+  // to the next full-diameter land. Opposed flutes repeat every 180°.
+  if(u<.23)return 1-.49*ease(u/.23);
+  if(u<1.04)return .51-.10*Math.sin((u-.23)/.81*Math.PI);
+  if(u<1.96)return .51+.49*ease((u-1.04)/.92);
+  return 1;
  }
- const drawers={schuifmaat:caliper,schroefprofiel:(c,s,p,o)=>driverDemo(c,s,p,o,false),strippen:strip20,veren:springs20,esd:esd20,wiremap:wire20,rolmaat:tape20,waterpas:level20,winkelhaak:square20,profielen:(c,s,p,o)=>driverDemo(c,s,p,o,true),ontbramen:deburr20,schroeven:screwsMat20,kabelzoeken:cables20,boortypes:drill20};
+ function grooveRelief(q){const u=dmod(q,Math.PI);return u>1.96?(Math.PI-u)/(Math.PI-1.96):0}
+ function lipDist(q){const u=dmod(q,Math.PI);return Math.min(u,Math.PI-u)}
+ function tipAxial(kind,r,q){
+  const f=r/DR,g=fluteProfile(q),rel=grooveRelief(q);
+  if(kind===1){
+   // Approximate 118° point envelope and ground clearance faces. The
+   // central web ends in a short chisel edge rather than a needle point.
+   return (1-Math.max(.09,f))*DR/Math.tan(59*Math.PI/180)-2.5*rel*f-2.7*(1-g)*f;
+  }
+  if(kind===0){
+   // Brad point, two outer spurs at the cutting lips, flat relieved faces.
+   return 11*Math.max(0,1-f/.23)+5.2*Math.max(0,(f-.76)/.24)*Math.exp(-Math.pow(lipDist(q)/.22,2))-2.3*rel*f-1.4*(1-g)*f;
+  }
+  // Body underneath the brazed two-cutter carbide insert.
+  return 1.8*(1-f)-1.9*(1-g)*f;
+ }
+ function drillMesh(kind,detail=true){
+  const key=kind+':'+detail,DN=detail?64:48;
+  if(drillMeshes.has(key))return drillMeshes.get(key);
+  const pitch=[121,145,151][kind],twist=TAU/pitch,phase=-twist*(DL-44)+.18;
+  // Mesh face vertices in the fixed tool reference system. The varying
+  // end stations remove material in the relief-ground tip.
+  const stations=[0,24,44];for(let x=48;x<DL-12;x+=detail?3.1:4.5)stations.push(x);stations.push(DL-12,DL-8,DL-4,DL);
+  const faces=[],edges=[],pts=[],qr=Array.from({length:DN},(_,j)=>j*TAU/DN);
+  const radial=(q,x)=>DR*(1-(1-fluteProfile(q))*ease((x-44)/17));
+  function vertex(x,q,r,tip=0){const t=q+phase+twist*Math.max(0,x-44);return [x+tip,r*Math.cos(t),r*Math.sin(t)]}
+  const rings=stations.map(x=>qr.map(q=>vertex(x,q,radial(q,x),tipAxial(kind,radial(q,x),q)*clamp((x-(DL-12))/12))));
+  const push=(v,m='steel',zone=0,x=0)=>faces.push({v,m,zone,x});
+  for(let i=0;i<rings.length-1;i++){
+   for(let j=0;j<DN;j++){
+    const j2=(j+1)%DN,q=(j+.5)*TAU/DN,x=(stations[i]+stations[i+1])/2;
+    push([rings[i][j],rings[i][j2],rings[i+1][j2],rings[i+1][j]],x>51&&fluteProfile(q)<.89?'flute':'steel',x>DL-32?1:0,x);
+   }
+  }
+  // Close the shank end, and construct the separate ground end surface
+  // as concentric bands sharing the final flute ring exactly.
+  for(let j=0;j<DN;j++)push([[0,0,0],rings[0][(j+1)%DN],rings[0][j]],'steel',0,0);
+  const capRings=[.07,.15,.23,.38,.55,.72,.88,1].map(f=>qr.map(q=>{
+   const r=radial(q,DL)*f;return vertex(DL,q,r,tipAxial(kind,r,q));
+  }));
+  const cp=[DL+tipAxial(kind,0,0),0,0];
+  for(let j=0;j<DN;j++)push([cp,capRings[0][j],capRings[0][(j+1)%DN]],'web',1,DL);
+  for(let i=0;i<capRings.length-1;i++)for(let j=0;j<DN;j++){
+   const j2=(j+1)%DN,u=dmod((j+.5)*TAU/DN,Math.PI);
+   push([capRings[i][j],capRings[i+1][j],capRings[i+1][j2],capRings[i][j2]],fluteProfile(u)<.79?'rake':(i===0&&kind===1?'web':'relief'),1,DL);
+  }
+  // Two principal lips exactly at the flute-to-land boundaries. For a
+  // metal bit they join the central web, for wood the spur and brad.
+  if(kind!==2)for(const q of [0,Math.PI]){
+   const linePts=[];
+   for(let r=DR*.20;r<=DR+.01;r+=DR*.08)linePts.push(vertex(DL,q,r,tipAxial(kind,r,q)+.10));
+   if(linePts.at(-1)&&Math.hypot(linePts.at(-1)[1],linePts.at(-1)[2])<DR-.01)linePts.push(vertex(DL,q,DR,tipAxial(kind,DR,q)+.10));
+   edges.push(linePts);
+  }
+  if(kind===1)edges.push([vertex(DL,0,DR*.16,tipAxial(kind,DR*.16,0)+.13),cp.map((x,i)=>i===0?x+.16:x),vertex(DL,Math.PI,DR*.16,tipAxial(kind,DR*.16,Math.PI)+.13)]);
+  if(kind===2){
+   // Common two-edge masonry bit with carbide plate. This is a true
+   // wedge/prism at the head; flutes terminate immediately behind it.
+   const theta=.18,cs=Math.cos(theta),sn=Math.sin(theta),extent=DR+1.4,w=3.0;
+   const point=(u,v,x)=>[x,u*cs-v*sn,u*sn+v*cs];
+   const cutx=(u,v)=>DL+2.2+5.0*(1-Math.abs(u)/extent)-(v>0?1.5:0);
+   const us=[-extent,0,extent],front=us.map(u=>[-w,w].map(v=>point(u,v,cutx(u,v)))),back=us.map(u=>[-w,w].map(v=>point(u,v,DL-5.0)));
+   // Use a double-sided material only for the small carbide plate so
+   // both relief and side walls remain visible during a full revolution.
+   for(let i=0;i<2;i++){
+    push([front[i][0],front[i+1][0],front[i+1][1],front[i][1]],'carbide',1,DL);
+    push([back[i][0],back[i+1][0],front[i+1][0],front[i][0]],'carbide',1,DL);
+    push([back[i][1],front[i][1],front[i+1][1],back[i+1][1]],'carbide',1,DL);
+   }
+   for(const i of [0,2])push([back[i][0],back[i][1],front[i][1],front[i][0]],'carbide',1,DL);
+   edges.push(front.map(v=>v[0]),front.map(v=>v[1]));
+  }
+  const mesh={faces,edges};drillMeshes.set(key,mesh);return mesh;
+ }
+ function drillView(c,mesh,angle,view){
+  const {cx,cy,origin=0,zoom=1,yaw=0,detail=false}=view;
+  const ca=Math.cos(angle),sa=Math.sin(angle),cv=Math.cos(yaw),sv=Math.sin(yaw);
+  const rotate=(v)=>[v[0]-origin,v[1]*ca-v[2]*sa,v[1]*sa+v[2]*ca];
+  const project=v=>[cx+zoom*(v[0]*cv-v[2]*sv),cy+zoom*v[1],v[0]*sv+v[2]*cv];
+  const projected=v=>project(rotate(v));
+  const near=detail?DL-32:-1,draw=[];
+  const materials={steel:[176,194,203],flute:[106,130,144],relief:[198,210,214],rake:[133,156,169],web:[177,193,201],carbide:[192,190,175]};
+  for(const f of mesh.faces){
+   if(f.x<near)continue;
+   const v=f.v.map(rotate),a=v[0],b=v[1],e=v[2],last=v.length===4?v[3]:a,ux=e[0]-a[0],uy=e[1]-a[1],uz=e[2]-a[2],vx=last[0]-b[0],vy=last[1]-b[1],vz=last[2]-b[2];
+   let nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx;
+   const m=Math.hypot(nx,ny,nz);if(m<1e-8)continue;nx/=m;ny/=m;nz/=m;
+   let facing=nx*sv+nz*cv;if(facing<=.005&&f.m!=='carbide')continue;
+   if(facing<0){nx=-nx;ny=-ny;nz=-nz;facing=-facing}
+   // Fixed world-space illumination. The normal, actual projected shape
+   // and occlusion change together as the tool rotates.
+   const diff=Math.max(0,nx*.08-ny*.63+nz*.77),spec=Math.pow(Math.max(0,nx*.25-ny*.31+nz*.91),12);
+   const lum=.45+.58*diff+.24*spec,base=materials[f.m],rgb=base.map(t=>Math.max(0,Math.min(255,Math.round(t*lum))));
+   const vv=v.map(project),z=vv.reduce((a,p)=>a+p[2],0)/vv.length;draw.push({vv,z,col:'rgb('+rgb.join(',')+')'});
+  }
+  draw.sort((a,b)=>a.z-b.z);
+  for(const f of draw){c.beginPath();f.vv.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.fillStyle=f.col;c.fill();c.strokeStyle=f.col;c.lineWidth=.36;c.stroke()}
+  // The actual cutting edge receives a fine reflective highlight. Use
+  // the exposed edge only in the side view and both in the tip views.
+  for(const e of mesh.edges){
+   for(let i=1;i<e.length;i++){
+    const A=rotate(e[i-1]),B=rotate(e[i]);
+    if(yaw<.70&&(A[2]+B[2])*.5<0)continue;
+    const a=project(A),b=project(B);line(c,a[0],a[1],b[0],b[1],'#e8eef0',detail?.95:.65);
+   }
+  }
+ }
+ function drill21(c,s,p,o){
+  const degrees=val(o,p*360),angle=degrees*Math.PI/180,mesh=drillMesh(s);
+  // Main view and two enlarged views use one angle and one mesh. No
+  // unrelated drawing of an end cap or decorative overlaid grooves.
+  label(c,['Houtboor · centreerpunt en voorsnijders','Metaalboor · twee hoofdsnijkanten','Steenboor · hardmetalen inzet'][s],200,12,C.ink,11.3,'center',true);
+  c.save();
+  ellipse(c,189,90,160,6,'#16242e70');
+  drillView(c,drillMesh(s,false),angle,{cx:27,cy:62,zoom:1.43,yaw:.25});
+  c.restore();
+  label(c,'Doorlopende spaangroeven',86,32,C.muted,9.3,'center',true);
+  arrow(c,127,35,142,51,C.cyan);
+  label(c,['Centreerpunt / voorsnijder','Geslepen snijkanten','Hardmetalen snijplaat'][s],289,32,C.muted,9.3,'center',true);
+  arrow(c,320,36,344,53,C.cyan);
+  line(c,17,100,383,100,'#93b7cb55',.7);
+  // Inset at nearly axial view and oblique from the point. Same rotation.
+  c.save();rnd(c,26,106,108,66,5,'#132b38','#6795ac');c.beginPath();c.rect(29,109,102,60);c.clip();drillView(c,mesh,angle,{cx:80,cy:139,origin:DL,zoom:1.66,yaw:Math.PI/2,detail:true});c.restore();
+  c.save();rnd(c,157,106,152,66,5,'#132b38','#6795ac');c.beginPath();c.rect(160,109,146,60);c.clip();drillView(c,mesh,angle,{cx:261,cy:139,origin:DL,zoom:1.82,yaw:.73,detail:true});c.restore();
+  label(c,'Vooraanzicht',80,181,C.ink,9.5,'center',true);label(c,'Vergrote boorpunt',233,181,C.ink,9.5,'center',true);
+  label(c,Math.round(degrees)+'°',350,132,C.cyan,14,'center',true);label(c,'Draaihoek',350,148,C.muted,8.5);
+ }
+ const drawers={schuifmaat:caliper,schroefprofiel:(c,s,p,o)=>driverDemo(c,s,p,o,false),strippen:strip20,veren:springs20,esd:esd20,wiremap:wire20,rolmaat:tape20,waterpas:level20,winkelhaak:square20,profielen:(c,s,p,o)=>driverDemo(c,s,p,o,true),ontbramen:deburr20,schroeven:screwsMat20,kabelzoeken:cables20,boortypes:drill21};
  return {draw(canvas,id,step,p,options){if(!canvas||!drawers[id])return;const c=canvas.getContext('2d');if(!c)return;const d=canvas.width/400;c.setTransform(d,0,0,d,0,0);bg(c);return drawers[id](c,step,clamp(p),options)}};
 })();

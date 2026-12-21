@@ -68,9 +68,9 @@ window.GereedschapLessen=[
  ['Verbinding controleren','Kabeltester','De netwerkkabeltester heeft een andere functie: hij controleert het pin-naar-pin-verbindingspatroon van de losse patchkabel.','Een eenvoudige tester geeft geen automatische diagnose van de exacte plek van een onderbreking.']
  ]},
  {id:'boortypes',title:'Boren voor verschillende materialen',area:'Gereedschapstechniek',tools:['BOR001','BOR002','BOR003'],intro:'Herken hout-, metaal- en steenboren aan de vorm van de punt.',steps:[
- ['Houtboor','Centreerpunt','Een veelgebruikte houtspiraalboor heeft een centreerpunt en voorsnijders. Bekijk hoe het profiel zich onderscheidt.','Dit is gereedschapsherkenning, geen instructie om een boormachine te bedienen.'],
- ['Metaalboor','Spiraal en snijkant','Een gangbare metaalspiraalboor heeft twee snijkanten aan de geslepen punt. Kies het materiaal en de maat volgens de specificatie.','Gebruik bij praktijkwerk alleen instellingen en bevestiging die de begeleider heeft vrijgegeven.'],
- ['Steenboor','Hardmetalen punt','Een gangbare steenboor heeft een hardmetalen inzet aan de punt. Het juiste boortype hangt af van materiaal en machine.','Steen en beton vragen niet altijd hetzelfde boortype of dezelfde machine-instelling.']
+ ['Houtboor','Centreerpunt','Draai de houtboor. Bekijk de centreerpunt, de twee voorsnijders en de snijvlakken. De spaangroeven voeren de houtspanen af.','Dit is gereedschapsherkenning, geen instructie om een boormachine te bedienen.'],
+ ['Metaalboor','Spiraal en snijkant','Draai de metaalspiraalboor. In het vergrote punt- en vooraanzicht zie je de twee hoofdsnijkanten, vrijloopvlakken en doorlopende spaangroeven.','Gebruik bij praktijkwerk alleen instellingen en bevestiging die de begeleider heeft vrijgegeven.'],
+ ['Steenboor','Hardmetalen punt','Draai de steenboor. De hardmetalen snijplaat zit aan de punt; de groeven daarachter helpen het boorgruis af te voeren.','Steen en beton vragen niet altijd hetzelfde boortype of dezelfde machine-instelling.']
  ]}
 
 ];

@@ -1,4 +1,4 @@
-/* GereedschAAp · Instructieruimte v16. De bestaande omlijsting blijft 1000 × 500. */
+/* GereedschAAp · Instructieruimte v18. De bestaande omlijsting blijft 1000 × 500. */
 .in-app{height:100%;display:flex;flex-direction:column;gap:8px;min-height:0;min-width:0;color:#eaf8ff;font-size:13px}
 .in-app p{margin:0;line-height:1.28}
 .in-app button{font:inherit;border-radius:4px;padding:5px 8px}
@@ -50,3 +50,34 @@
 .in-tip{flex-shrink:0}
 .in-tip p{font-size:11.5px}
 .in-explanation{overflow:auto;scrollbar-width:thin;scrollbar-color:#87b6d9 #1b3852}
+/* V18: dezelfde vaste twee bladerbalken als de Gereedschapswijzer.
+   De groot weergegeven instructie blijft apart van het lesoverzicht. */
+.in-steps{grid-template-columns:repeat(var(--in-step-count,3),minmax(0,1fr))}
+.in-browser{display:grid;grid-template-rows:minmax(0,1fr) 91px 39px;gap:7px}
+.in-preview{display:grid;grid-template-columns:211px minmax(0,1fr);gap:10px;min-height:0}
+.in-preview-images,.in-preview-text{min-width:0;min-height:0;border:1px solid #91bbd8a0;border-radius:6px;padding:8px;background:linear-gradient(142deg,#223d58ef,#152c43f4);box-shadow:0 3px 10px #102d4764}
+.in-preview-images{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px}
+.in-preview-photo,.in-lesson-icon{display:block;flex-shrink:0;background:#d6e4ec center/contain no-repeat;border-radius:4px;border:1px solid #abcbdc}
+.in-preview-photo{width:187px;height:187px;max-width:100%;max-height:100%}
+.in-preview-images.multiple .in-preview-photo{width:91px;height:91px}
+.in-preview-text{display:flex;flex-direction:column;gap:7px;padding:10px 12px;overflow:hidden}
+.in-preview-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.in-preview-head span{font-size:10px;color:#c5dded;white-space:nowrap}
+.in-app .in-preview-head h2{font-size:17px}
+.in-app .in-preview-text h3{margin:0;color:#e4f3ff;font-size:21px;line-height:1.13}
+.in-preview-text>p{font-size:13px;color:#dcebf6}
+.in-preview-steps{display:flex;flex-wrap:wrap;gap:5px;align-content:flex-start}
+.in-preview-steps span{font-size:11px;padding:4px 7px;background:#1a3b54;border:1px solid #83b3d273;border-radius:3px;color:#d3e8f8}
+.in-preview-bottom{display:flex;align-items:center;gap:7px;margin-top:auto}
+.in-preview-bottom>span{font-size:11px;color:#b8d5eb}
+.in-thumbbar,.in-catbar{display:flex;align-items:stretch;gap:5px;min-width:0;min-height:0;background:linear-gradient(120deg,#1d4058ed,#1c344fef);border:1px solid #76b8ce8f;border-radius:5px;padding:4px;box-shadow:0 3px 8px #1730495c}
+.in-app .in-bar-arrow{width:27px;min-width:27px;flex-shrink:0;padding:0;display:grid;place-items:center;border-radius:4px;background:#244d66;color:#bcf3ff;font-size:27px;line-height:1;text-shadow:0 0 8px #70d9ff7d}
+.in-app .in-bar-arrow:disabled{opacity:.34}
+.in-thumbgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;flex:1;min-width:0}
+.in-app .in-lesson-thumb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:0;padding:2px;background:#254b64;color:#eafbff;border:1px solid #77adc295;box-shadow:none}
+.in-lesson-icon{width:47px;height:47px}
+.in-lesson-thumb>span:last-child{font-size:10px;font-weight:600;line-height:1.08;min-height:19px;text-align:center;overflow-wrap:anywhere;display:flex;align-items:center}
+.in-catgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));flex:1;gap:5px;min-width:0}
+.in-app .in-category{font-size:10.5px;font-weight:700;line-height:1.06;min-width:0;padding:1px 3px;overflow-wrap:anywhere;box-shadow:none}
+.in-app .in-all{min-width:84px;flex-shrink:0;font-size:11px;font-weight:700;padding:2px 5px;background:linear-gradient(125deg,#ffe49c,#ffb655);border-color:#ffe6ad;color:#2d221b}
+.in-app .in-lesson-thumb.on,.in-app .in-category.on{border-color:#99edff;background:linear-gradient(145deg,#467894,#2f5e79);box-shadow:0 0 9px #67e1ff75,inset 0 0 0 1px #b4f4ff5d;color:#fff}

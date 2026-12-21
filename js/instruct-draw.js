@@ -57,7 +57,7 @@ window.GereedschapDemonstraties=(()=>{
  }
  function caliper(c,s,p){
   // Scale geometry: 2.25 drawing pixels per mm, so the 24 mm sample = 54 pixels.
-  const scale=2.25,datum=59,opening=s===0?16*(1-ease(p)):s===1?52-28*ease(p):24;
+  const scale=2.25,datum=59,inside=s===3,opening=inside?6+26*ease(p):s===0?16*(1-ease(p)):s===1?52-28*ease(p):24;
   const x=datum+opening*scale,bt=69,railEnd=392;
   // Flat stainless beam behind the moving carriage. Printed ticks correspond to its mk/mm scale.
   shadow(c,()=>rnd(c,29,bt,railEnd-29,23,2,steel(c,bt,23),'#d8e1e3'),4);
@@ -66,11 +66,23 @@ window.GereedschapDemonstraties=(()=>{
   line(c,31,bt+21,railEnd-2,bt+21,'#5e767f',.9);
   // Fixed jaw: working face right at datum. Inside jaw has a pointed outward-facing nose.
   metalPoly(c,[[29,70],[36,61],[45,60],[59,72],[59,144],[52,151],[42,147],[36,131],[29,112]],60,91);
-  metalPoly(c,[[39,68],[39,57],[29,37],[34,26],[40,26],[52,43],[59,62],[59,72]],26,46);
-  if(s>0)block(c,datum,105,24*scale,32);
+  // The narrow tips face OUTWARDS. The left working face lies at datum, the right at x.
+  // The overlapping tips at zero are depth-offset on an M-type caliper.
+  if(inside){
+   const right=datum+32*scale;
+   // Cross-section of a slotted block: the two inner walls are exactly 32 mm apart.
+   for(const [a,w] of [[datum-25,25],[right,25]]){
+    shadow(c,()=>rect(c,a,21,w,23,'#68808a'),3);
+    rect(c,a,21,w,23,gradient(c,0,21,0,44,[[0,'#a5bac1'],[.4,'#748e98'],[1,'#4e646e']]),'#c6d4da');
+    brushed(c,a+1,22,w-2,21);
+   }
+   line(c,datum,21,datum,44,'#dae9ec',1.3);line(c,right,21,right,44,'#dae9ec',1.3);
+  }
+  metalPoly(c,[[39,72],[39,58],[49,47],[59,42],[59,26],[64,26],[64,43],[59,52],[59,72]],26,46);
+  if(s===1||s===2)block(c,datum,105,24*scale,32);
   // The moving jaw, small inside jaw, slider, LCD and thumb wheel are one translating assembly.
   metalPoly(c,[[x,73],[x+18,64],[x+31,71],[x+31,107],[x+21,129],[x+13,148],[x+7,151],[x,145]],64,87);
-  metalPoly(c,[[x,71],[x,59],[x+7,42],[x+18,26],[x+24,26],[x+29,37],[x+20,57],[x+20,73]],26,47);
+  metalPoly(c,[[x,72],[x,54],[x-5,43],[x-5,26],[x,26],[x,42],[x+10,47],[x+20,58],[x+20,73]],26,47);
   // Movable housing with beveled edges and locking screw.
   shadow(c,()=>rnd(c,x+6,53,91,55,7,'#394249','#1a262c'),5);
   rnd(c,x+5,51,91,55,6,gradient(c,x,51,x+94,106,[[0,'#494f53'],[.22,'#1d262c'],[.7,'#333b40'],[1,'#11191e']]),'#697b83');
@@ -90,12 +102,25 @@ window.GereedschapDemonstraties=(()=>{
    label(c,'Buitenmaat meten',200,13,C.ink,12,'center',true);
    if(p>.96){line(c,datum,105,datum,137,C.green,1.1);line(c,x,105,x,137,C.green,1.1);dimension(c,datum,x,159,'24,00 mm')}
    else{arrow(c,x,158,datum+24*scale,158,C.cyan);label(c,'Bek beweegt naar werkstuk',244,173,C.ink,10)}
-  }else{
+  }else if(s===2){
    // Zoomed readable LCD, separate from the real moving display.
    label(c,'Meetwaarde aflezen',200,13,C.ink,12,'center',true);
    dimension(c,datum,x,159,'24,00 mm');
    c.save();c.globalAlpha=.45+.55*ease(p);rnd(c,253,119,135,51,6,'#202c32','#a0b7bc');lcd(c,259,125,123,30,24);label(c,'digitale aflezing',320,163,C.green,9);c.restore();
    line(c,x+78,83,275,119,C.cyan,.8,[3,3])
+  }else{
+   const right=datum+32*scale;
+   label(c,'Binnenmaat meten',277,14,C.ink,12,'center',true);
+   label(c,'Opening in werkstuk',220,36,C.muted,9.5,'left');arrow(c,215,36,right+15,34,C.cyan);
+   if(p>.96){
+    line(c,datum,27,datum,41,C.green,1.8);line(c,right,27,right,41,C.green,1.8);
+    line(c,datum,11,right,11,C.cyan,1);
+    arrow(c,(datum+right)/2,11,datum,11,C.cyan);arrow(c,(datum+right)/2,11,right,11,C.cyan);
+    label(c,'32,00 mm',(datum+right)/2,5,C.cyan,8,'center',true);
+    rnd(c,253,119,135,51,6,'#202c32','#a0b7bc');lcd(c,259,125,123,30,32);
+    label(c,'digitale aflezing',320,163,C.green,9);
+   }else{arrow(c,x+2,49,right-1,49,C.cyan);label(c,'Open de kleine bekken in de opening',222,171,C.ink,10.5)}
+   if(p>.96)label(c,'Buitenste meetvlakken raken de binnenwanden',190,181,C.green,10.5,'center',true);
   }
  }
  // Recesses have bevelled walls and a dark floor. Pozidriv's four extra marks are visible.
@@ -251,6 +276,111 @@ window.GereedschapDemonstraties=(()=>{
   tester(c,19,'MAIN',s,p,false);tester(c,96,'REMOTE',s,p,true);
   label(c,s===0?'Losse oefenkabel · nog niet getest':s===1?'Pin 1 t/m 8 worden gedetecteerd':'Pin 4 ontbreekt · plaats van de fout onbekend',200,175,s===2?C.red:C.ink,11,'center',true)
  }
- const drawers={schuifmaat:caliper,schroefprofiel:screws,strippen:strip,veren:springs,esd,wiremap};
+ // Additional lessons: practical, illustrative models, with real tool photos below the canvas.
+ function tape(c,s,p){
+  const origin=35,y=78,cm=s===0?8:s===1?10+50*ease(p):60,end=origin+cm*4.5;
+  if(s>0){shadow(c,()=>rect(c,origin,98,270,39,'#9b7955'),4);rect(c,origin,98,270,39,gradient(c,0,98,0,137,[[0,'#c7ab7b'],[.5,'#96734c'],[1,'#bd9868']]),'#d5b79b');for(let i=0;i<8;i++)line(c,origin+2,101+i*4,origin+268,102+i*4,'#826647',.5)}
+  shadow(c,()=>rect(c,origin,y,end-origin,22,'#ecc947'),3);
+  rect(c,origin,y,end-origin,22,gradient(c,0,y,0,y+22,[[0,'#ffe898'],[.5,'#e7c24c'],[1,'#c6a337']]),'#fff1a8');
+  for(let n=0;n<=Math.floor(cm);n++){const x=origin+n*4.5;line(c,x,y,x,y+(n%10===0?12:n%5===0?8:4),'#414333',n%5===0?1:.6);if(n%10===0)label(c,String(n),x,y+16,'#333b37',8)}
+  metalPoly(c,[[origin-4,y],[origin+7,y],[origin+7,y+6],[origin,y+6],[origin,y+25],[origin-4,y+25]],y,25);
+  shadow(c,()=>rnd(c,end,60,55,72,12,'#232a2f','#9daab0'),5);rnd(c,end+4,65,47,63,9,'#d3a82b','#ffe3a1');rnd(c,end+11,77,32,31,9,'#343b40','#686e71');rnd(c,end+17,62,20,7,3,'#222b31');
+  if(s===0){arrow(c,94,37,origin+1,y,C.cyan);label(c,'Eindhaak bij het nulpunt',133,28,C.ink,11);label(c,'Meetband in behuizing',240,150,C.muted,11)}
+  else if(s===1){label(c,'Meetband recht langs de rand',200,25,C.ink,12,'center',true);if(p>.96)dimension(c,origin,305,150,'60 cm')}
+  else{label(c,'Aflezen bij het uiteinde',200,25,C.ink,12,'center',true);dimension(c,origin,305,151,'60 cm');line(c,305,66,305,139,C.green,1.3)}
+ }
+ function level(c,s,p){
+  const angle=s===0?-4:s===1?-9:s===2?-9*(1-ease(p)):0;
+  const a=angle*Math.PI/180;
+  c.save();c.translate(200,100);c.rotate(a);
+  shadow(c,()=>rect(c,-168,26,336,26,'#957650'),4);rect(c,-168,26,336,26,gradient(c,0,26,0,52,[[0,'#d2ba92'],[.5,'#9d805b'],[1,'#816c53']]),'#d7b897');
+  shadow(c,()=>rnd(c,-144,-19,288,44,4,'#252e32'),4);rnd(c,-144,-20,288,44,4,gradient(c,0,-20,0,24,[[0,'#f4df63'],[.5,'#dcb331'],[1,'#a67e21']]),'#fae695');
+  rect(c,-144,-18,8,40,'#303a3e');rect(c,136,-18,8,40,'#303a3e');
+  rnd(c,-65,-14,130,32,13,'#273b3d','#697c68');rnd(c,-58,-9,116,22,11,gradient(c,0,-9,0,13,[[0,'#d8ea70'],[.5,'#adc940'],[1,'#7f9d38']]),'#eef5bc');
+  const bubble=-angle*3.2;ellipse(c,bubble,2,12,8,'#ecf6c2','#f8fad9');
+  for(const x of [-15,15])line(c,x,-8,x,12,'#3f5530',1.8);
+  c.restore();
+  label(c,s===0?'Waterpas op het oefenoppervlak':s===1?'Luchtbel beweegt naar de hoge zijde':'Oppervlak horizontaal',200,19,s===2&&p>.96?C.green:C.ink,12,'center',true);
+  if(s!==0){if(s===2&&p>.96)label(c,'Luchtbel tussen de twee referentiestrepen',200,169,C.green,11,'center',true);else label(c,'Niet in het midden',200,169,C.gold,11)}
+ }
+ function squareTool(c,x,y,k=1){
+  c.save();c.translate(x,y);c.scale(k,k);
+  shadow(c,()=>rect(c,0,0,25,117,'#628395'),3);rect(c,0,0,25,117,gradient(c,0,0,25,117,[[0,'#5e839d'],[.5,'#335b72'],[1,'#243b4c']]),'#94b4c7');
+  rect(c,25,0,111,17,steel(c,0,17),'#d7e2e8');for(let i=0;i<=10;i++)line(c,27+i*10,1,27+i*10,i%5===0?9:5,'#344e5c',.6);
+  c.restore()
+ }
+ function square(c,s,p){
+  if(s<2){
+   const x=s===0?44:44-25*(1-ease(p)),y=35;
+   rect(c,69,52,181,94,gradient(c,0,52,0,146,[[0,'#c4a277'],[.6,'#a58861'],[1,'#8a6e4a']]),'#dcc7a5');
+   squareTool(c,x,y,1);
+   if(s===1&&p>.95){line(c,69,y+17,69,146,C.green,1.4);label(c,'Aanslag en meetrand aansluiten',214,164,C.green,10.5)}
+   else{label(c,s===0?'Vaste referentiehoek: 90°':'Aanslag tegen referentierand',230,17,C.ink,12)}
+  }else{
+   for(let i=0;i<2;i++){const x=26+187*i;poly(c,[[x+22,47],[x+156,47],[x+156,145],[x+22+(i?18:0),145]],'#a58b6a','#d5c3a5');squareTool(c,x,32,.88);if(i){arrow(c,x+74,130,x+35,130,C.red);label(c,'Zichtbare spleet',x+88,162,C.red,11)}else label(c,'Haakse aansluiting',x+88,162,C.green,11)}
+  }
+ }
+ function profileShape(c,x,y,r,torx,fill,stroke){
+  const pts=torx?Array.from({length:96},(_,i)=>{const a=i*Math.PI/48,rr=r*(.83+.17*Math.cos(6*a));return [x+rr*Math.cos(a),y+rr*Math.sin(a)]}):Array.from({length:6},(_,i)=>[x+r*Math.cos(i*Math.PI/3),y+r*Math.sin(i*Math.PI/3)]);
+  poly(c,pts,fill,stroke)
+ }
+ function profiles(c,s,p){
+  for(const [i,x] of [105,295].entries()){
+   const y=s===0?88:106,r=s===0?43:36;shadow(c,()=>circle(c,x,y,r,'#899fa9'),4);circle(c,x,y,r,radial(c,x,y,r,[[0,'#dbe5e7'],[.5,'#a0b4be'],[1,'#6a8795']]),'#e4edef');
+   profileShape(c,x,y,r*.58,!!i,'#1b2b35','#607c8b');
+   if(s>0){const d=s===1?34+14*ease(p):34+(y-34)*ease(p);profileShape(c,x,d,r*.55,!!i,steel(c,d-15,30),'#dce7eb');if(s===1)arrow(c,x,53,x,64,C.cyan);if(s===2&&p>.95)circle(c,x,y,r+3,'#00000000',C.green)}
+   label(c,i?'Torx · zes lobben':'Inbus · zeskant',x,159,s===2&&p>.95?C.green:C.ink,12,'center',true)
+  }
+  label(c,s===0?'Verschillende schroefprofielen':s===1?'Kies het overeenkomstige profiel':'Passende vorm en juiste maat',200,15,C.ink,11.5,'center',true)
+ }
+ function hole(c,x,y,w,h,burr){
+  const a=x+w*.39,b=x+w*.61;
+  for(const [left,width] of [[x,a-x],[b,x+w-b]]){rect(c,left,y,width,h,steel(c,y,h),'#dae3e7');brushed(c,left+1,y+1,width-2,h-2)}
+  if(burr>0){poly(c,[[a-10,y],[a,y-burr],[a+3,y],[a,y+4]],'#b8c5cb','#e3edf0');poly(c,[[b+10,y],[b,y-burr*.75],[b-3,y],[b,y+4]],'#b8c5cb','#e3edf0')}
+  return [a,b]
+ }
+ function deburr(c,s,p){
+  if(s<2){
+   const [a,b]=hole(c,43,98,314,35,s===0?14:14*(1-ease(p)));
+   if(s===0){arrow(c,270,47,b,85,C.gold);label(c,'Opstaande braam',281,35,C.gold,11);label(c,'Doorsnede van het boorgat',200,160,C.ink,11)}
+   else{const x=(a+b)/2,y=38+23*ease(p);shadow(c,()=>rect(c,x-7,17,14,y-17,'#798f9c'),3);rect(c,x-7,17,14,y-17,steel(c,17,y-17),'#c4d2da');poly(c,[[x-39,y],[x+39,y],[x+4,y+38],[x-4,y+38]],steel(c,y,38),'#e3eaed');label(c,'Vereenvoudigde ontbraamkop',284,27,C.ink,10);label(c,'Braam verwijderen · maat behouden',200,163,C.green,11)}
+  }else{hole(c,32,96,150,30,12);hole(c,218,96,150,30,0);label(c,'Vóór',107,43,C.gold,13,'center',true);label(c,'Na',293,43,C.green,13,'center',true);label(c,'Scherpe rand',107,150,C.red,11);label(c,'Afgewerkte rand',293,150,C.green,11)}
+ }
+ function screwTop(c,x,y,length){
+  shadow(c,()=>rect(c,x-3,y,6,length,'#607684'),2);rect(c,x-3,y,6,length,steel(c,y,length),'#8299a5');for(let j=2;j<length;j+=4)line(c,x-4,y+j,x+4,y+j+2,'#b3c4d1',.8);circle(c,x,y,7,steel(c,y-7,14),'#d5e0e5');line(c,x-4,y,x+4,y,'#2b424d',1.5);line(c,x,y-4,x,y+4,'#2b424d',1.5)
+ }
+ function screwsMat(c,s,p){
+  const positions=[[61,55],[150,55],[61,117],[150,117]],dst=positions.map(([x,y])=>[x+187,y]);
+  rnd(c,27,29,158,130,6,'#687d88','#b8c6ce');rnd(c,214,29,158,130,5,'#263f4b','#9db8c6');
+  for(const [i,[x,y]] of positions.entries()){
+   circle(c,x,y,8,'#293943','#98a9b5');label(c,'ABCD'[i],x+18,y,C.ink,10);
+   const [a,b]=dst[i];line(c,a-20,b+18,a+20,b+18,'#8eacbb',.8);label(c,'ABCD'[i],a+17,b-14,C.ink,10);
+   if(s===0)screwTop(c,x,y,i%2?25:14);
+   else{const f=s===1?ease(clamp(p*2-i*.25)):1;screwTop(c,x+(a-x)*f,y+(b-y)*f,i%2?25:14)}
+  }
+  label(c,'Oorspronkelijke posities',105,17,C.ink,10.5);label(c,'Schroevenmat',293,17,C.ink,11);
+  if(s===2){line(c,150,55,337,55,C.green,1.3,[3,3]);label(c,'B hoort bij B',200,175,C.green,11)}
+  else label(c,s===0?'Posities A, B, C en D':'Bewaar de positie en lengte',200,175,C.ink,11)
+ }
+ function cableSearch(c,s,p){
+  if(s===2){wiremap(c,1,p);return}
+  const yy=[52,96,140];
+  for(let i=0;i<3;i++){c.save();c.strokeStyle=s===1&&i===1?'#83d6f1':'#536e7e';c.lineWidth=7;c.lineCap='round';c.beginPath();c.moveTo(84,yy[i]);c.bezierCurveTo(150,yy[i],235,96+(i-1)*15,315,yy[i]);c.stroke();c.restore();rnd(c,315,yy[i]-6,22,12,3,steel(c,yy[i]-6,12),'#afc4ce');label(c,String(i+1),351,yy[i],C.muted,11)}
+  rnd(c,27,72,54,49,7,'#2a353d','#b2c5cf');label(c,'ZENDER',54,86,C.ink,9,'center',true);circle(c,54,106,5,s===1?C.green:'#516c75');if(s===1){const y=52+44*Math.min(1,ease(p)*1.7);rnd(c,341,y-8,43,17,6,'#314b60','#92b6d2');line(c,341,y,333,y,C.gold,2);if(p>.75){circle(c,326,96,13,'#00000000',C.green);label(c,'Signaal',355,120,C.green,10)}}
+  label(c,s===0?'Drie mogelijke kabeluiteinden':'Probe herkent het bijbehorende uiteinde',200,174,C.ink,11,'center',true)
+ }
+ function drill(c,s,p){
+  const x=43,y=94,r=16,end=319,tip=end+25;
+  shadow(c,()=>rect(c,x,y-r,end-x,r*2,'#708692'),4);
+  rect(c,x,y-r,end-x,r*2,steel(c,y-r,r*2),'#c1d0d6');
+  // Helical flutes indicated by shaded curved grooves; tool remains stationary.
+  for(let n=95;n<end-9;n+=38){c.save();c.beginPath();c.moveTo(n,y-r);c.bezierCurveTo(n+28,y-r,n+5,y+r,n+34,y+r);c.lineWidth=9;c.strokeStyle='#4b626e';c.stroke();c.restore()}
+  if(s===0){poly(c,[[end,y-r],[end+12,y-r],[end+12,y-5],[tip,y],[end+12,y+5],[end+12,y+r],[end,y+r]],steel(c,y-r,r*2),'#d9e3e7');label(c,'Centreerpunt',300,34,C.gold,11);arrow(c,305,43,tip,y-2,C.gold)}
+  if(s===1){poly(c,[[end,y-r],[tip,y],[end,y+r]],steel(c,y-r,r*2),'#d9e3e7');line(c,end+2,y,tip,y,'#d8e6e9',1);label(c,'Geslepen snijkanten',294,34,C.gold,11);arrow(c,298,44,tip-5,y-3,C.gold)}
+  if(s===2){poly(c,[[end,y-r],[end+12,y-r-2],[tip,y],[end+12,y+r+2],[end,y+r]],'#879faa','#d2e0e3');poly(c,[[end+7,y-r-1],[end+13,y-r-3],[tip,y],[end+13,y+r+3],[end+7,y+r+1]],'#c0b9a2','#f2e7ca');label(c,'Hardmetalen inzet',292,34,C.gold,11);arrow(c,292,44,tip-6,y-2,C.gold)}
+  label(c,['Houtboor met centreerpunt','Metaalspiraalboor','Steenboor met hardmetalen punt'][s],200,163,C.ink,12,'center',true);
+  if(p>.4)circle(c,tip-8,y,27,'#00000000',C.cyan)
+ }
+ const drawers={schuifmaat:caliper,schroefprofiel:screws,strippen:strip,veren:springs,esd,wiremap,rolmaat:tape,waterpas:level,winkelhaak:square,profielen:profiles,ontbramen:deburr,schroeven:screwsMat,kabelzoeken:cableSearch,boortypes:drill};
  return {draw(canvas,id,step,p){if(!canvas||!drawers[id])return;const c=canvas.getContext('2d');if(!c)return;const d=canvas.width/400;c.setTransform(d,0,0,d,0,0);bg(c);drawers[id](c,step,clamp(p))}};
 })();

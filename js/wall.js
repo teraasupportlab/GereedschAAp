@@ -1,5 +1,5 @@
 'use strict';
-// Gereedschapswand v13: afbeelding en één tekstvak, met twee vaste navigatiebalken.
+// Gereedschapswijzer v13: afbeelding en één tekstvak, met twee vaste navigatiebalken.
 window.GereedschapWall=(()=>{
  const fields=[['Waarom','waarom'],['Wanneer','wanneer'],['Hoe','werkwijze'],['Veiligheid','veiligheid'],['Fouten','veelgemaakte_fouten'],['Onderhoud','onderhoud'],['Varianten','varianten']];
  const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -41,7 +41,7 @@ window.GereedschapWall=(()=>{
   const gs=groups(),ps=pool(),pages=countPage(ps.length,THUMB_PAGE),gp=countPage(gs.length,GROUP_PAGE);
   tPage=Math.max(0,Math.min(tPage,pages-1));gPage=Math.max(0,Math.min(gPage,gp-1));
   const t=selected?map.get(selected):null, display=gs.slice(gPage*GROUP_PAGE,(gPage+1)*GROUP_PAGE);
-  const title=t?t.naam:query?'Zoekresultaten':group()?.label||'Gereedschapswand';
+  const title=t?t.naam:query?'Zoekresultaten':group()?.label||'Gereedschapswijzer';
   const picture=t?photo(t,true):'<div class="wall-empty-photo"><img src="assets/mascotte/maartin.png" alt="mAArtin"></div>';
   const description=t?fields.map(([label,key])=>'<p><strong>'+esc(label)+':</strong> '+esc(textValue(t[key],key))+'</p>').join(''):'<p class="wall-instruction">'+(query?ps.length?'Klik op een thumbnail om het gereedschap te bekijken.':'Geen gereedschap gevonden. Pas je zoekterm aan.':'Kies een gereedschap uit de rij afbeeldingen hieronder.')+'</p>';
   const groupButtons=display.map(g=>action(g.label,'group:'+g.id,'class="wall-group '+(!query&&groupId===g.id?'on':'')+'" aria-pressed="'+(!query&&groupId===g.id)+'" title="'+esc(g.label)+'"')).join('');

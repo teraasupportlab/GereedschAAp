@@ -1,1402 +1,1402 @@
 [
   {
     "gereedschap_id": "ALG001",
-    "tekst": "Dit is de klauwhamer. Gebruik dit gereedschap om spijkers inslaan en verwijderen. Gebruik een veiligheidsbril en controleer de steel.",
+    "tekst": "Klauwhamer. De platte slagkop drijft spijkers in hout; de klauw trekt spijkers eruit. Gebruik een veiligheidsbril en controleer de steel",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG002",
-    "tekst": "Dit is de moker. Gebruik dit gereedschap om zwaar slagwerk met een geschikte beitel. Draag oogbescherming en houd omstanders op afstand.",
+    "tekst": "Moker. De zware, korte hamer levert meer slagkracht dan een klauwhamer. Draag oogbescherming, houd handen en omstanders buiten het werkgebied, en oefen onder toezicht.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG003",
-    "tekst": "Dit is de platte schroevendraaier. Gebruik dit gereedschap om sleufschroeven draaien. Gebruik niet als beitel of hefboom.",
+    "tekst": "Platte schroevendraaier. De platte punt past in een rechte sleuf. Gebruik niet als beitel of hefboom",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG004",
-    "tekst": "Dit is de phillips-schroevendraaier. Gebruik dit gereedschap om PH-kruiskopschroeven draaien. Zet het werkstuk vast.",
+    "tekst": "Phillips-schroevendraaier. Het PH-profiel past in een Phillips-kruiskop. Zet het werkstuk vast",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG005",
-    "tekst": "Dit is de pozidriv-schroevendraaier. Gebruik dit gereedschap om PZ-kruiskopschroeven draaien. Gebruik een onbeschadigde punt.",
+    "tekst": "Pozidriv-schroevendraaier. Het PZ-profiel heeft extra ribben en past bij een Pozidriv-schroef. Gebruik een onbeschadigde punt",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG006",
-    "tekst": "Dit is de torx-schroevendraaier. Gebruik dit gereedschap om schroeven met een zespuntige ster draaien. Forceer een vastzittende schroef niet.",
+    "tekst": "Torx-schroevendraaier. De zes afgeronde lobben passen in een Torx-schroefkop. Forceer een vastzittende schroef niet",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG007",
-    "tekst": "Dit is de combinatietang. Gebruik dit gereedschap om kleine onderdelen vastpakken en geschikte draad knippen. Werk niet aan onder spanning staande delen.",
+    "tekst": "Combinatietang. Een combinatietang heeft zowel grijpvlakken als een snijgedeelte. Werk niet aan onder spanning staande delen",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG008",
-    "tekst": "Dit is de waterpomptang. Gebruik dit gereedschap om buizen en ronde onderdelen vastpakken. Let op knelgevaar.",
+    "tekst": "Waterpomptang. De verstelbare bek grijpt ronde onderdelen van verschillende diameters. Let op knelgevaar",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG009",
-    "tekst": "Dit is de zijkniptang. Gebruik dit gereedschap om geschikte draad afknippen. Draag oogbescherming tegen wegschietende stukjes.",
+    "tekst": "Zijkniptang. De schuine snijkanten knippen geschikte draad vlak af. Draag oogbescherming tegen wegschietende stukjes",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG010",
-    "tekst": "Dit is de punttang. Gebruik dit gereedschap om kleine onderdelen op moeilijk bereikbare plaatsen grijpen. Vermijd spanningvoerende delen.",
+    "tekst": "Punttang. De lange smalle bekken bereiken kleine of diepliggende onderdelen. Vermijd spanningvoerende delen",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG011",
-    "tekst": "Dit is de steeksleutel. Gebruik dit gereedschap om zeskantmoeren en bouten draaien. Trek waar mogelijk naar je toe met vrije bewegingsruimte.",
+    "tekst": "Steeksleutel. De open bek kan van opzij op een moer geplaatst worden. Trek waar mogelijk naar je toe met vrije bewegingsruimte",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG012",
-    "tekst": "Dit is de ringsleutel. Gebruik dit gereedschap om zeskantmoeren stevig omsluiten en draaien. Gebruik geen geïmproviseerde verlenging.",
+    "tekst": "Ringsleutel. De gesloten ring omsluit de moer en geeft een goede grip. Gebruik geen geïmproviseerde verlenging",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG013",
-    "tekst": "Dit is de verstelbare moersleutel. Gebruik dit gereedschap om moeren van verschillende maten draaien. Controleer de verstelbare bek.",
+    "tekst": "Verstelbare moersleutel. De bekopening is verstelbaar voor verschillende maten moeren. Controleer de verstelbare bek",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG014",
-    "tekst": "Dit is de inbussleutel. Gebruik dit gereedschap om schroeven met binnenzeskant draaien. Gebruik geen buis als verlenging.",
+    "tekst": "Inbussleutel. De zeskantige stift past in een binnenzeskantbout. Gebruik geen buis als verlenging",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG015",
-    "tekst": "Dit is de rolmaat. Gebruik dit gereedschap om lengtes en afstanden meten. Let op scherpe lintranden.",
+    "tekst": "Rolmaat. Het oprolbare lint meet langere afstanden en is compact op te bergen. Let op scherpe lintranden",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG016",
-    "tekst": "Dit is de duimstok. Gebruik dit gereedschap om lengtes meten met een uitklapbare maatlat. Let op vingers bij het inklappen.",
+    "tekst": "Duimstok. De stijve uitklapbare delen maken meten en aftekenen gemakkelijk. Let op vingers bij het inklappen",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG017",
-    "tekst": "Dit is de waterpas. Gebruik dit gereedschap om horizontale en verticale uitlijning controleren. Controleer of de waterpas onbeschadigd is.",
+    "tekst": "Waterpas. De libel met luchtbel laat zien of een vlak horizontaal of verticaal staat. Controleer of de waterpas onbeschadigd is",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG018",
-    "tekst": "Dit is de stanleymes. Gebruik dit gereedschap om geschikt plaatmateriaal en verpakkingen snijden. Houd de vrije hand buiten de snijlijn.",
+    "tekst": "Stanleymes. Het verwisselbare mes snijdt geschikt dun materiaal nauwkeurig. Houd de vrije hand en het lichaam buiten de snijrichting. Berg beschermde snijranden veilig op.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG019",
-    "tekst": "Dit is de handzaag. Gebruik dit gereedschap om hout op maat zagen. Houd handen buiten de zaaglijn.",
+    "tekst": "Handzaag. De grote getande zaag is geschikt voor hout. Houd handen buiten de zaaglijn",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG020",
-    "tekst": "Dit is de ijzerzaag. Gebruik dit gereedschap om geschikte metalen profielen zagen. Draag oogbescherming.",
+    "tekst": "IJzerzaag. Het dunne getande blad in een beugel zaagt geschikt metaal. Draag oogbescherming",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG021",
-    "tekst": "Dit is de vijl. Gebruik dit gereedschap om bramen verwijderen en materiaal bijwerken. Gebruik een vijl met stevig handvat.",
+    "tekst": "Vijl. Het ruwe oppervlak verwijdert een kleine hoeveelheid materiaal en bramen. Gebruik een vijl met stevig handvat",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG022",
-    "tekst": "Dit is de accuboormachine. Gebruik dit gereedschap om gaten boren en schroeven indraaien. Verwijder de accu bij wisselen van hulpstukken en draag oogbescherming.",
+    "tekst": "Accuboormachine. De verwisselbare boor of bit maakt boren en schroeven mogelijk. Alleen na docent-instructie. Voorkom onverwacht starten bij wisselen van hulpstukken. Gebruik passende oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG023",
-    "tekst": "Dit is de Bankhamer. Bedoeld voor: metaal bewerken. Draag oogbescherming; houd omstanders vrij.",
+    "tekst": "Bankhamer. De platte en ronde slagzijde zijn geschikt voor passend metaalwerk. Draag oogbescherming, houd handen en omstanders buiten het werkgebied, en oefen onder toezicht.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG024",
-    "tekst": "Dit is de Rubberhamer. Bedoeld voor: tegels voorzichtig aantikken. Draag oogbescherming; houd omstanders vrij.",
+    "tekst": "Rubberhamer. De zachte rubberen kop beperkt slagsporen. Draag oogbescherming; houd omstanders vrij.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG025",
-    "tekst": "Dit is de Houten hamer. Bedoeld voor: houtbeitels aandrijven. Draag oogbescherming; houd omstanders vrij.",
+    "tekst": "Houten hamer. De houten slagkop past bij geschikte houtbeitels. Draag oogbescherming; houd omstanders vrij.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG026",
-    "tekst": "Dit is de Kunststofhamer. Bedoeld voor: onderdelen zonder slagsporen aantikken. Draag oogbescherming; houd omstanders vrij.",
+    "tekst": "Kunststofhamer. De kunststof slagvlakken beperken beschadiging van kwetsbare oppervlakken. Draag oogbescherming; houd omstanders vrij.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG027",
-    "tekst": "Dit is de Drevel. Bedoeld voor: spijkerkoppen verzinken. Draag oogbescherming; houd omstanders vrij.",
+    "tekst": "Drevel. De smalle punt kan een spijkerkop onder het houtoppervlak brengen. Draag oogbescherming, houd handen en omstanders buiten het werkgebied, en oefen onder toezicht.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG028",
-    "tekst": "Dit is de Doorslag. Bedoeld voor: pennen uitdrijven. Draag oogbescherming; houd omstanders vrij.",
+    "tekst": "Doorslag. De cilindrische punt kan passende pennen uit een boring drijven. Draag oogbescherming, houd handen en omstanders buiten het werkgebied, en oefen onder toezicht.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG029",
-    "tekst": "Dit is de Centerpons. Bedoeld voor: boorpunten markeren. Draag oogbescherming; houd omstanders vrij.",
+    "tekst": "Centerpons. De harde punt maakt een kleine markering voor een boorstart. Draag oogbescherming, houd handen en omstanders buiten het werkgebied, en oefen onder toezicht.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG030",
-    "tekst": "Dit is de Koudbeitel. Bedoeld voor: metaal koud afsteken. Draag oogbescherming; houd omstanders vrij.",
+    "tekst": "Koudbeitel. De wigvormige snijkant is bedoeld voor beperkt koud metaalwerk. Draag oogbescherming, houd handen en omstanders buiten het werkgebied, en oefen onder toezicht.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG031",
-    "tekst": "Dit is de Veiligheidstorx. Bedoeld voor: veiligheidsschroeven draaien. Gebruik geen beschadigde punt.",
+    "tekst": "Veiligheidstorx. Het profiel heeft een uitsparing voor de middenpen van bepaalde veiligheidsschroeven. Gebruik geen beschadigde punt.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG032",
-    "tekst": "Dit is de Zeskantschroevendraaier. Bedoeld voor: binnensechskantschroeven draaien. Gebruik geen beschadigde punt.",
+    "tekst": "Zeskantschroevendraaier. De rechte zeshoekige stift is geschikt voor binnenzeskantschroeven. Gebruik geen beschadigde punt.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG033",
-    "tekst": "Dit is de Ratelschroevendraaier. Bedoeld voor: schroeven draaien zonder telkens ompakken. Gebruik geen beschadigde punt.",
+    "tekst": "Ratelschroevendraaier. De ratel kan een schroef draaien zonder telkens de greep te verplaatsen. Gebruik geen beschadigde punt.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG034",
-    "tekst": "Dit is de Slagschroevendraaier handmatig. Bedoeld voor: vastzittende schroeven losmaken. Gebruik geen beschadigde punt.",
+    "tekst": "Slagschroevendraaier handmatig. Het slagmechanisme zet een hamerslag om in draaikracht. Draag oogbescherming, houd handen en omstanders buiten het werkgebied, en oefen onder toezicht.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG035",
-    "tekst": "Dit is de Platbektang. Bedoeld voor: platte onderdelen grijpen. Houd vingers buiten de bekken.",
+    "tekst": "Platbektang. De brede, platte bekken grijpen platte onderdelen. Houd vingers buiten de bekken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG036",
-    "tekst": "Dit is de Griptang. Bedoeld voor: onderdelen vastklemmen. Houd vingers buiten de bekken.",
+    "tekst": "Griptang. Het vergrendelmechanisme houdt iets vast zonder voortdurend te knijpen. Houd vingers buiten de bekken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG037",
-    "tekst": "Dit is de Nijptang. Bedoeld voor: spijkers uittrekken. Houd vingers buiten de bekken.",
+    "tekst": "Nijptang. De ronde kop kan spijkers grijpen om ze uit hout te trekken. Houd vingers buiten de bekken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG038",
-    "tekst": "Dit is de Rondbektang. Bedoeld voor: draad rondbuigen. Houd vingers buiten de bekken.",
+    "tekst": "Rondbektang. De ronde, taps toelopende bekken maken bochten en oogjes in geschikte draad. Houd vingers buiten de bekken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG039",
-    "tekst": "Dit is de Borgveertang. Bedoeld voor: borgringen plaatsen. Houd vingers buiten de bekken.",
+    "tekst": "Borgveertang. De smalle punten passen in de gaatjes van een borgring. Houd vingers buiten de bekken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG040",
-    "tekst": "Dit is de Kabelschaar. Bedoeld voor: kabels knippen. Houd vingers buiten de bekken.",
+    "tekst": "Kabelschaar. De gevormde snijkanten zijn geschikt voor kabelmateriaal. Houd vingers buiten de bekken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG041",
-    "tekst": "Dit is de Ringsteeksleutel. Bedoeld voor: moeren draaien. Gebruik geen ongeoorloofde verlengstukken.",
+    "tekst": "Ringsteeksleutel. Een open bek en een gesloten ring combineren twee manieren van grijpen. Gebruik geen ongeoorloofde verlengstukken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG042",
-    "tekst": "Dit is de Pijpsleutel. Bedoeld voor: diepliggende moeren draaien. Gebruik geen ongeoorloofde verlengstukken.",
+    "tekst": "Pijpsleutel. De holle buisvorm bereikt diepliggende moeren. Gebruik geen ongeoorloofde verlengstukken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG043",
-    "tekst": "Dit is de Dopsleutel. Bedoeld voor: moeren met een dop draaien. Gebruik geen ongeoorloofde verlengstukken.",
+    "tekst": "Dopsleutel. De dop omsluit een bout of moer en past op een aandrijfvierkant. Gebruik geen ongeoorloofde verlengstukken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG044",
-    "tekst": "Dit is de Ratel. Bedoeld voor: doppen aandrijven. Gebruik geen ongeoorloofde verlengstukken.",
+    "tekst": "Ratel. Het ratelmechanisme laat de dop in één richting draaien. Gebruik geen ongeoorloofde verlengstukken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG045",
-    "tekst": "Dit is de Momentsleutel. Bedoeld voor: bevestigingen op voorgeschreven moment vastzetten. Gebruik geen ongeoorloofde verlengstukken.",
+    "tekst": "Momentsleutel. De sleutel helpt een bevestiging met het voorgeschreven aanhaalmoment vastzetten. Gebruik geen ongeoorloofde verlengstukken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG046",
-    "tekst": "Dit is de Torxsleutel. Bedoeld voor: Torxschroeven draaien. Gebruik geen ongeoorloofde verlengstukken.",
+    "tekst": "Torxsleutel. De L-vormige stift met Torx-profiel past bij een zespuntige sterkop. Gebruik geen ongeoorloofde verlengstukken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG047",
-    "tekst": "Dit is de Bankschroef. Bedoeld voor: werkstukken vastzetten. Houd vingers buiten de klemzone.",
+    "tekst": "Bankschroef. De vaste en beweegbare bek houden een werkstuk stabiel. Houd vingers buiten de klemzone.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG048",
-    "tekst": "Dit is de Lijmklem. Bedoeld voor: lijmverbindingen klemmen. Houd vingers buiten de klemzone.",
+    "tekst": "Lijmklem. De schroefklem houdt onderdelen tegen elkaar terwijl lijm uithardt. Houd vingers buiten de klemzone.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG049",
-    "tekst": "Dit is de Snelspanklem. Bedoeld voor: werkstukken snel klemmen. Houd vingers buiten de klemzone.",
+    "tekst": "Snelspanklem. De handgreep kan snel een lichte klemdruk opbouwen. Houd vingers buiten de klemzone.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG050",
-    "tekst": "Dit is de Veerklem. Bedoeld voor: lichte onderdelen klemmen. Houd vingers buiten de klemzone.",
+    "tekst": "Veerklem. Een veer houdt de bekken met beperkte kracht dicht. Houd vingers buiten de klemzone.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG051",
-    "tekst": "Dit is de Hoekklem. Bedoeld voor: onderdelen haaks klemmen. Houd vingers buiten de klemzone.",
+    "tekst": "Hoekklem. De twee klemvlakken houden geschikte onderdelen haaks. Houd vingers buiten de klemzone.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG052",
-    "tekst": "Dit is de Afbreekmes. Bedoeld voor: karton snijden. Houd handen buiten de snijlijn.",
+    "tekst": "Afbreekmes. Het gesegmenteerde blad is bedoeld voor geschikt dun materiaal. Houd de vrije hand en het lichaam buiten de snijrichting. Berg beschermde snijranden veilig op.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG053",
-    "tekst": "Dit is de Schaar. Bedoeld voor: papier knippen. Houd handen buiten de snijlijn.",
+    "tekst": "Schaar. De twee scharnierende bladen knippen geschikt licht materiaal. Houd de vrije hand en het lichaam buiten de snijrichting. Berg beschermde snijranden veilig op.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ALG054",
-    "tekst": "Dit is de Schraper. Bedoeld voor: resten verwijderen. Houd handen buiten de snijlijn.",
+    "tekst": "Schraper. Het platte blad kan geschikte lijm- of verfresten verwijderen. Houd de vrije hand en het lichaam buiten de snijrichting. Berg beschermde snijranden veilig op.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET001",
-    "tekst": "Dit is de Meetlint. Bedoeld voor: flexibele lengtes meten. Meet niet aan bewegende machinedelen.",
+    "tekst": "Meetlint. Een flexibel lint volgt ook ronde of gebogen vormen. Meet alleen aan losse of stilstaande veilige oefenonderdelen. Houd je vingers uit de buurt van bewegende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET002",
-    "tekst": "Dit is de Stalen liniaal. Bedoeld voor: rechte afstanden meten. Meet niet aan bewegende machinedelen.",
+    "tekst": "Stalen liniaal. Een stijve stalen liniaal meet en helpt een rechte lijn aftekenen. Meet alleen aan losse of stilstaande veilige oefenonderdelen. Houd je vingers uit de buurt van bewegende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET003",
-    "tekst": "Dit is de Laserafstandsmeter. Bedoeld voor: afstand op afstand meten. Meet niet aan bewegende machinedelen.",
+    "tekst": "Laserafstandsmeter. Een laserafstandsmeter meet afstanden tussen toestel en doelvlak. Meet alleen aan losse of stilstaande oefenonderdelen. Richt een meetlaser nooit op ogen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET004",
-    "tekst": "Dit is de Analoge schuifmaat. Bedoeld voor: buitenmaat binnenmaat en diepte meten. Meet niet aan bewegende machinedelen.",
+    "tekst": "Analoge schuifmaat. De hoofdschaal en nonius maken nauwkeurige metingen van kleine onderdelen mogelijk. Meet alleen aan losse of stilstaande veilige oefenonderdelen. Houd je vingers uit de buurt van bewegende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET005",
-    "tekst": "Dit is de Digitale schuifmaat. Bedoeld voor: buitenmaat binnenmaat en diepte digitaal meten. Meet niet aan bewegende machinedelen.",
+    "tekst": "Digitale schuifmaat. Met de beweegbare bekken meet je kleine onderdelen nauwkeurig; het scherm toont de maat. Meet alleen aan losse of stilstaande veilige onderdelen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET006",
-    "tekst": "Dit is de Micrometer. Bedoeld voor: kleine diktes nauwkeurig meten. Meet niet aan bewegende machinedelen.",
+    "tekst": "Micrometer. De spindel en het aambeeld meten kleine diktes met hoge nauwkeurigheid. Meet alleen aan losse of stilstaande veilige oefenonderdelen. Houd je vingers uit de buurt van bewegende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET007",
-    "tekst": "Dit is de Voelermaat. Bedoeld voor: spleetbreedte meten. Meet niet aan bewegende machinedelen.",
+    "tekst": "Voelermaat. De afzonderlijke metalen blaadjes hebben vastgelegde diktes. Meet alleen aan losse of stilstaande veilige oefenonderdelen. Houd je vingers uit de buurt van bewegende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET008",
-    "tekst": "Dit is de Winkelhaak. Bedoeld voor: haakse hoeken controleren. Meet niet aan bewegende machinedelen.",
+    "tekst": "Winkelhaak. De haakse benen maken een hoek van 90 graden zichtbaar. Meet alleen aan losse of stilstaande veilige oefenonderdelen. Houd je vingers uit de buurt van bewegende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET009",
-    "tekst": "Dit is de Zwaaihaak. Bedoeld voor: hoeken overnemen. Meet niet aan bewegende machinedelen.",
+    "tekst": "Zwaaihaak. Het verstelbare blad kan een hoek kopiëren. Meet alleen aan losse of stilstaande veilige oefenonderdelen. Houd je vingers uit de buurt van bewegende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET010",
-    "tekst": "Dit is de Gradenboog. Bedoeld voor: hoeken meten. Meet niet aan bewegende machinedelen.",
+    "tekst": "Gradenboog. De gradenverdeling toont de grootte van een hoek. Meet alleen aan losse of stilstaande veilige oefenonderdelen. Houd je vingers uit de buurt van bewegende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET011",
-    "tekst": "Dit is de Digitale hoekmeter. Bedoeld voor: hoeken digitaal meten. Meet niet aan bewegende machinedelen.",
+    "tekst": "Digitale hoekmeter. De sensor toont de hoek tussen twee verstelbare benen digitaal. Meet alleen aan losse of stilstaande veilige oefenonderdelen. Houd je vingers uit de buurt van bewegende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET012",
-    "tekst": "Dit is de Laserwaterpas. Bedoeld voor: referentielijnen projecteren. Meet niet aan bewegende machinedelen.",
+    "tekst": "Laserwaterpas. Een laserwaterpas projecteert een horizontale of verticale referentielijn op een oppervlak. Richt de laser nooit op ogen of reflecterende oppervlakken. Volg de laserklasse en handleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET013",
-    "tekst": "Dit is de Schietlood. Bedoeld voor: verticale richting bepalen. Meet niet aan bewegende machinedelen.",
+    "tekst": "Schietlood. Een gewicht aan een koord vormt door de zwaartekracht een verticale referentie. Zorg dat het gewicht niet kan vallen en houd voeten en handen uit de valzone.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET014",
-    "tekst": "Dit is de Timmermanspotlood. Bedoeld voor: zaaglijnen tekenen. Houd scherpe punten van het lichaam af.",
+    "tekst": "Timmermanspotlood. Het platte potlood rolt niet snel weg en maakt zichtbare aftekenlijnen op hout. Slijp het potlood met een geschikt gereedschap en van je lichaam af.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET015",
-    "tekst": "Dit is de Kraspen. Bedoeld voor: metaal markeren. Houd scherpe punten van het lichaam af.",
+    "tekst": "Kraspen. De harde fijne punt krast een nauwkeurige markering in geschikt metaal. Houd de punt van handen en ogen af en bescherm de punt bij opslag.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET016",
-    "tekst": "Dit is de Slaglijnmolen. Bedoeld voor: lange rechte lijnen markeren. Houd scherpe punten van het lichaam af.",
+    "tekst": "Slaglijnmolen. Een met krijtpoeder gevuld koord maakt een lange rechte lijn tussen twee punten. Voorkom dat het koord terugschiet naar het gezicht en volg de gebruiksinstructie van het poeder.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET017",
-    "tekst": "Dit is de Passer. Bedoeld voor: cirkels tekenen. Houd scherpe punten van het lichaam af.",
+    "tekst": "Passer. De verstelbare benen tekenen een cirkel of brengen een afstand over. Houd scherpe punten van handen af en sluit ze bij opslag.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MET018",
-    "tekst": "Dit is de Kruishout. Bedoeld voor: parallelle lijnen op hout markeren. Houd scherpe punten van het lichaam af.",
+    "tekst": "Kruishout. De aanslag en verstelbare pen trekken een lijn evenwijdig aan een houtrand. Werk op een stabiel stuk hout en houd de kraspen van je vingers af.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM001",
-    "tekst": "Dit is de Klopboormachine. Bedoeld voor: gaten in metselwerk boren. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Klopboormachine. Een klopboormachine heeft een inschakelbare slagfunctie voor geschikt steenachtig materiaal. Alleen na machinespecifieke instructie. Laat werkstuk en hulpstukken controleren. Houd losse kleding en handen uit de buurt van bewegende delen en gebruik voorgeschreven bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM002",
-    "tekst": "Dit is de Boorhamer. Bedoeld voor: gaten in beton boren. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Boorhamer. Een boorhamer heeft een krachtiger slagmechanisme voor geschikte harde steen of beton. Alleen na machinespecifieke instructie. Laat werkstuk en hulpstukken controleren. Houd losse kleding en handen uit de buurt van bewegende delen en gebruik voorgeschreven bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM003",
-    "tekst": "Dit is de Kolomboormachine. Bedoeld voor: geleid recht boren. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Kolomboormachine. De vaste kolom en boorspindel helpen recht en gecontroleerd boren. Alleen na machinespecifieke instructie. Laat werkstuk en hulpstukken controleren. Houd losse kleding en handen uit de buurt van bewegende delen en gebruik voorgeschreven bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM004",
-    "tekst": "Dit is de Accuschroevendraaier. Bedoeld voor: schroeven indraaien. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Accuschroevendraaier. Het compacte apparaat helpt schroeven draaien in lichte montageklussen. Alleen na machinespecifieke instructie. Laat werkstuk en hulpstukken controleren. Houd losse kleding en handen uit de buurt van bewegende delen en gebruik voorgeschreven bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM005",
-    "tekst": "Dit is de Elektrische slagschroevendraaier. Bedoeld voor: schroeven met slagwerking draaien. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Elektrische slagschroevendraaier. Het slagmechanisme ondersteunt het draaien van daarvoor geschikte schroeven. Alleen na machinespecifieke instructie. Laat werkstuk en hulpstukken controleren. Houd losse kleding en handen uit de buurt van bewegende delen en gebruik voorgeschreven bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM006",
-    "tekst": "Dit is de Slagmoersleutel. Bedoeld voor: moeren met slagwerking draaien. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Slagmoersleutel. De vierkante aandrijving en slagwerking zijn bedoeld voor passende doppen en bevestigingen. Alleen na machinespecifieke instructie. Laat werkstuk en hulpstukken controleren. Houd losse kleding en handen uit de buurt van bewegende delen en gebruik voorgeschreven bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM007",
-    "tekst": "Dit is de Decoupeerzaag. Bedoeld voor: gebogen lijnen zagen. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Decoupeerzaag. Het smalle zaagblad kan geschikte platen langs rechte en gebogen lijnen zagen. Alleen na machinespecifieke instructie. Laat werkstuk en hulpstukken controleren. Houd losse kleding en handen uit de buurt van bewegende delen en gebruik voorgeschreven bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM008",
-    "tekst": "Dit is de Cirkelzaag. Bedoeld voor: rechte zaagsneden maken. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Cirkelzaag. Het ronddraaiende blad is bedoeld voor geleide rechte zaagsneden in geschikt materiaal. Alleen na machinespecifieke instructie. Laat werkstuk en hulpstukken controleren. Houd losse kleding en handen uit de buurt van bewegende delen en gebruik voorgeschreven bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM009",
-    "tekst": "Dit is de Reciprozaag. Bedoeld voor: grof zaagwerk uitvoeren. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Reciprozaag. Het heen-en-weergaande blad kan geschikt grof zaagwerk uitvoeren. Alleen na machinespecifieke instructie. Laat werkstuk en hulpstukken controleren. Houd losse kleding en handen uit de buurt van bewegende delen en gebruik voorgeschreven bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM010",
-    "tekst": "Dit is de Afkortzaag. Bedoeld voor: latten afkorten. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Afkortzaag. De neerklapbare zaagkop helpt een lat op lengte of onder een ingestelde hoek afkorten. Houd handen buiten de zaagzone, gebruik passende oog- en gehoorbescherming en laat het blad stilstaan vóór verstellen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM011",
-    "tekst": "Dit is de Tafelzaag. Bedoeld voor: platen en hout schulpen. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Tafelzaag. Een vast zaagblad in een tafel maakt geleide rechte zaagsneden door geschikt hout mogelijk. Nooit zelfstandig bedienen zonder instructie. Gebruik voorgeschreven hulpstukken, afstand en afscherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM012",
-    "tekst": "Dit is de Invalzaag. Bedoeld voor: zaagsneden midden in platen starten. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Invalzaag. Een invalzaag kan met een geschikte geleider een gecontroleerde zaagsnede midden in een plaat beginnen. Beveilig het werkstuk, houd handen buiten de snijzone en maak spanningsvrij bij bladwissel.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM013",
-    "tekst": "Dit is de Vlakschuurmachine. Bedoeld voor: vlakke oppervlakken schuren. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Vlakschuurmachine. De rechthoekige schuurvoet schuurt vlakke oppervlakken met fijne trillingen. Gebruik passende stofafzuiging en bescherming, klem het werkstuk en maak spanningsvrij bij wisselen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM014",
-    "tekst": "Dit is de Bandschuurmachine. Bedoeld voor: veel materiaal afschuren. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Bandschuurmachine. Een doorlopende schuurband neemt snel materiaal af van geschikte vlakke oppervlakken. Houd handen weg van de band en rolopeningen, gebruik afzuiging en voorkom loszittende kleding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM015",
-    "tekst": "Dit is de Excentrische schuurmachine. Bedoeld voor: oppervlakken fijn schuren. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Excentrische schuurmachine. De ronde schijf draait en maakt een excentrische beweging voor gelijkmatige oppervlakteafwerking. Gebruik geschikte afzuiging en bescherming en maak de machine spanningsvrij bij schijfwissel.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM016",
-    "tekst": "Dit is de Deltaschuurmachine. Bedoeld voor: hoeken schuren. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Deltaschuurmachine. De driehoekige schuurvoet bereikt kleine hoeken en randen. Gebruik afzuiging en voorgeschreven bescherming. Houd handen weg van de bewegende voet.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM017",
-    "tekst": "Dit is de Haakse slijper. Bedoeld voor: geschikt metaal slijpen. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Haakse slijper. De haakse aandrijving laat een geschikte schijf slijpen of doorslijpen. Alleen na machinespecifieke instructie. Gebruik passende afscherming en bescherming, houd brandbare materialen weg en maak spanningsvrij voor wisselen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM018",
-    "tekst": "Dit is de Multitool. Bedoeld voor: plaatselijk zagen en schuren. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Multitool. Het hulpstuk oscilleert en kan dicht langs randen geschikt materiaal zagen, schrapen of schuren. Houd handen weg van het bewegende hulpstuk en controleer materiaal op verborgen obstakels.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM019",
-    "tekst": "Dit is de Bovenfrees. Bedoeld voor: groeven in hout frezen. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Bovenfrees. De bovenfrees maakt met een draaiend freesbit groeven, sponningen en profielen in geschikt hout. Alleen na machinespecifieke instructie; maak spanningsvrij bij bitwissel en houd handen buiten de freeszone.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM020",
-    "tekst": "Dit is de Elektrische schaaf. Bedoeld voor: hout vlak schaven. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Elektrische schaaf. De draaiende messen nemen dunne lagen af om een houtoppervlak vlakker te maken. Gebruik afzuiging en bescherming; wacht tot messen stilstaan, maak spanningsvrij voor onderhoud.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM021",
-    "tekst": "Dit is de Heteluchtpistool. Bedoeld voor: geschikte materialen verwarmen. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Heteluchtpistool. Een hete luchtstroom verwarmt geschikt materiaal zonder open vlam. Brandwonden- en brandgevaar. Houd brandbare materialen weg, zorg voor ventilatie en raak het warme mondstuk niet aan.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM022",
-    "tekst": "Dit is de Minitool. Bedoeld voor: kleine onderdelen bewerken. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Minitool. Een compacte roterende machine gebruikt kleine accessoires voor fijn slijpen, polijsten of boren. Gebruik oogbescherming en houd losse kleding weg van de draaiende delen. Maak spanningsvrij bij wisselen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELM023",
-    "tekst": "Dit is de Lijmpistool. Bedoeld voor: smeltlijm aanbrengen. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Lijmpistool. Een verwarmingselement smelt een passende lijmstaaf voor snelle lichte verbindingen. Hete lijm en mondstuk kunnen brandwonden veroorzaken. Gebruik een hittebestendige ondergrond.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR001",
-    "tekst": "Dit is de Houtboor. Bedoeld voor: gaten in hout boren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Houtboor. De scherpe centreerpunt van een houtboor helpt bij een nauwkeurige start in hout. Oefen alleen na machinespecifieke instructie. Laat het werkstuk vastzetten; gebruik passende oogbescherming en houd losse kleding weg van draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR002",
-    "tekst": "Dit is de Metaalboor. Bedoeld voor: gaten in metaal boren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Metaalboor. De spiraal en snijkanten zijn geschikt voor passende metalen. Oefen alleen na machinespecifieke instructie. Laat het werkstuk vastzetten; gebruik passende oogbescherming en houd losse kleding weg van draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR003",
-    "tekst": "Dit is de Steenboor. Bedoeld voor: gaten in metselwerk boren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Steenboor. De harde punt is bedoeld voor daarvoor geschikt metselwerk. Oefen alleen na machinespecifieke instructie. Laat het werkstuk vastzetten; gebruik passende oogbescherming en houd losse kleding weg van draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR004",
-    "tekst": "Dit is de Betonboor. Bedoeld voor: gaten in beton boren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Betonboor. Een betonboor heeft een geschikte harde punt en soms een SDS-schacht. Oefen alleen na machinespecifieke instructie. Laat het werkstuk vastzetten; gebruik passende oogbescherming en houd losse kleding weg van draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR005",
-    "tekst": "Dit is de Glasboor. Bedoeld voor: gaten in geschikt glas boren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Glasboor. Een speciale boor kan geschikt glas bewerken zonder de gewone metaalboor te gebruiken. Oefen alleen na machinespecifieke instructie. Laat het werkstuk vastzetten; gebruik passende oogbescherming en houd losse kleding weg van draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR006",
-    "tekst": "Dit is de Tegelboor. Bedoeld voor: gaten in tegels boren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Tegelboor. Het speciale snijprofiel is ontworpen voor een bepaald type tegel. Oefen alleen na machinespecifieke instructie. Laat het werkstuk vastzetten; gebruik passende oogbescherming en houd losse kleding weg van draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR007",
-    "tekst": "Dit is de Speedboor. Bedoeld voor: grote gaten in hout boren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Speedboor. De brede platte snijkop maakt grotere gaten in hout. Alleen na docent-instructie. Voorkom onverwacht starten bij wisselen van hulpstukken. Gebruik passende oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR008",
-    "tekst": "Dit is de Slangenboor. Bedoeld voor: diepe gaten in hout boren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Slangenboor. De brede spiraal voert spaanders af bij diepere gaten in geschikt hout. Oefen alleen na machinespecifieke instructie. Laat het werkstuk vastzetten; gebruik passende oogbescherming en houd losse kleding weg van draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR009",
-    "tekst": "Dit is de Forstnerboor. Bedoeld voor: vlakke blinde gaten in hout boren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Forstnerboor. De ronde snijrand maakt een vlakker begrensd gat in geschikt hout. Oefen alleen na machinespecifieke instructie. Laat het werkstuk vastzetten; gebruik passende oogbescherming en houd losse kleding weg van draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR010",
-    "tekst": "Dit is de Stappenboor. Bedoeld voor: gaten in dun plaatmateriaal vergroten. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Stappenboor. De getrapte vorm maakt verschillende gatdiameters in geschikt dun materiaal mogelijk. Oefen alleen na machinespecifieke instructie. Laat het werkstuk vastzetten; gebruik passende oogbescherming en houd losse kleding weg van draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR011",
-    "tekst": "Dit is de Verzinkboor. Bedoeld voor: ruimte voor verzonken schroefkop maken. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Verzinkboor. De conische snijkanten maken ruimte voor een verzonken schroefkop. Bevestig hulpstuk alleen bij spanningsvrije machine en klem het werkstuk.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR012",
-    "tekst": "Dit is de Centreerboor. Bedoeld voor: boorstart centreren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Centreerboor. De korte stijve punt maakt een nauwkeurig beginpunt voor een volgende boring, afhankelijk van type. Gebruik een vastgezet werkstuk en volg de machinespecifieke instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR013",
-    "tekst": "Dit is de Zevengatenzaag. Bedoeld voor: grote ronde gaten in geschikt plaatmateriaal zagen. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Zevengatenzaag. De ronde zaagringen maken gaten in verschillende diameters in daarvoor geschikt materiaal. Alleen na docent-instructie. Voorkom onverwacht starten bij wisselen van hulpstukken. Gebruik passende oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR014",
-    "tekst": "Dit is de Gatenzaag. Bedoeld voor: ronde gaten zagen. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Gatenzaag. De ronde getande kroon zaagt een cirkelvormige opening in geschikt materiaal. Gebruik passende afscherming en werkstukklemming; maak spanningsvrij bij montage.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR015",
-    "tekst": "Dit is de Dozenboor. Bedoeld voor: uitsparingen voor installatiedozen maken. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Dozenboor. De ronde kroon is geschikt om een opening voor een passend inbouwdoosformaat te maken. Oefen op losse proefstukken, gebruik afzuiging en bescherming. Werk niet zelfstandig in echte wanden.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR016",
-    "tekst": "Dit is de Diamantboor. Bedoeld voor: geschikt hard materiaal boren. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Diamantboor. Een diamantbezette snijrand kan bepaalde harde materialen boren volgens de productspecificatie. Volg machinespecifieke instructies, stofbeheersing en elektrische veiligheid; gebruik geen willekeurige combinatie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR017",
-    "tekst": "Dit is de Platte bit. Bedoeld voor: sleufschroeven draaien. Gebruik geen beschadigde punt.",
+    "tekst": "Platte bit. De platte punt past in een sleufschroef. Gebruik de bit niet als beitel of hefboom. Maak een machine spanningsvrij bij wisselen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR018",
-    "tekst": "Dit is de Phillips-bit. Bedoeld voor: PH-schroeven draaien. Gebruik geen beschadigde punt.",
+    "tekst": "Phillips-bit. De kruisvormige PH-punt past bij een Phillips-schroefkop. Voorkom uitschieten en gebruik de juiste instelling bij elektrisch draaien.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR019",
-    "tekst": "Dit is de Pozidriv-bit. Bedoeld voor: PZ-schroeven draaien. Gebruik geen beschadigde punt.",
+    "tekst": "Pozidriv-bit. De PZ-punt heeft aanvullende ribben en is bedoeld voor Pozidriv-schroeven. Gebruik een gecontroleerde koppelinstelling en controleer het echte profiel, niet alleen de afbeelding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR020",
-    "tekst": "Dit is de Torx-bit. Bedoeld voor: Torxschroeven draaien. Gebruik geen beschadigde punt.",
+    "tekst": "Torx-bit. De zes afgeronde lobben passen in een normale Torx-schroefkop. Gebruik geen beschadigde bit en voorkom onverwacht draaien bij bitwissel.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR021",
-    "tekst": "Dit is de Inbusbit. Bedoeld voor: binnensechskantschroeven draaien. Gebruik geen beschadigde punt.",
+    "tekst": "Inbusbit. De zeshoekige punt past in een binnenzeskantverbinding. Gebruik geen verlengstuk om ongecontroleerd extra kracht te zetten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR022",
-    "tekst": "Dit is de Veiligheidstorxbit. Bedoeld voor: Torxschroeven met middenpen draaien. Gebruik geen beschadigde punt.",
+    "tekst": "Veiligheidstorxbit. De centrale opening geeft ruimte aan de middenpen van een passende veiligheidstorxschroef. Gebruik alleen op apparatuur waarvoor je toestemming hebt en die veilig is vrijgegeven.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR023",
-    "tekst": "Dit is de Bithouder. Bedoeld voor: bits vasthouden. Gebruik geen beschadigde punt.",
+    "tekst": "Bithouder. De bithouder verbindt een passende losse bit met de aandrijving. Wissel bits bij stilstaande en veilig uitgeschakelde machine.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR024",
-    "tekst": "Dit is de Magnetische bithouder. Bedoeld voor: bits magnetisch vasthouden. Gebruik geen beschadigde punt.",
+    "tekst": "Magnetische bithouder. Een magneet helpt een compatibele ferromagnetische bit of schroef op zijn plaats te houden. De magneet vervangt geen mechanische borging; houd gevoelige apparatuur volgens haar instructies beschermd.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR025",
-    "tekst": "Dit is de Bitverlenger. Bedoeld voor: diepliggende schroeven bereiken. Gebruik geen beschadigde punt.",
+    "tekst": "Bitverlenger. Het verlengstuk brengt de bit verder van de aandrijving om een diepliggende schroef te bereiken. Houd afstand tot draaiende delen en controleer de borging voor gebruik.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR026",
-    "tekst": "Dit is de Hoekadapter. Bedoeld voor: schroeven in beperkte ruimte bereiken. Gebruik geen beschadigde punt.",
+    "tekst": "Hoekadapter. De hoekadapter leidt de draaibeweging om zodat een schroef in krappe ruimte bereikbaar is. Houd vingers buiten bewegende delen en volg het opgegeven koppelbereik.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR027",
-    "tekst": "Dit is de Diepteaanslag. Bedoeld voor: boordiepte begrenzen. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Diepteaanslag. Een aanslag helpt de boordiepte begrenzen. Stel de aanslag alleen af wanneer de machine veilig spanningsvrij is.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOR028",
-    "tekst": "Dit is de Boorhouder. Bedoeld voor: geschikte boor vasthouden. Draag oogbescherming; geen losse kleding of handschoenen bij draaiende delen.",
+    "tekst": "Boorhouder. De boorhouder klemt een boorschacht of passend hulpstuk in de machine. Maak de machine spanningsvrij voor wisselen. Verwijder een eventuele boorkopsleutel voor starten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU001",
-    "tekst": "Dit is de Kapzaag. Bedoeld voor: nauwkeurige rechte sneden zagen. Draag oogbescherming en houd handen buiten de zaaglijn.",
+    "tekst": "Kapzaag. De verstevigde rug helpt nauwkeurig recht zagen. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU002",
-    "tekst": "Dit is de Figuurzaag. Bedoeld voor: fijne vormen zagen. Draag oogbescherming en houd handen buiten de zaaglijn.",
+    "tekst": "Figuurzaag. Het dunne blad in de beugel maakt kleine gebogen vormen mogelijk. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU003",
-    "tekst": "Dit is de Verstekzaag. Bedoeld voor: hoeken zagen. Draag oogbescherming en houd handen buiten de zaaglijn.",
+    "tekst": "Verstekzaag. Een verstekzaag helpt een lat op een bepaalde hoek zagen. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU004",
-    "tekst": "Dit is de Schrobzaag. Bedoeld voor: openingen in hout zagen. Draag oogbescherming en houd handen buiten de zaaglijn.",
+    "tekst": "Schrobzaag. Het smalle blad bereikt plaatsen waar een brede handzaag niet past. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU005",
-    "tekst": "Dit is de Houtbeitel. Bedoeld voor: hout plaatselijk wegnemen. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Houtbeitel. De scherpe beitelrand steekt plaatselijk hout weg. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU006",
-    "tekst": "Dit is de Guts. Bedoeld voor: holle vormen steken. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Guts. De gebogen snijkant maakt holle vormen in hout. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU007",
-    "tekst": "Dit is de Handschaaf. Bedoeld voor: hout vlak maken. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Handschaaf. Het ingestelde schaafmes verwijdert dunne laagjes hout. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU008",
-    "tekst": "Dit is de Blokschaaf. Bedoeld voor: kleine kanten schaven. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Blokschaaf. De compacte schaaf is handig voor randen en kleine vlakken. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU009",
-    "tekst": "Dit is de Rasp. Bedoeld voor: hout grof vormen. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Rasp. De grove tanden nemen relatief snel hout weg. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU010",
-    "tekst": "Dit is de Houtvijl. Bedoeld voor: hout fijn vormen. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Houtvijl. Een houtvijl werkt een houten rand fijner af dan een grove rasp. Gebruik een stevig handvat en houd de vrije hand uit de beweging.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU011",
-    "tekst": "Dit is de Schuurblok. Bedoeld voor: hout gelijkmatig schuren. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Schuurblok. Het blok houdt schuurpapier vlak zodat het oppervlak gelijkmatig geschuurd wordt. Gebruik voorgeschreven stofbeheersing; controleer het hout op scherpe splinters.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU012",
-    "tekst": "Dit is de Tacker. Bedoeld voor: nieten plaatsen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Tacker. Een tacker brengt geschikte nieten in materialen zoals stof en dun plaatmateriaal. Nooit op personen richten. Ontlaad of maak veilig spanningsvrij bij storingen en volg de handleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU013",
-    "tekst": "Dit is de Deuvelmal. Bedoeld voor: deuvelgaten uitlijnen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Deuvelmal. Een deuvelmal helpt boorgaten op de juiste afstand en haaksheid uit te lijnen. Klem de mal en het werkstuk en volg de boormachine-instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU014",
-    "tekst": "Dit is de Deuvelmarkeerder. Bedoeld voor: deuvelposities overnemen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Deuvelmarkeerder. De punt van de deuvelmarkeerder brengt een gatpositie exact over op het tweede houtdeel. De punten zijn scherp; houd vingers uit de contactzone.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU015",
-    "tekst": "Dit is de Verstekbak. Bedoeld voor: zaaghoek geleiden. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Verstekbak. De vooraf gemaakte sleuven houden een handzaag onder een vaste hoek. Houd handen buiten de zaaglijn en zet bak en lat stabiel vast.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU016",
-    "tekst": "Dit is de Spijkertrekker. Bedoeld voor: spijkers verwijderen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Spijkertrekker. De grijpkop of klauw pakt een spijker vast om deze uit hout te verwijderen. Draag passende oogbescherming en houd de vrije hand uit het trekpad.",
     "status": "concept"
   },
   {
     "gereedschap_id": "HOU017",
-    "tekst": "Dit is de Koevoet. Bedoeld voor: onderdelen loswrikken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Koevoet. Een koevoet gebruikt hefboomwerking om vastzittende onderdelen los te wrikken. Controleer of onderdelen niet plotseling kunnen vallen of wegschieten. Niet slaan op ongeschikte uiteinden.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL001",
-    "tekst": "Dit is de Metaalschaar. Bedoeld voor: dunne metaalplaat knippen. Houd handen buiten de snijlijn.",
+    "tekst": "Metaalschaar. De schaar is ontworpen om geschikte dunne metaalplaten te knippen. Draag oogbescherming, houd handen en omstanders buiten het werkgebied, en oefen onder toezicht.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL002",
-    "tekst": "Dit is de Blikschaar. Bedoeld voor: blik knippen. Houd handen buiten de snijlijn.",
+    "tekst": "Blikschaar. De twee metalen snijbladen knippen passende dunne plaat of blik. Draag voorgeschreven oog- en snijbescherming en houd vingers uit de kniplijn.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL003",
-    "tekst": "Dit is de Betonstaalschaar. Bedoeld voor: geschikt betonstaal knippen. Houd handen buiten de snijlijn.",
+    "tekst": "Betonstaalschaar. De lange hefbomen geven veel kracht bij het knippen van geschikt staafmateriaal. Draag oogbescherming, houd handen en omstanders buiten het werkgebied, en oefen onder toezicht.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL004",
-    "tekst": "Dit is de Betonschaar. Bedoeld voor: geschikte metalen staven knippen. Houd handen buiten de snijlijn.",
+    "tekst": "Betonschaar. De lange armen vergroten de knipkracht bij daarvoor geschikt staafmateriaal. Houd handen uit de bek en omstanders uit het knipgebied, gebruik oogbescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL005",
-    "tekst": "Dit is de Plaatschaar. Bedoeld voor: plaatmateriaal knippen. Houd handen buiten de snijlijn.",
+    "tekst": "Plaatschaar. Een geleide plaat- of hefboomschaar knipt passende metaalplaat langs een gecontroleerde lijn. Houd handen buiten de snijzone en bescherm tegen scherpe plaatranden.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL006",
-    "tekst": "Dit is de Junior-ijzerzaag. Bedoeld voor: kleine metalen delen zagen. Draag oogbescherming en houd handen buiten de zaaglijn.",
+    "tekst": "Junior-ijzerzaag. Het kleine zaagframe is handig voor fijne metalen oefenstukken. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL007",
-    "tekst": "Dit is de Platte vijl. Bedoeld voor: vlakke metalen kanten afwerken. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Platte vijl. De vlakke vertanding neemt gecontroleerd materiaal van een metalen oppervlak of rand af. Gebruik een stevig handvat en houd handen uit de bewegingsrichting.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL008",
-    "tekst": "Dit is de Ronde vijl. Bedoeld voor: ronde gaten afwerken. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Ronde vijl. Het ronde profiel werkt ronde gaten en holle randen bij. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL009",
-    "tekst": "Dit is de Halfronde vijl. Bedoeld voor: holle en vlakke kanten afwerken. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Halfronde vijl. De vijl combineert een vlakke en gebogen zijde. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL010",
-    "tekst": "Dit is de Driehoeksvijl. Bedoeld voor: hoekige uitsparingen afwerken. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Driehoeksvijl. De driehoekige doorsnede bereikt hoekige uitsparingen. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL011",
-    "tekst": "Dit is de Naaldvijl. Bedoeld voor: kleine details afwerken. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Naaldvijl. De kleine profielen werken fijne metalen details af. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL012",
-    "tekst": "Dit is de Ontbramer. Bedoeld voor: scherpe bramen verwijderen. Houd handen uit de baan van het gereedschap.",
+    "tekst": "Ontbramer. Het kleine blad verwijdert scherpe bramen van geschikte randen. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL013",
-    "tekst": "Dit is de Draadtap. Bedoeld voor: inwendige schroefdraad maken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Draadtap. De tap snijdt inwendig schroefdraad in een passend voorbereid gat. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL014",
-    "tekst": "Dit is de Snijplaat. Bedoeld voor: uitwendige schroefdraad maken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Snijplaat. De ronde snijplaat maakt uitwendig schroefdraad op een passende staaf. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL015",
-    "tekst": "Dit is de Wringijzer. Bedoeld voor: draadtap aandrijven. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Wringijzer. De houder geeft gecontroleerde draaikracht aan een passende draadtap. Zet het oefenstuk stabiel vast. Houd handen buiten de bewegings- en snijrichting. Gebruik passende oogbescherming en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL016",
-    "tekst": "Dit is de Snijplaathouder. Bedoeld voor: snijplaat aandrijven. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Snijplaathouder. De snijplaathouder klemt een ronde snijplaat vast en geeft draaikracht via twee handgrepen. Oefen alleen op een stevig vastgezet los werkstuk, met passende bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL017",
-    "tekst": "Dit is de Popnageltang. Bedoeld voor: blindklinknagels plaatsen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Popnageltang. De tang trekt de pen van een passende blindklinknagel om platen te verbinden wanneer één zijde bereikbaar is. Draag oogbescherming en verzamel afgebroken pennen veilig.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL018",
-    "tekst": "Dit is de Blindklinkmoertang. Bedoeld voor: blindklinkmoeren plaatsen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Blindklinkmoertang. Een passende tang vervormt een blindklinkmoer zodat een schroefdraad in dun plaatmateriaal ontstaat. Houd vingers buiten bewegende delen en oefen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL019",
-    "tekst": "Dit is de Plaatbuigtang. Bedoeld voor: plaatranden buigen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Plaatbuigtang. De brede vlakke bekken maken een gecontroleerde vouw in geschikt dun plaatmateriaal. Bescherm tegen scherpe plaatranden en knelgevaar.",
     "status": "concept"
   },
   {
     "gereedschap_id": "MTL020",
-    "tekst": "Dit is de Buigijzer. Bedoeld voor: geschikte metalen delen buigen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Buigijzer. Het buigijzer geeft hefboomwerking bij het vormen van geschikt staaf- of plaatmateriaal. Houd handen uit knelzones en omstanders buiten het bewegingsbereik.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU001",
-    "tekst": "Dit is de Metseltroffel. Bedoeld voor: mortel aanbrengen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Metseltroffel. Het driehoekige blad helpt mortel oppakken en verdelen. Gebruik alleen geschikt oefenmateriaal. Volg de productinstructies en draag de voorgeschreven bescherming tegen stof, scherpe randen en spatten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU002",
-    "tekst": "Dit is de Voegspijker. Bedoeld voor: voegen afwerken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Voegspijker. Het smalle profiel helpt voegen in vorm afwerken. Gebruik alleen geschikt oefenmateriaal. Volg de productinstructies en draag de voorgeschreven bescherming tegen stof, scherpe randen en spatten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU003",
-    "tekst": "Dit is de Voegtroffel. Bedoeld voor: voegmortel aanbrengen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Voegtroffel. De smalle troffel kan voegmortel op een gerichte plek aanbrengen. Gebruik alleen geschikt oefenmateriaal. Volg de productinstructies en draag de voorgeschreven bescherming tegen stof, scherpe randen en spatten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU004",
-    "tekst": "Dit is de Pleisterspaan. Bedoeld voor: pleister verdelen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Pleisterspaan. De vlakke spaan verdeelt en egaliseert pleistermateriaal. Gebruik alleen geschikt oefenmateriaal. Volg de productinstructies en draag de voorgeschreven bescherming tegen stof, scherpe randen en spatten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU005",
-    "tekst": "Dit is de Raapspaan. Bedoeld voor: mortel opzetten. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Raapspaan. De brede raapspaan brengt en verdeelt geschikt pleister- of raapmateriaal op een oppervlak. Volg de productinformatie over stof, huid- en oogbescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU006",
-    "tekst": "Dit is de Rei. Bedoeld voor: oppervlakken vlak afreien. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Rei. De rechte lat helpt hoogteverschillen in een oppervlak zichtbaar maken. Gebruik alleen geschikt oefenmateriaal. Volg de productinstructies en draag de voorgeschreven bescherming tegen stof, scherpe randen en spatten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU007",
-    "tekst": "Dit is de Tegelsnijder. Bedoeld voor: tegels op maat maken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Tegelsnijder. De geleide snijder is bedoeld voor passende tegels en rechte snijlijnen. Gebruik alleen geschikt oefenmateriaal. Volg de productinstructies en draag de voorgeschreven bescherming tegen stof, scherpe randen en spatten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU008",
-    "tekst": "Dit is de Tegeltang. Bedoeld voor: kleine stukken tegel verwijderen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Tegeltang. De tang nipt kleine stukjes van een daarvoor geschikte tegel. Gebruik alleen geschikt oefenmateriaal. Volg de productinstructies en draag de voorgeschreven bescherming tegen stof, scherpe randen en spatten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU009",
-    "tekst": "Dit is de Lijmkam. Bedoeld voor: tegellijm verdelen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Lijmkam. De tanden maken ribbels in een geschikte lijmlaag. Gebruik alleen geschikt oefenmateriaal. Volg de productinstructies en draag de voorgeschreven bescherming tegen stof, scherpe randen en spatten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU010",
-    "tekst": "Dit is de Voegspaan. Bedoeld voor: voegmiddel verdelen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Voegspaan. De rubberachtige spaan helpt geschikt voegmiddel verdelen. Gebruik alleen geschikt oefenmateriaal. Volg de productinstructies en draag de voorgeschreven bescherming tegen stof, scherpe randen en spatten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU011",
-    "tekst": "Dit is de Plamuurmes. Bedoeld voor: gaten vullen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Plamuurmes. Het flexibele platte blad vult kleine putjes en strijkt geschikt vulmiddel glad. Volg de productinstructie en bescherm huid en ogen passend.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU012",
-    "tekst": "Dit is de Kitpistool. Bedoeld voor: kit doseren. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Kitpistool. Het mechanisme drukt gecontroleerd kit uit een passende koker. Volg het veiligheidsinformatieblad en werk geventileerd waar nodig.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU013",
-    "tekst": "Dit is de Kitstrijker. Bedoeld voor: kitnaden afwerken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Kitstrijker. De afgeronde profielen vormen een gelijkmatige afwerking van een nog zachte kitnaad. Gebruik de passende huidbescherming en een veilig oefenmateriaal.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU014",
-    "tekst": "Dit is de Verfkrabber. Bedoeld voor: losse verf verwijderen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Verfkrabber. Het platte blad kan losse verfresten van daarvoor geschikte oppervlakken verwijderen. Oude verflagen kunnen gevaarlijke stoffen bevatten; laat docent de risico's beoordelen. Houd de snijrand van het lichaam af.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU015",
-    "tekst": "Dit is de Kwast. Bedoeld voor: verf aanbrengen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Kwast. De haren brengen verf nauwkeurig aan op kleinere vlakken, randen en hoeken. Gebruik geschikte ventilatie en volg productinformatie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU016",
-    "tekst": "Dit is de Verfroller. Bedoeld voor: vlakken schilderen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Verfroller. De draaibare vacht verdeelt geschikte verf snel over grotere oppervlakken. Volg de productinstructie voor ventilatie en bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU017",
-    "tekst": "Dit is de Verfbak. Bedoeld voor: verf verdelen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Verfbak. De bak houdt een hoeveelheid verf vast en de ribbels verdelen de verf over de roller. Voorkom morsen en volg het verfproductvoorschrift.",
     "status": "concept"
   },
   {
     "gereedschap_id": "BOU018",
-    "tekst": "Dit is de Roerstaaf. Bedoeld voor: verf mengen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Roerstaaf. De roerstaaf mengt bezonken bestanddelen in geschikt verf- of ander mengmateriaal. Gebruik voorgeschreven bescherming en meng alleen compatibele producten.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS001",
-    "tekst": "Dit is de Buigveer. Bedoeld voor: kunststof installatiebuis ondersteunen bij buigen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Buigveer. De veer ondersteunt kunststofbuis zodat deze minder snel knikt bij buigen. Oefen alleen op losse, niet-aangesloten oefenmaterialen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS002",
-    "tekst": "Dit is de Pijpenbuiger. Bedoeld voor: geschikte metalen buis buigen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Pijpenbuiger. De gebogen mal ondersteunt een geschikte buis tijdens het buigen. Oefen alleen op losse, niet-aangesloten oefenonderdelen. Volg de docent- en fabrikant-instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS003",
-    "tekst": "Dit is de Buigtang. Bedoeld voor: buis gecontroleerd buigen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Buigtang. De gevormde bekken helpen een passende kleine buis buigen. Oefen alleen op losse, niet-aangesloten oefenonderdelen. Volg de docent- en fabrikant-instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS004",
-    "tekst": "Dit is de Pijpsnijder. Bedoeld voor: buis haaks afsnijden. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Pijpsnijder. Het snijwieltje maakt een geleide snede rondom een geschikte buis. Oefen alleen op losse, niet-aangesloten oefenonderdelen. Volg de docent- en fabrikant-instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS005",
-    "tekst": "Dit is de Kunststofbuisschaar. Bedoeld voor: kunststofbuis knippen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Kunststofbuisschaar. Het passende mes knipt geschikte kunststofbuis. Oefen alleen op losse, niet-aangesloten oefenonderdelen. Volg de docent- en fabrikant-instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS006",
-    "tekst": "Dit is de Pijptang. Bedoeld voor: metalen buis grijpen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Pijptang. De verstelbare getande bekken grijpen geschikte metalen buizen. Oefen alleen op losse, niet-aangesloten oefenonderdelen. Volg de docent- en fabrikant-instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS007",
-    "tekst": "Dit is de Perstang. Bedoeld voor: passende persfittingen verbinden. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Perstang. De passende persbek maakt een specifieke systeemverbinding. Oefen alleen op losse, niet-aangesloten oefenonderdelen. Volg de docent- en fabrikant-instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS008",
-    "tekst": "Dit is de Felsgereedschap. Bedoeld voor: geschikte buiseinden vormen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Felsgereedschap. Het gereedschap vormt het uiteinde van daarvoor geschikte buizen. Oefen alleen op losse, niet-aangesloten oefenonderdelen. Volg de docent- en fabrikant-instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS009",
-    "tekst": "Dit is de Buisontbramer. Bedoeld voor: bramen aan buiseinden verwijderen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Buisontbramer. De snijvlakken verwijderen bramen aan een geschikt buiseinde. Oefen alleen op losse, niet-aangesloten oefenonderdelen. Volg de docent- en fabrikant-instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS010",
-    "tekst": "Dit is de Trekveer. Bedoeld voor: draden door lege installatiebuis trekken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Trekveer. Met een trekveer kun je oefendraden door lege installatiebuis leiden. Oefen alleen op losse, niet-aangesloten oefenmaterialen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS011",
-    "tekst": "Dit is de Kabeltrekstokken. Bedoeld voor: kabels door holle ruimten leiden. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Kabeltrekstokken. De koppelbare stokken geleiden een kabel door een bereikbare lege installatieruimte. Werk alleen in een bekende niet-aangesloten oefenconstructie en niet nabij spanning.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS012",
-    "tekst": "Dit is de Kabeltrekkous. Bedoeld voor: trekkracht over kabel verdelen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Kabeltrekkous. De gevlochten kous verdeelt trekkracht rondom een geschikte kabel. Houd handen uit knelzones en overschrijd nooit de kabel- of kouscapaciteit.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS013",
-    "tekst": "Dit is de Wartelsleutel. Bedoeld voor: wartels draaien. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Wartelsleutel. De sleutel past om een bepaalde wartelmoer, ook waar ruimte beperkt is. Werk alleen aan een drukloze, niet-aangesloten oefenverbinding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS014",
-    "tekst": "Dit is de Kraansleutel. Bedoeld voor: kranen monteren. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Kraansleutel. Een kraansleutel helpt een bevestiging van een kraan te bereiken en vast of los te draaien. Werk uitsluitend aan een afgesloten, drukloze oefenopstelling.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS015",
-    "tekst": "Dit is de Wastafeltang. Bedoeld voor: moeren onder wastafels bereiken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Wastafeltang. De lange steel en draaibare bek bereiken moeilijk toegankelijke moeren onder een wastafel. Werk alleen in een veilige drukloze opstelling met voldoende bewegingsruimte.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS016",
-    "tekst": "Dit is de Inspectiespiegel. Bedoeld voor: verborgen plaatsen bekijken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Inspectiespiegel. De verstelbare spiegel maakt verborgen delen zichtbaar. Oefen alleen op losse, niet-aangesloten oefenonderdelen. Volg de docent- en fabrikant-instructie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS017",
-    "tekst": "Dit is de Inspectiecamera. Bedoeld voor: moeilijk bereikbare plaatsen bekijken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Inspectiecamera. De camera aan een flexibele probe toont plekken die niet rechtstreeks zichtbaar zijn. Gebruik alleen in gecontroleerde veilige stilstaande opstellingen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "INS018",
-    "tekst": "Dit is de Sleuvenfrees. Bedoeld voor: sleuven in geschikt bouwmateriaal maken. Gebruik alleen na instructie; maak spanningsloos voor wisselen van hulpstukken.",
+    "tekst": "Sleuvenfrees. De afgeschermde slijpschijven maken evenwijdige sneden voor een sleuf in daarvoor geschikt materiaal. Geen zelfstandig werk in echte wanden; controleer leidingen, gebruik stofafzuiging en voorgeschreven bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT001",
-    "tekst": "Dit is de Striptang. Bedoeld voor: isolatie van draad verwijderen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Striptang. De passende snijopeningen verwijderen isolatie zonder de koperen ader te beschadigen. Oefen alleen op losse, niet-aangesloten oefenmaterialen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT002",
-    "tekst": "Dit is de Automatische striptang. Bedoeld voor: isolatie automatisch afstrippen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Automatische striptang. Het mechanisme neemt isolatie in een beweging van een passende ader weg. Gebruik alleen losse, niet-aangesloten oefenmaterialen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT003",
-    "tekst": "Dit is de Ontmantelmes. Bedoeld voor: buitenmantel verwijderen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Ontmantelmes. De ontmantelaar verwijdert de buitenmantel van een passende kabel zonder de aderisolatie te beschadigen. Werk alleen op los, spanningsvrij oefenmateriaal. Houd handen buiten de snijrichting.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT004",
-    "tekst": "Dit is de Kabelmes. Bedoeld voor: kabelmantel bewerken. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Kabelmes. Het kabelmes snijdt een geschikte kabelmantel gericht open. Geen aangesloten kabels; houd handen en lichaam uit de snijrichting.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT005",
-    "tekst": "Dit is de Adereindhulzentang. Bedoeld voor: adereindhulzen persen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Adereindhulzentang. Een passende persopening vervormt de huls rondom soepele aders. Gebruik alleen losse, niet-aangesloten oefenmaterialen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT006",
-    "tekst": "Dit is de Kabelschoentang. Bedoeld voor: kabelschoenen persen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Kabelschoentang. De tang perst geschikte kabelschoenen rond de conductor. Gebruik alleen losse, niet-aangesloten oefenmaterialen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT007",
-    "tekst": "Dit is de Krimptang elektrisch. Bedoeld voor: geschikte elektrische verbindingen krimpen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Krimptang elektrisch. Een passende elektrische krimptang vervormt een connector gecontroleerd rond een passende ader. Gebruik geen spanningvoerende kabels. Laat de verbinding door de docent beoordelen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT008",
-    "tekst": "Dit is de VDE-schroevendraaier. Bedoeld voor: elektrische schroefverbindingen bedienen. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "VDE-schroevendraaier. Een aantoonbaar geschikt geïsoleerd gereedschap beschermt bij voorgeschreven elektrotechnische taken, maar maakt live werken niet vanzelf veilig. Werk niet zelfstandig aan netspanning. Volg het bevoegdheids- en spanningsvrijprotocol.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT009",
-    "tekst": "Dit is de VDE-combinatietang. Bedoeld voor: elektrische draad grijpen. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "VDE-combinatietang. De combinatietang biedt grijp- en knipfuncties met een aantoonbaar geschikte isolatie wanneer voorgeschreven. Niet zelfstandig aan netspanning werken; controleer isolatie en volg het schoolprotocol.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT010",
-    "tekst": "Dit is de VDE-zijkniptang. Bedoeld voor: elektrische draad knippen. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "VDE-zijkniptang. De geïsoleerde zijkniptang knipt passende losse draden met een korte scherpe bek. Werk spanningsvrij op losse oefendraden en draag passende oogbescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT011",
-    "tekst": "Dit is de VDE-punttang. Bedoeld voor: elektrische draad vormen. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "VDE-punttang. De lange smalle bek kan geschikte draden of onderdelen in krappe ruimtes grijpen. Geen werkzaamheden aan aangesloten netspanning; volg spanningsvrijprotocol.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT012",
-    "tekst": "Dit is de Enkelpolige spanningszoeker. Bedoeld voor: indicatie van wisselspanning geven. Niet gebruiken om spanningsloosheid vast te stellen. Alleen demonstratie door docent op veilige oefenopstelling.",
+    "tekst": "Enkelpolige spanningszoeker. Een enkelpolige spanningszoeker kan een indicatie van aanwezige wisselspanning geven. Alleen een indicatie. Nooit gebruiken als bewijs dat een installatie spanningsloos is. Studenten meten niet zelfstandig aan netspanning.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT013",
-    "tekst": "Dit is de Contactloze spanningszoeker. Bedoeld voor: elektrisch wisselveld indiceren. Niet gebruiken om spanningsloosheid vast te stellen. Alleen demonstratie door docent op veilige oefenopstelling.",
+    "tekst": "Contactloze spanningszoeker. De pen detecteert onder geschikte omstandigheden een wisselend elektrisch veld. Alleen een indicatie. Nooit gebruiken als bewijs dat een installatie spanningsloos is. Studenten meten niet zelfstandig aan netspanning.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT014",
-    "tekst": "Dit is de Tweepolige spanningstester. Bedoeld voor: spanning professioneel controleren. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Tweepolige spanningstester. Een passende tweepolige tester wordt door bevoegde personen gebruikt voor controle op spanning. Alleen door een bevoegde persoon met geschikt gecontroleerd meetmiddel en volgens het lokale veiligheidsprotocol. Studenten meten niet zelfstandig aan netspanning.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT015",
-    "tekst": "Dit is de Multimeter. Bedoeld voor: elektrische grootheden meten. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Multimeter. Een multimeter kan meerdere elektrische grootheden meten als hij juist is ingesteld. Geen zelfstandige metingen aan netspanning. Alleen een geschikte docentgecontroleerde oefenopstelling; open geen voeding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT016",
-    "tekst": "Dit is de Stroomtang. Bedoeld voor: stroom meten. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Stroomtang. De meetbek kan bij geschikte instrumenten stroom meten zonder de geleider te onderbreken. Geen zelfstandige metingen aan netspanning. Alleen een geschikte docentgecontroleerde oefenopstelling; open geen voeding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT017",
-    "tekst": "Dit is de Continuiteitstester. Bedoeld voor: verbindingen controleren. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Continuiteitstester. De continuïteitstester kan bij een goedgekeurde spanningsvrije oefenkring aangeven of een geleidende verbinding bestaat. Meet nooit zelfstandig aan een aangesloten installatie; een doorgangstest is geen spanningscontrole.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELT018",
-    "tekst": "Dit is de Isolatieweerstandsmeter. Bedoeld voor: isolatieweerstand professioneel meten. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Isolatieweerstandsmeter. Een isolatieweerstandsmeter beoordeelt isolatie met een opgewekte testspanning volgens een specifieke procedure. Ook een losgekoppelde kring kan door het instrument gevaarlijke testspanning krijgen. Geen zelfstandige meting; bevoegd toezicht vereist.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE001",
-    "tekst": "Dit is de Precisieschroevendraaier. Bedoeld voor: kleine schroeven draaien. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Precisieschroevendraaier. De kleine bitpunten passen bij schroeven in elektronica. Werk met losse, veilige oefenonderdelen en volg het ESD- en veiligheidsprotocol van de werkplaats.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE002",
-    "tekst": "Dit is de Elektronicatang. Bedoeld voor: kleine onderdelen grijpen. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Elektronicatang. De fijne bekken grijpen kleine onderdelen met weinig kracht. Schakel apparatuur uit en volg ESD-instructies.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE003",
-    "tekst": "Dit is de Precisiezijkniptang. Bedoeld voor: dunne draad knippen. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Precisiezijkniptang. Een fijne zijkniptang knipt dunne geschikte draad dicht bij een elektronicaonderdeel. Werk op los oefenmateriaal en draag passende oogbescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE004",
-    "tekst": "Dit is de Pincet. Bedoeld voor: kleine onderdelen oppakken. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Pincet. De smalle uiteinden pakken kleine onderdelen op die met vingers moeilijk te grijpen zijn. Werk met losse, veilige oefenonderdelen en volg het ESD- en veiligheidsprotocol van de werkplaats.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE005",
-    "tekst": "Dit is de Antistatisch pincet. Bedoeld voor: gevoelige onderdelen oppakken. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Antistatisch pincet. Een passend ESD-veilig pincet pakt gevoelige kleine onderdelen beheerst vast. Werk volgens het school-ESD-protocol met spanningsvrije onderdelen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE006",
-    "tekst": "Dit is de Derde hand. Bedoeld voor: kleine werkstukken vasthouden. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Derde hand. De houder houdt een klein werkstuk vast terwijl je beide handen vrij hebt. Werk met losse, veilige oefenonderdelen en volg het ESD- en veiligheidsprotocol van de werkplaats.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE007",
-    "tekst": "Dit is de Vergrootlamp. Bedoeld voor: kleine details bekijken. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Vergrootlamp. De lens en verlichting vergroten het zicht op kleine details tijdens inspectie of montage. Zorg voor stabiele bevestiging en bescherm lens tegen direct zonlicht.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE008",
-    "tekst": "Dit is de Printplaathouder. Bedoeld voor: printplaat vastzetten. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Printplaathouder. De houder klemt de randen van een printplaat vast zodat je beide handen vrij hebt. Gebruik een veilige losse oefenprint en volg het ESD-protocol.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE009",
-    "tekst": "Dit is de Microscoop. Bedoeld voor: kleine details inspecteren. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Microscoop. Een microscoop vergroot kleine soldeerverbindingen en componentdetails. Gebruik geen optische microscoop op een mogelijk actieve glasvezel. Werk met veilige losse onderdelen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE010",
-    "tekst": "Dit is de Soldeerbout. Bedoeld voor: elektronische verbindingen solderen. Gebruik afzuiging en oogbescherming; raak hete delen niet aan.",
+    "tekst": "Soldeerbout. De verwarmde punt brengt warmte naar een geschikte soldeerverbinding. Werk onder toezicht met afzuiging en passende oogbescherming. Raak hete onderdelen niet aan en gebruik de hittebestendige houder.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE011",
-    "tekst": "Dit is de Soldeerstation. Bedoeld voor: temperatuurgeregeld solderen. Gebruik afzuiging en oogbescherming; raak hete delen niet aan.",
+    "tekst": "Soldeerstation. Het station regelt de temperatuur van de soldeerbout. Werk onder toezicht met afzuiging en passende oogbescherming. Raak hete onderdelen niet aan en gebruik de hittebestendige houder.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE012",
-    "tekst": "Dit is de Heteluchtsoldeerstation. Bedoeld voor: geschikte SMD-onderdelen bewerken. Gebruik afzuiging en oogbescherming; raak hete delen niet aan.",
+    "tekst": "Heteluchtsoldeerstation. De gecontroleerde hete lucht kan geschikte soldeerverbindingen op een printplaat verwarmen. Gebruik afzuiging, hittebestendige ondergrond en toezicht. Raak hete delen niet aan.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE013",
-    "tekst": "Dit is de Desoldeerpomp. Bedoeld voor: vloeibaar soldeer verwijderen. Gebruik afzuiging en oogbescherming; raak hete delen niet aan.",
+    "tekst": "Desoldeerpomp. Een pomp zuigt vloeibaar soldeer weg van een geschikte verbinding. Werk onder toezicht met afzuiging en passende oogbescherming. Raak hete onderdelen niet aan en gebruik de hittebestendige houder.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE014",
-    "tekst": "Dit is de Desoldeerlitze. Bedoeld voor: soldeer opnemen. Gebruik afzuiging en oogbescherming; raak hete delen niet aan.",
+    "tekst": "Desoldeerlitze. De gevlochten koperlitze neemt geschikt vloeibaar soldeer op. Werk onder toezicht met afzuiging en passende oogbescherming. Raak hete onderdelen niet aan en gebruik de hittebestendige houder.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE015",
-    "tekst": "Dit is de Oscilloscoop. Bedoeld voor: signalen zichtbaar maken. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Oscilloscoop. Een oscilloscoop toont een elektrisch signaal als golfvorm in de tijd. Geen zelfstandige metingen aan netspanning of onbekende circuits. De referentieaansluiting kan aardverbonden zijn.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE016",
-    "tekst": "Dit is de Labvoeding. Bedoeld voor: geschikte schakelingen voeden. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Labvoeding. Een gereguleerde labvoeding levert instelbare gelijkspanning met een instelbare grens voor stroom. Gebruik alleen veilige laagspanningsopstellingen en maak geen onbekende verbindingen; voorkom kortsluiting.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE017",
-    "tekst": "Dit is de Componententester. Bedoeld voor: losse componenten testen. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Componententester. Een componententester kan eigenschappen van bepaalde losse elektronische componenten identificeren. Geen spanningvoerende of geladen componenten aansluiten; docent controleert eerst.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ELE018",
-    "tekst": "Dit is de Logic analyzer. Bedoeld voor: digitale signalen analyseren. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Logic analyzer. Een logic analyzer registreert de toestand en timing van meerdere digitale signalen. Alleen goedgekeurde laagspanningsopstellingen zonder onbekende referenties; voorkom verkeerde aansluitingen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT001",
-    "tekst": "Dit is de Spudger. Bedoeld voor: behuizingen voorzichtig openen. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Spudger. De kunststof punt helpt clips en kwetsbare onderdelen los te maken zonder metaalcontact. Werk met losse, veilige oefenonderdelen en volg het ESD- en veiligheidsprotocol van de werkplaats.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT002",
-    "tekst": "Dit is de Openingsplectrum. Bedoeld voor: kunststof clips losmaken. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Openingsplectrum. Het dunne kunststof plectrum helpt clips of passende naden voorzichtig open te maken. Werk niet aan aangesloten apparaten; vermijd accu's en kwetsbare kabels.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT003",
-    "tekst": "Dit is de Zuignap. Bedoeld voor: geschikte schermen optillen. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Zuignap. De zuignap biedt grip op een geschikt glad oppervlak. Werk met losse, veilige oefenonderdelen en volg het ESD- en veiligheidsprotocol van de werkplaats.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT004",
-    "tekst": "Dit is de Kunststof openingsgereedschap. Bedoeld voor: behuizingen openen. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Kunststof openingsgereedschap. Het kunststof openingsgereedschap geeft gecontroleerde hefboomwerking bij geschikte behuizingsclips. Volg apparaat- en ESD-instructies; prik niet in accu's of onbekende kabels.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT005",
-    "tekst": "Dit is de Precisiebits. Bedoeld voor: kleine schroeven draaien. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Precisiebits. De kleine verwisselbare bits passen op verschillende schroeven in computers en elektronica. Gebruik alleen veilig vrijgegeven apparatuur en volg ESD-instructies.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT006",
-    "tekst": "Dit is de Schroevenbakje. Bedoeld voor: schroeven sorteren. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Schroevenbakje. Een bakje houdt kleine schroeven overzichtelijk bij elkaar. Houd losse metalen schroeven uit apparatuur en gebruik het bakje volgens risicobeoordeling.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT007",
-    "tekst": "Dit is de Magnetische schroevenmat. Bedoeld voor: schroeven ordenen. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Magnetische schroevenmat. De magnetische mat helpt passende stalen schroeven in een afgetekend patroon houden. Controleer of magnetische opslag geschikt is voor de betreffende apparatuur; houd losse metalen delen weg van elektronica.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT008",
-    "tekst": "Dit is de Schroevenpakker. Bedoeld voor: gevallen schroeven oppakken. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Schroevenpakker. Een grijper of passende magnetische pakker bereikt een los schroefje dat moeilijk met vingers te pakken is. Nooit in draaiende of aangesloten apparatuur steken; volg het ESD-protocol.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT009",
-    "tekst": "Dit is de Antistatische borstel. Bedoeld voor: stof verwijderen. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Antistatische borstel. Een aantoonbaar ESD-geschikte borstel verwijdert stof op voorzichtig toegestane wijze. Werk met veilig vrijgegeven apparatuur volgens ESD-protocol. Voorkom stofverspreiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT010",
-    "tekst": "Dit is de Koelpastaspreader. Bedoeld voor: koelpasta verdelen. Schakel apparatuur uit en volg ESD-instructies.",
+    "tekst": "Koelpastaspreader. Een geschikte spatel helpt toegestane koelpasta gelijkmatig verdelen wanneer de fabrikant dat voorschrijft. Werk alleen op een veilig vrijgegeven component; voorkom vervuiling van socket en aansluitingen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT011",
-    "tekst": "Dit is de Voedingstester. Bedoeld voor: computervoeding controleren. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Voedingstester. De tester kan bepaalde uitgangswaarden van compatibele computervoedingen aangeven. Geen zelfstandige metingen aan netspanning. Alleen een geschikte docentgecontroleerde oefenopstelling; open geen voeding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT012",
-    "tekst": "Dit is de POST-testkaart. Bedoeld voor: opstartdiagnostiek ondersteunen. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "POST-testkaart. Een compatibele POST-testkaart kan bij bepaald computerplatform diagnostische opstartcodes tonen. Voorkom elektrostatische schade en sluit niets aan tijdens bedrijf tenzij specifiek veilig voorgeschreven door fabrikant.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT013",
-    "tekst": "Dit is de USB-spanningsmeter. Bedoeld voor: USB-spanning meten. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "USB-spanningsmeter. Een USB-meter toont bij compatibele aansluitingen USB-spanning en opgenomen stroom. Gebruik alleen geschikte goedgekeurde USB-apparatuur binnen het opgegeven bereik; niet aan netspanning.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT014",
-    "tekst": "Dit is de ESD-tester. Bedoeld voor: ESD-middelen controleren. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "ESD-tester. Een geschikte ESD-tester controleert de betreffende polsband, schoen of aardverbinding volgens het ESD-protocol. Volg het lokale ESD-protocol; een ESD-tester is geen beschermingsmiddel tegen netspanning.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT015",
-    "tekst": "Dit is de Perslucht. Bedoeld voor: stof uit apparatuur verwijderen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Perslucht. Een geschikte spuitbus kan gecontroleerd stof losblazen volgens de apparatuurfabrikant. Sommige gasproducten zijn brandbaar. Richt nooit op personen of hete bronnen; werk geventileerd en met toestemming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT016",
-    "tekst": "Dit is de Elektrische luchtblazer. Bedoeld voor: stof wegblazen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "Elektrische luchtblazer. Een geschikte elektrische blower creëert een luchtstroom om los stof te verwijderen. Werk op veilig vrijgegeven apparatuur, voorkom oogletsel en verspreiding van stof.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT017",
-    "tekst": "Dit is de ESD-polsband. Bedoeld voor: elektrostatische ontlading beperken. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "ESD-polsband. De polsband helpt elektrostatische lading beheerst af te voeren via een geschikt ESD-systeem. Werk met losse, veilige oefenonderdelen en volg het ESD- en veiligheidsprotocol van de werkplaats.",
     "status": "concept"
   },
   {
     "gereedschap_id": "ICT018",
-    "tekst": "Dit is de ESD-mat. Bedoeld voor: elektronica tegen statische ontlading beschermen. Oefen onder toezicht waar nodig; controleer de werkplek.",
+    "tekst": "ESD-mat. Een geschikte ESD-mat vormt onderdeel van een beschermde werkplek voor elektronica. Werk met losse, veilige oefenonderdelen en volg het ESD- en veiligheidsprotocol van de werkplaats.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET001",
-    "tekst": "Dit is de RJ45-krimptang. Bedoeld voor: RJ45-connectoren monteren. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "RJ45-krimptang. Met een passende krimptang wordt een compatibele RJ45-connector op een netwerkkabel gemonteerd. Oefen alleen op losse, niet-aangesloten oefenmaterialen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET002",
-    "tekst": "Dit is de LSA-tang. Bedoeld voor: aders in LSA-contacten plaatsen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "LSA-tang. Het gereedschap drukt een ader in het passende LSA-contact. Oefen alleen op losse, niet-aangesloten oefenmaterialen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET003",
-    "tekst": "Dit is de Netwerkkabelstripper. Bedoeld voor: kabelmantel verwijderen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Netwerkkabelstripper. De stripper snijdt de buitenmantel van passende netwerkkabel gecontroleerd in. Gebruik alleen losgekoppelde oefenkabels en bescherm vingers tegen het mes.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET004",
-    "tekst": "Dit is de Netwerkkabelschaar. Bedoeld voor: netwerkkabel knippen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Netwerkkabelschaar. Een kabelschaar knipt passende kabels zonder de uiteinden onnodig te vervormen. Werk uitsluitend met losgekoppelde oefenkabels en houd vingers uit de bek.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET005",
-    "tekst": "Dit is de Glasvezelstripper. Bedoeld voor: glasvezelcoating verwijderen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Glasvezelstripper. De precisieopeningen verwijderen specifieke lagen van een glasvezel zonder de vezel opzettelijk te breken. Draag passende oogbescherming, kijk nooit in vezeluiteinden en verzamel scherpe vezelresten in een geschikte gesloten afvalhouder.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET006",
-    "tekst": "Dit is de Cleaver. Bedoeld voor: glasvezel nauwkeurig splijten. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Cleaver. Een cleaver maakt een gecontroleerd breukvlak aan het uiteinde van een geschikte glasvezel. Geen zelfstandig werk met scherpe glasvezelresten. Draag oogbescherming, nooit in de vezel kijken.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET007",
-    "tekst": "Dit is de Glasvezellasmachine. Bedoeld voor: glasvezels verbinden. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Glasvezellasmachine. De fusion splicer lijnt geschikte vezeluiteinden uit en maakt een lasverbinding volgens het ingestelde programma. Uitsluitend bevoegde begeleide demonstratie. Bescherm ogen tegen vezelresten en houd handen weg van elektroden en hete delen.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET008",
-    "tekst": "Dit is de Glasvezelreiniger. Bedoeld voor: connectoren reinigen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Glasvezelreiniger. Een compatibele connectorreiniger verwijdert verontreiniging van een optisch connectoroppervlak. Nooit in een connector kijken. Laat afwezigheid van optisch vermogen door de docent controleren.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET009",
-    "tekst": "Dit is de Kabelbindertang. Bedoeld voor: kabelbinders afwerken. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Kabelbindertang. De kabelbindertang spant en knipt passende bundelbanden volgens een gecontroleerde instelling. Houd vingers buiten knipgedeelte en gebruik passende oogbescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET010",
-    "tekst": "Dit is de Labelprinter. Bedoeld voor: kabels labelen. Werk uitsluitend spanningsloos; kijk nooit in glasvezeluiteinden.",
+    "tekst": "Labelprinter. Een labelprinter maakt herkenbare identificatielabels voor kabels, poorten of materialen. Volg productinstructies en laat het snijmechanisme afgeschermd.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET011",
-    "tekst": "Dit is de Netwerkkabeltester. Bedoeld voor: aderverbindingen controleren. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Netwerkkabeltester. De tester controleert bij geschikte kabels de verbindingen tussen aders. Gebruik alleen losse, niet-aangesloten oefenmaterialen onder begeleiding.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET012",
-    "tekst": "Dit is de PoE-tester. Bedoeld voor: PoE-eigenschappen controleren. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "PoE-tester. Een compatibele PoE-tester controleert eigenschappen van een Power over Ethernet-aansluiting voor zover de meter die ondersteunt. Gebruik geen onbekende of beschadigde voedingen; alleen docentgecontroleerde apparatuur binnen het meetbereik.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET013",
-    "tekst": "Dit is de Netwerkkabelcertificeerder. Bedoeld voor: bekabeling certificeren. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Netwerkkabelcertificeerder. Een certificeerder meet specifieke kabelkenmerken en vergelijkt die met een gekozen norm en testconfiguratie. Gebruik alleen goedgekeurde, niet-actieve oefenlinks binnen de specificaties.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET014",
-    "tekst": "Dit is de Kabelzoeker. Bedoeld voor: kabels identificeren. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Kabelzoeker. Een geschikte kabelzoeker helpt een bepaalde kabel of aansluiting in een bekende bundel terugvinden. Gebruik alleen aansluitingen waarvoor de tester geschikt is, niet aan onbekende netspanning.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET015",
-    "tekst": "Dit is de Toongenerator. Bedoeld voor: zoeksignaal op kabel zetten. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Toongenerator. Een compatibele toongenerator brengt een herkenbaar zoeksignaal op een toegestane kabelverbinding. Sluit uitsluitend aan op door docent goedgekeurde verbindingen binnen de specificatie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET016",
-    "tekst": "Dit is de Inductieve probe. Bedoeld voor: zoeksignaal detecteren. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Inductieve probe. Een compatibele probe detecteert het zoeksignaal van een passende toongenerator zonder rechtstreeks adercontact. Verwar de probe niet met een spanningsdetector; werk niet aan onbekende actieve installaties.",
     "status": "concept"
   },
   {
     "gereedschap_id": "NET017",
-    "tekst": "Dit is de Optische vermogensmeter. Bedoeld voor: optisch vermogen meten. Geen werkzaamheden aan netspanning door ongeschoolde studenten.",
+    "tekst": "Optische vermogensmeter. De optische vermogensmeter meet optisch vermogen bij ondersteunde golflengtes en connectoren. Nooit in een vezel of connector kijken. Alleen geschikte docentgecontroleerde opstelling, gebruik vezelveiligheidsprotocol.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI001",
-    "tekst": "Dit is de Veiligheidsbril. Bedoeld voor: ogen beschermen. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Veiligheidsbril. Een geschikte bril beschermt de ogen tegen bepaalde rondvliegende deeltjes. Kies op basis van de risico-inschatting en het lokale werkplaatsprotocol. Controleer geschiktheid en conditie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI002",
-    "tekst": "Dit is de Gelaatsscherm. Bedoeld voor: gelaat beschermen. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Gelaatsscherm. Een geschikt scherm beschermt delen van het gezicht tegen bepaalde gevaren. Kies op basis van de risico-inschatting en het lokale werkplaatsprotocol. Controleer geschiktheid en conditie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI003",
-    "tekst": "Dit is de Gehoorbescherming. Bedoeld voor: gehoor beschermen. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Gehoorbescherming. Gehoorbescherming vermindert blootstelling aan lawaai wanneer correct geselecteerd en gedragen. Kies op basis van de risico-inschatting en het lokale werkplaatsprotocol. Controleer geschiktheid en conditie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI004",
-    "tekst": "Dit is de Werkhandschoenen. Bedoeld voor: handen bij geschikte klussen beschermen. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Werkhandschoenen. Geschikte handschoenen bieden bescherming tegen bepaalde handrisico's. Kies handschoenen volgens de risico-inschatting. Draag geen handschoenen bij draaiende machinedelen; volg het werkplaatsprotocol.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI005",
-    "tekst": "Dit is de Veiligheidsschoenen. Bedoeld voor: voeten beschermen. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Veiligheidsschoenen. Passende veiligheidsschoenen beschermen bij bepaalde voetrisico's. Kies op basis van de risico-inschatting en het lokale werkplaatsprotocol. Controleer geschiktheid en conditie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI006",
-    "tekst": "Dit is de Stofmasker. Bedoeld voor: inademing van geschikt stof beperken. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Stofmasker. Een passend ademhalingsbeschermingsmiddel vermindert blootstelling aan daarvoor geschikte deeltjes. Kies op basis van de risico-inschatting en het lokale werkplaatsprotocol. Controleer geschiktheid en conditie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI007",
-    "tekst": "Dit is de Werkplaatslamp. Bedoeld voor: werkplek verlichten. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Werkplaatslamp. Een lamp helpt het werkgebied zichtbaar maken. Kies op basis van de risico-inschatting en het lokale werkplaatsprotocol. Controleer geschiktheid en conditie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI008",
-    "tekst": "Dit is de Afzuiging. Bedoeld voor: stof bij de bron afvangen. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Afzuiging. Geschikte bronafzuiging helpt stof of dampen zo dicht mogelijk bij de bron af te vangen. Volg risico-inschatting en productinstructie; afzuiging vervangt niet automatisch andere bescherming.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI009",
-    "tekst": "Dit is de Kabelhaspel. Bedoeld voor: stroomvoorziening verlengen. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Kabelhaspel. De haspel biedt tijdelijke stroomvoorziening binnen zijn gebruiksgrenzen. Kies op basis van de risico-inschatting en het lokale werkplaatsprotocol. Controleer geschiktheid en conditie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI010",
-    "tekst": "Dit is de EHBO-koffer. Bedoeld voor: eerste hulp ondersteunen. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "EHBO-koffer. De EHBO-koffer bevat hulpmiddelen voor eerste hulp door daarvoor geïnstrueerde personen. Kies op basis van de risico-inschatting en het lokale werkplaatsprotocol. Controleer geschiktheid en conditie.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI011",
-    "tekst": "Dit is de Oogspoelfles. Bedoeld voor: ogen spoelen. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Oogspoelfles. Een geschikte oogspoelvoorziening maakt direct spoelen bij bepaalde oogincidenten mogelijk. Bij chemisch oogcontact onmiddellijk geschikte spoeling starten en hulp inschakelen volgens lokaal protocol en veiligheidsinformatieblad. Een klein flesje kan onvoldoende zijn.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI012",
-    "tekst": "Dit is de Brandblusser. Bedoeld voor: beginnende brand bestrijden indien veilig. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Brandblusser. Een geschikt en onderhouden blusmiddel kan een beginnende brand bestrijden als dat veilig en volgens training kan. Eigen veiligheid en vluchten eerst. Waarschuw en volg het BHV-protocol; bij daadwerkelijk brandgevaar 112 bellen. Alleen blussen wanneer veilig, passend en getraind.",
     "status": "concept"
   },
   {
     "gereedschap_id": "VEI013",
-    "tekst": "Dit is de Blusdeken. Bedoeld voor: geschikte kleine brand afdekken. Volg het veiligheidsprotocol van de werkplaats.",
+    "tekst": "Blusdeken. Een geschikte blusdeken kan volgens productinstructie en training bij bepaalde kleine brandincidenten worden gebruikt. Veiligheid en vluchtroute gaan voor. De Nederlandse Brandweer adviseert geen blusdeken bij vlam in de pan.",
     "status": "concept"
   }
 ]

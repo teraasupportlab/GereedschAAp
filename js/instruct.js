@@ -16,6 +16,8 @@ window.GereedschapInstruct=(()=>{
  // A small simulated zero offset makes a real zero operation meaningful.
  let calOffset=.20,calOpening=16,calInsertion=1,calZeroRect=null;
  const controls=window.GereedschapBediening||{};
+ const extra=window.GereedschapExtraModels||{};
+ const drawDemo=(canvas,id,st,p,options)=>extra[id]?window.GereedschapExtraDraw.draw(canvas,extra[id][st],p,options):window.GereedschapDemonstraties.draw(canvas,id,st,p,options);
  let motorValue=0,motorChoice='',placements=[0,0,0,0];
  function spec(){return current&&controls[current.id]?.[step]}
  function initMotor(){const m=spec();if(m){motorValue=m.from;motorChoice=m.choice;placements=[0,0,0,0]}}
@@ -33,7 +35,7 @@ window.GereedschapInstruct=(()=>{
   stopAnimation();const m=spec(),cv=root?.querySelector?.('#in-demo');if(!m||!cv)return;
   v=Math.min(m.max,Math.max(m.min,v));if(!Number.isFinite(v))return;
   if(current.id==='schroeven'&&step===1){const i=Number(motorChoice);if(choiceChanged)v=placements[i]*100;else placements[i]=v/100}
-  syncMotor(v);window.GereedschapDemonstraties.draw(cv,current.id,step,(v-m.min)/(m.max-m.min),{value:v,choice:motorChoice,placements:[...placements],manual:true});
+  syncMotor(v);drawDemo(cv,current.id,step,(v-m.min)/(m.max-m.min),{value:v,choice:motorChoice,placements:[...placements],manual:true});
  }
 
  const action=(n,a,extra='')=>'<button type="button" data-ins="'+esc(a)+'" '+extra+'>'+esc(n)+'</button>';
@@ -69,7 +71,7 @@ window.GereedschapInstruct=(()=>{
     opts={value:val,choice:motorChoice,placements:[...placements],manual:false,complete:p>=.999};
     syncMotor(val);
    }
-   const pos=window.GereedschapDemonstraties?.draw(canvas,id,st,p,opts);
+   const pos=drawDemo(canvas,id,st,p,opts);
    if(id==='schuifmaat')syncCal(pos);
   };
   if(typeof requestAnimationFrame!=='function'||window.matchMedia?.('(prefers-reduced-motion: reduce)').matches){draw(1);return}
@@ -88,8 +90,9 @@ window.GereedschapInstruct=(()=>{
  }
  function renderLesson(){
   initMotor();
+  const model=extra[current.id]?.[step];
   const [title,sub,text,tip]=current.steps[step],last=step===current.steps.length-1, all=current.steps.every((_,i)=>visited.has(i));
-  root.innerHTML='<div class="in-app in-lesson"><div class="in-header"><div class="in-title">'+action('← Lessen','back','class="in-back"')+'<div><h2>'+esc(current.title)+'</h2><p>'+esc(current.area)+' · '+esc(sub)+'</p></div></div><span class="in-status">Stap '+(step+1)+' / '+current.steps.length+'</span></div><div class="in-main"><section class="in-visual" aria-label="Demonstratie"><div class="in-visual-top"><span>Interactieve demonstratie · v22</span>'+action('↻ Opnieuw afspelen','replay','class="in-replay"')+'</div><canvas id="in-demo" width="800" height="380" role="img" aria-label="'+esc(title+'. '+text)+'">'+esc(text)+'</canvas><div class="in-tools">'+(current.id==='schuifmaat'?calControls():spec()?motorControls():current.tools.map(id=>'<div class="in-tool-chip">'+photo(id,'in-small-photo')+'<span>'+esc(lookup.get(id)?.naam||id)+'</span></div>').join(''))+'</div></section><section class="in-explanation"><div class="in-step-title"><img src="assets/mascotte/maartin.png" alt=""><h3>'+esc(title)+'</h3></div><p class="in-step-text">'+esc(text)+'</p><div class="in-tip"><strong>Let op</strong><p>'+esc(tip)+'</p></div>'+action(speaking?'■ Stop uitleg':'▶ Luister naar mAArtin',speaking?'stop':'speak','class="in-voice"')+'</section></div><div class="in-footer">'+action('‹ Vorige','prev',step===0?'disabled':'')+'<div class="in-steps" style="--in-step-count:'+current.steps.length+'" aria-label="Lesstappen">'+current.steps.map((s,i)=>action((i+1)+'. '+s[0],'step:'+i,'class="in-step '+(i===step?'on':'')+'" aria-current="'+(i===step?'step':'false')+'"')).join('')+'</div>'+(last?action(completed.has(current.id)?'✓ Bekeken':'Les afronden','finish','class="primary" '+(!all?'disabled':'')):action('Volgende ›','next','class="primary"'))+'</div></div>';
+  root.innerHTML='<div class="in-app in-lesson '+(model?'in-extra-lesson':'')+'"><div class="in-header"><div class="in-title">'+action('← Lessen','back','class="in-back"')+'<div><h2>'+esc(current.title)+'</h2><p>'+esc(current.area)+' · '+esc(sub)+'</p></div></div><span class="in-status">Stap '+(step+1)+' / '+current.steps.length+'</span></div><div class="in-main"><section class="in-visual" aria-label="Demonstratie"><div class="in-visual-top"><span>'+(model?'Interactief werkingsmodel · v23':'Interactieve demonstratie · v22')+'</span>'+action('↻ Opnieuw afspelen','replay','class="in-replay"')+'</div><canvas id="in-demo" width="800" height="380" role="img" aria-label="'+esc(title+'. '+text)+'">'+esc(text)+'</canvas><div class="in-tools">'+(current.id==='schuifmaat'?calControls():spec()?motorControls():current.tools.map(id=>'<div class="in-tool-chip">'+photo(id,'in-small-photo')+'<span>'+esc(lookup.get(id)?.naam||id)+'</span></div>').join(''))+'</div></section><section class="in-explanation"><div class="in-step-title">'+(model?photo(model.id,'in-model-photo'):'<img src="assets/mascotte/maartin.png" alt="">')+'<h3>'+esc(title)+'</h3></div><p class="in-step-text">'+esc(text)+'</p><div class="in-tip"><strong>Let op</strong><p>'+esc(tip)+'</p></div>'+action(speaking?'■ Stop uitleg':'▶ Luister naar mAArtin',speaking?'stop':'speak','class="in-voice"')+'</section></div><div class="in-footer">'+action('‹ Vorige','prev',step===0?'disabled':'')+'<div class="in-steps" style="--in-step-count:'+current.steps.length+'" aria-label="Lesstappen">'+current.steps.map((s,i)=>action((i+1)+'. '+s[0],'step:'+i,'class="in-step '+(i===step?'on':'')+'" aria-current="'+(i===step?'step':'false')+'"')).join('')+'</div>'+(last?action(completed.has(current.id)?'✓ Bekeken':'Les afronden','finish','class="primary" '+(!all?'disabled':'')):action('Volgende ›','next','class="primary"'))+'</div></div>';
   animate();
  }
  function render(){if(!active)return;current?renderLesson():renderList()}

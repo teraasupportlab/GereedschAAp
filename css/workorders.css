@@ -1,56 +1,55 @@
-/* GereedschAAp v12 · zakelijke werkorder, heldere gereedschapskeuze.
-   Binnen de bestaande 1000 × 500 werkplaats, zonder scrollen. */
-.wk-app{height:100%;display:flex;flex-direction:column;gap:8px;color:#eff8ff;font-size:13px;--wk-panel:#203c52;--wk-border:#7298b1aa;--wk-accent:#ffd18a;min-width:0}
-.wk-app h2{color:#ffdc9c!important;margin:0;font-size:23px;line-height:1.12;letter-spacing:-.4px;text-shadow:none!important}
-.wk-app p{margin:0;line-height:1.27}
-.wk-app button,.wk-app select{font:inherit}
-.wk-app button{border-radius:4px;padding:6px 9px}
-.wk-app h3{margin:0;font-size:14px;color:#d7eafa;font-weight:600;line-height:1.15}
-.wk-header{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
-.wk-header p{margin-top:4px;color:#c9e6f4;font-size:12px;line-height:1.2}
-.wk-filter{display:flex;flex-direction:column;gap:2px;color:#d1e7f2;font-size:10px;font-weight:600;flex-shrink:0}
-.wk-filter select{min-width:195px;padding:5px 8px;font-size:13px}
-.wk-list{display:flex;flex-direction:column;min-height:0;flex:1;background:#18344be8;border:1px solid var(--wk-border);border-radius:6px;overflow:hidden}
-.wk-row{display:grid;grid-template-columns:100px minmax(0,1fr) 91px;align-items:center;text-align:left;gap:11px;width:100%;padding:5px 10px}
-.wk-list-head{min-height:25px;font-size:10px;color:#bcd9e9;font-weight:700;text-transform:uppercase;letter-spacing:.35px;background:#1a3b54;border-bottom:1px solid #81b9d1a0}
-.wk-app .wk-order{flex:1;min-height:30px;border:0;border-radius:0;border-bottom:1px solid #7fa8bd38;background:#254159;box-shadow:none;padding:3px 10px}
-.wk-app .wk-order:nth-child(even){background:#2b4d65}
-.wk-app .wk-order:hover{background:#38637b;box-shadow:inset 4px 0 0 #ffc180}
-.wk-id{font:600 12px monospace;color:#d1edf9}
-.wk-order-info{display:flex;flex-direction:column;min-width:0;gap:1px;line-height:1.1}
-.wk-order-info strong{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.wk-order-info small{color:#b9d8e9;font-size:10px}
-.wk-status{font-size:11px;font-weight:600;text-align:center;padding:3px 6px;border:1px solid #8eacbf74;border-radius:4px;background:#18354c;color:#e3eff7}
+/* GereedschAAp · Werkbank v24: zelfde vaste indeling en twee bladerbalken als de Gereedschapswijzer. */
+.wk-app{height:100%;display:grid;grid-template-rows:minmax(0,1fr) 91px 39px;gap:7px;min-width:0;min-height:0;color:#eaf8ff;font-size:13px}
+.wk-app p{margin:0}
+.wk-app button{font:inherit}
+.wk-app button:focus-visible,.wk-feedback:focus-visible{outline:2px solid #fff;outline-offset:1px}
+.wk-top{display:grid;grid-template-columns:211px minmax(0,1fr);gap:10px;min-height:0;min-width:0}
+.wk-picture,.wk-description{border:1px solid #8cc9df9c;border-radius:6px;min-height:0;min-width:0;background:linear-gradient(140deg,#234b62e8,#183247ee);box-shadow:0 3px 12px #0e2d536d}
+.wk-picture{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:7px;overflow:hidden}
+.wk-large-photo{width:187px;height:187px;aspect-ratio:1;max-width:100%;max-height:calc(100% - 44px);flex-shrink:1;border:1px solid #b5dce9;border-radius:5px;background:#d8e4e9 center/contain no-repeat;display:block}
+.wk-neutral-scene{background-image:url(../assets/achtergronden/werkbank-neon.png);background-size:cover;background-position:center}
+.wk-image-meta{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:20px;flex-shrink:0;padding:0 3px}
+.wk-id{font:700 12px Arial,sans-serif;color:#d1edf9}
+.wk-status{font-size:10px;font-weight:600;line-height:1;text-align:center;padding:4px 7px;border:1px solid #8eacbf74;border-radius:4px;background:#18354c;color:#e3eff7}
 .wk-status.correct{color:#c1f5df;background:#255b51;border-color:#72cbac8a}
 .wk-status.viewed{color:#ffe0a2;background:#594b33;border-color:#e4b46d8f}
-.wk-list-bottom{display:flex;align-items:center;justify-content:space-between;color:#deeffb;font-size:12px;min-height:30px}
-.wk-title{display:flex;gap:9px;align-items:center;min-width:0}
-.wk-title>div{min-width:0}
-.wk-task h2{font-size:21px}
-.wk-app .wk-back{flex-shrink:0;font-size:11px;white-space:nowrap}
-.wk-position{font-size:13px;color:#cce9f8;font-weight:600;white-space:nowrap}
-.wk-grid{display:grid;grid-template-columns:248px minmax(0,1fr);gap:10px;flex:1;min-height:0}
-.wk-ticket,.wk-pick{border:1px solid var(--wk-border);border-radius:6px;background:linear-gradient(140deg,#294b62ed,#182e46ee);box-shadow:0 3px 10px #142b403b;padding:10px;min-width:0;min-height:0}
-.wk-ticket{display:flex;flex-direction:column;gap:7px;overflow:hidden}
-.wk-ticket h3{font-size:14px;color:#ffdc9c}
-.wk-ticket p{font-size:14px;line-height:1.27;color:#f2faff}
-.wk-scene{flex:1;min-height:0;max-height:102px;aspect-ratio:1;align-self:center;border:1px solid #a3c6d8;border-radius:4px;background-color:#b4d2e0;background-repeat:no-repeat}
-.wk-pick{display:flex;flex-direction:column;gap:7px}
-.wk-pick h3{font-size:13px;line-height:15px}
-.wk-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:7px;flex:1;min-height:0}
-.wk-app .wk-tool{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:0;min-width:0;padding:4px 3px;background:#25465e;color:#f4fbff;border:1px solid #85a9bc9c;box-shadow:none}
-.wk-tool-photo{height:52px;width:52px;flex-shrink:0;display:block;border:1px solid #b6d3e2;border-radius:4px;background:#d9e4eb center/contain no-repeat}
-.wk-tool>span:last-child{font-size:12px;line-height:1.12;font-weight:600;text-align:center;overflow-wrap:anywhere;min-height:26px;display:grid;align-content:center}
-.wk-tool.wk-missing,.wk-missing{font-size:10px;display:grid;place-items:center;color:#24415d}
-.wk-app .wk-tool.picked{background:#385d72;border:2px solid #ffd18a;padding:3px 2px;box-shadow:0 0 10px #ffbd8350}
-.wk-app .wk-tool.right{background:#285e51;border:2px solid #98f4c7;padding:3px 2px;opacity:1}
-.wk-app .wk-tool.wrong{background:#653b43;border:2px solid #ffab99;padding:3px 2px}
+.wk-progress{font-size:11px;color:#c7e4f2;line-height:1.05;flex-shrink:0}
+.wk-description{display:flex;flex-direction:column;gap:2px;padding:7px 9px;overflow:hidden}
+.wk-title{display:flex;align-items:center;justify-content:space-between;gap:7px;min-width:0;flex-shrink:0}
+.wk-app .wk-title h2{color:#b4f4ff!important;font-size:19px;line-height:1.08;margin:0;font-weight:700;letter-spacing:-.3px;overflow-wrap:anywhere;min-width:0;text-shadow:0 0 10px #65e9ff44!important}
+.wk-position{color:#b9dbe9;font-size:11px;font-weight:600;white-space:nowrap;flex-shrink:0}
+.wk-client{color:#b8d7e7;font-size:10px;line-height:1.1;flex-shrink:0}
+.wk-task-text{font-size:13px;line-height:1.16;color:#f2faff;flex-shrink:0}
+.wk-tools{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;height:65px;min-height:65px;flex-shrink:0;margin-top:1px}
+.wk-app .wk-tool{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1px;min-width:0;min-height:0;padding:1px;background:#25465e;color:#f4fbff;border:1px solid #85a9bc9c;box-shadow:none;border-radius:4px}
+.wk-tool-photo{width:30px;height:30px;flex-shrink:0;display:block;border:1px solid #b6d3e2;border-radius:3px;background:#d9e4eb center/contain no-repeat}
+.wk-tool-label{font-size:9.5px;line-height:1.03;font-weight:600;text-align:center;overflow-wrap:anywhere;max-width:100%;min-height:20px;display:grid;align-content:center}
+.wk-app .wk-tool.picked{background:#385d72;border:1px solid #ffd18a;box-shadow:0 0 8px #ffbd8350,inset 0 0 0 1px #ffd18a}
+.wk-app .wk-tool.right{background:#285e51;border:1px solid #98f4c7;box-shadow:inset 0 0 0 1px #98f4c7;opacity:1}
+.wk-app .wk-tool.wrong{background:#653b43;border:1px solid #ffab99;box-shadow:inset 0 0 0 1px #ffab99}
 .wk-app .wk-tool:disabled:not(.right){opacity:.58}
-.wk-actions{display:flex;align-items:center;gap:6px;min-height:30px}
-.wk-app .wk-actions button{white-space:nowrap;font-size:12px;padding:6px 8px}
-.wk-selected{font-size:11px;color:#f5d6a5;margin-left:auto;max-width:245px;text-align:right;line-height:1.1}
-.wk-feedback{font-size:12px;line-height:1.25;color:#eff8ff;border:1px solid #7fb2ce6b;border-left:3px solid #f4c27c;background:#20384fe9;border-radius:4px;padding:6px 9px;min-height:39px;display:flex;align-items:center}
+.wk-missing{font-size:8px;display:grid;place-items:center;color:#24415d}
+.wk-feedback{flex:1;min-height:22px;overflow:auto;scrollbar-width:thin;scrollbar-color:#75bdd4 #1a364c;font-size:12px;line-height:1.17;color:#eff8ff;border:1px solid #7fb2ce6b;border-left:3px solid #f4c27c;background:#20384fe9;border-radius:4px;padding:3px 6px}
 .wk-feedback.good{color:#d4ffea;border-left-color:#8ae5bd;background:#245047}
 .wk-feedback.retry{color:#ffe1d7;border-left-color:#ffae90;background:#543d4be6}
 .wk-feedback.hint{color:#ffe8b6}
+.wk-actions{display:flex;align-items:stretch;gap:5px;height:23px;flex-shrink:0}
+.wk-app .wk-actions button{white-space:nowrap;font-size:11px;padding:2px 6px;line-height:1;border-radius:4px}
+.wk-actions button:first-child{min-width:92px}
+.wk-thumbnails,.wk-groups{display:flex;align-items:stretch;gap:6px;min-width:0;min-height:0;background:linear-gradient(120deg,#1d4058ed,#1c344fef);border:1px solid #76b8ce8f;border-radius:5px;padding:4px;box-shadow:0 3px 8px #1730495c}
+.wk-app .wk-arrow{width:27px;min-width:27px;flex-shrink:0;padding:0;display:grid;place-items:center;border-radius:4px;background:#244d66;color:#bcf3ff;font-size:27px;line-height:1;text-shadow:0 0 8px #70d9ff7d}
+.wk-app .wk-arrow:disabled{opacity:.34}
+.wk-thumb-list{flex:1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;min-width:0;min-height:0}
+.wk-app .wk-thumb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:2px;border-radius:4px;min-width:0;min-height:0;background:#254b64;color:#eafbff;border:1px solid #77adc295;box-shadow:none}
+.wk-thumb-photo{width:35px;height:35px;border:1px solid #b5dce9;border-radius:3px;background-color:#d8e4e9;background-repeat:no-repeat;display:block;flex-shrink:0}
+.wk-thumb-id{font-size:9px;line-height:1;font-weight:600;color:#c7e3ed}
+.wk-thumb-done{color:#a7ffcf}
+.wk-thumb-seen{color:#ffd18a}
+.wk-thumb-label{font-size:9px;line-height:1.03;font-weight:600;min-height:18px;text-align:center;overflow-wrap:anywhere;display:flex;align-items:center;justify-content:center;max-width:100%;max-height:27px;overflow:hidden}
+.wk-app .wk-thumb.on,.wk-app .wk-group.on{border-color:#99edff;background:linear-gradient(145deg,#467894,#2f5e79);box-shadow:0 0 9px #67e1ff75,inset 0 0 0 1px #b4f4ff5d;color:#fff}
+.wk-groups{gap:5px}
+.wk-app .wk-all{min-width:84px;flex-shrink:0;padding:2px 5px;font-weight:700;font-size:10px;border-radius:4px;background:linear-gradient(125deg,#ffe49c,#ffb655);border-color:#ffe6ad;color:#2d221b}
+.wk-app .wk-all:hover,.wk-app .wk-all.on{background:#ffdf8a;border-color:#fff1b7;color:#251b14;box-shadow:0 0 9px #ffcb6e80}
+.wk-group-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;flex:1;min-width:0}
+.wk-app .wk-group{padding:1px 3px;border-radius:4px;font-size:10.5px;line-height:1.08;overflow-wrap:anywhere;min-width:0;font-weight:700;box-shadow:none}
 @media(prefers-reduced-motion:reduce){.wk-app button{transition:none}}

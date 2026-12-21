@@ -1,0 +1,38 @@
+/* GereedschAAp · v13: vaste gereedschapswand met twee horizontale balken. */
+.wall-app{height:100%;display:grid;grid-template-rows:minmax(0,1fr) 91px 39px;gap:7px;min-width:0;min-height:0;color:#eaf8ff;font-size:13px}
+.wall-app button,.wall-app input{font:inherit}
+.wall-app button:focus-visible,.wall-app input:focus-visible,.wall-copy:focus-visible{outline:2px solid #fff;outline-offset:1px}
+.wall-top{display:grid;grid-template-columns:211px minmax(0,1fr);gap:10px;min-height:0;min-width:0}
+.wall-picture,.wall-description{border:1px solid #8cc9df9c;border-radius:6px;min-height:0;min-width:0;background:linear-gradient(140deg,#234b62e8,#183247ee);box-shadow:0 3px 12px #0e2d536d}
+.wall-picture{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:7px;overflow:hidden}
+.wall-large-photo,.wall-empty-photo{width:187px;height:187px;max-width:100%;max-height:calc(100% - 30px);aspect-ratio:1;flex-shrink:1;border:1px solid #b5dce9;border-radius:5px;background:#d8e4e9 center/contain no-repeat;display:block;object-fit:contain;overflow:hidden}
+.wall-empty-photo{background:radial-gradient(ellipse at center,#70c7dd28,#23445855);border:0;display:grid;place-items:center}
+.wall-empty-photo img{width:100%;height:100%;object-fit:contain}
+.wall-picture-controls{display:flex;justify-content:center;gap:5px;height:26px;flex-shrink:0;width:100%}
+.wall-app .wall-picture-controls button{flex:1;padding:3px 5px;line-height:1.1;font-size:11px;border-radius:4px;white-space:nowrap}
+.wall-done[aria-pressed=true]{color:#a7ffcf;border-color:#76dfb1}
+.wall-description{display:flex;flex-direction:column;padding:8px 10px 7px;gap:5px;overflow:hidden}
+.wall-title{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-shrink:0}
+.wall-app .wall-title h2{color:#b4f4ff!important;font-size:20px;line-height:1.1;margin:0;font-weight:700;letter-spacing:-.3px;overflow-wrap:anywhere;min-width:0;text-shadow:0 0 10px #65e9ff44!important}
+.wall-title input{width:140px;min-width:0;flex-shrink:0;font-size:11px;border-radius:4px;padding:5px 6px;background:#173b54;color:#f2fbff;border:1px solid #79b4cb91}
+.wall-title input::placeholder{color:#c0dce9}
+.wall-copy{min-height:0;flex:1;overflow:auto;scrollbar-width:thin;scrollbar-color:#75bdd4 #1a364c;color:#f0f8fc;line-height:1.24;font-size:13px}
+.wall-copy p{font-size:inherit;line-height:inherit;margin:0 0 3px}
+.wall-copy strong{font-weight:700;color:#9be9ff}
+.wall-copy p:last-child{margin-bottom:0}
+.wall-copy .wall-instruction{font-size:15px;margin-top:12px}
+.wall-thumbnails,.wall-groups{display:flex;align-items:stretch;gap:6px;min-width:0;min-height:0;background:linear-gradient(120deg,#1d4058ed,#1c344fef);border:1px solid #76b8ce8f;border-radius:5px;padding:4px;box-shadow:0 3px 8px #1730495c}
+.wall-app .wall-arrow{width:27px;min-width:27px;flex-shrink:0;padding:0;display:grid;place-items:center;border-radius:4px;background:#244d66;color:#bcf3ff;font-size:27px;line-height:1;text-shadow:0 0 8px #70d9ff7d}
+.wall-app .wall-arrow:disabled{opacity:.34}
+.wall-thumb-list{flex:1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;min-width:0;min-height:0}
+.wall-app .wall-thumb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:2px 2px 3px;border-radius:4px;min-width:0;min-height:0;background:#254b64;color:#eafbff;border:1px solid #77adc295;box-shadow:none}
+.wall-thumb-photo{width:47px;height:47px;border:1px solid #b5dce9;border-radius:3px;background:#d8e4e9 center/contain no-repeat;display:block;object-fit:contain;flex-shrink:0}
+.wall-no-photo{display:grid;place-items:center;text-align:center;color:#32556a;font-size:10px}
+.wall-thumb-label{font-size:9.5px;line-height:1.05;font-weight:600;min-height:20px;text-align:center;overflow-wrap:anywhere;display:flex;align-items:center;justify-content:center;max-width:100%}
+.wall-app .wall-thumb.on,.wall-app .wall-group.on{border-color:#99edff;background:linear-gradient(145deg,#467894,#2f5e79);box-shadow:0 0 9px #67e1ff75,inset 0 0 0 1px #b4f4ff5d;color:#fff}
+.wall-no-results{grid-column:1/-1;align-self:center;text-align:center;margin:0;color:#c0dce9}
+.wall-groups{gap:5px}
+.wall-app .wall-toggle{min-width:84px;flex-shrink:0;padding:2px 5px;font-weight:700;font-size:10px;border-radius:4px;background:#3d456a;border-color:#b4aceb92;color:#eeeaff}
+.wall-group-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;flex:1;min-width:0}
+.wall-app .wall-group{padding:1px 3px;border-radius:4px;font-size:11.5px;line-height:1.08;overflow-wrap:anywhere;min-width:0;font-weight:700;box-shadow:none}
+@media(prefers-reduced-motion:reduce){.wall-app button{transition:none}}

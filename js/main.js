@@ -11,7 +11,7 @@ const fields=[['Waarom','waarom'],['Wanneer','wanneer'],['Hoe','werkwijze'],['Ve
 let lookup = new Map(),quizMode='text';
 function stopSpeech(){if('speechSynthesis' in window)speechSynthesis.cancel()}
 function updateProgress(){document.getElementById('progress').textContent=done.size+' / '+tools.length+' bekeken'}
-function go(v){stopSpeech();window.GereedschapBench?.leave();view=v;page=0;current=null;quiz=null;task=null;selected.clear();taskFeedback='';material=null;bench=null;render()}
+function go(v){stopSpeech();window.GereedschapBench?.leave();window.GereedschapWall?.leave();view=v;page=0;current=null;quiz=null;task=null;selected.clear();taskFeedback='';material=null;bench=null;render()}
 function category(){return '<select id="cat" aria-label="Categorie"><option value="">Alle categorieën</option>'+cats.map(c=>'<option value="'+esc(c.id)+'" '+(cat===c.id?'selected':'')+'>'+esc(c.naam)+' ('+c.aantal+')</option>').join('')+'</select>'}
 function pager(n,size){return '<div class="pager">'+btn('← Vorige','prev',page===0?'disabled':'')+'<span>Pagina '+(n?page+1:0)+' / '+Math.ceil(n/size)+'</span>'+btn('Volgende →','next',(page+1)*size>=n?'disabled':'')+'</div>'}
 function photo(t,small=false){
@@ -26,6 +26,7 @@ function render(){
   const tiles=[['Gereedschapswand',tools.length+' gereedschappen ontdekken','catalog'],['Instructieruimte','Waarom, wanneer en hoe','instruct'],['Werkbank','48 realistische gereedschapskeuzes','bench'],['Toetsruimte','Oefen je kennis','quiz'],['Gereedschapskoffer','Kies gereedschap voor een klus','tasks'],['Magazijn','Materialen en bevestiging','stock'],['Mijn voortgang','Bekijk wat je hebt geleerd','progress']];
   el.innerHTML='<div class="home-hero"><div><h2>Welkom bij mAArtin</h2><p>Kies een onderdeel van de werkplaats en leer met het juiste gereedschap werken.</p></div><img class="home-robot" src="assets/mascotte/maartin.png" alt="mAArtin"></div><div class="tiles">'+tiles.map(([n,d,v])=>'<button data-action="go:'+v+'">'+esc(n)+'<small>'+esc(d)+'</small></button>').join('')+'</div>';return;
  }
+ if(view==='catalog'&&window.GereedschapWall){window.GereedschapWall.mount(el,tools,cats,{isDone:id=>done.has(id),markDone:id=>{done.add(id);writeLocal('gereedschaap.done',[...done]);updateProgress()}});return}
  if(view==='catalog'||view==='instruct'){
   if(current){
    const f=fields[tab][1], value=current[f];

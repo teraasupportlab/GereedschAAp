@@ -1,0 +1,289 @@
+/* GereedschAAp – Neon Workshop v7
+   Visuele laag bovenop de bestaande 1000 × 500 CSS. Geen externe fonts,
+   scripts of assets nodig. Neoneffecten zijn rustig; geen knipperlichten. */
+:root {
+  --yellow:#ffe24a;
+  --yellow2:#ffb84b;
+  --panel:#203d52;
+  --line:#4c8198;
+  --text:#f4fbff;
+  --muted:#c0d8e6;
+  --cyan:#56e8ff;
+  --blue:#92baff;
+  --green:#77ffc2;
+  --pink:#ff9bd0;
+  --purple:#c8a9ff;
+  --orange:#ffbd83;
+  --accent:#56e8ff;
+  --accent-rgb:86 232 255;
+  color-scheme:dark;
+}
+body {
+  background:
+    radial-gradient(ellipse at 18% 20%,#176a873d,transparent 58%),
+    radial-gradient(ellipse at 86% 85%,#763ea536,transparent 58%),
+    linear-gradient(140deg,#18374b,#0d1d30 68%);
+}
+#frame{
+  border-color:#579bb3;
+  background:linear-gradient(140deg,#244a60,#172e46);
+  box-shadow:0 0 0 1px #2c7d9d80,0 0 25px #36c7ff2c,0 22px 65px #030e24b3;
+}
+/* De navigatie bepaalt de accentkleur van de actieve ruimte. */
+#frame:has(nav [data-view="home"].active) {--accent:var(--yellow);--accent-rgb:255 226 74}
+#frame:has(nav [data-view="catalog"].active) {--accent:var(--cyan);--accent-rgb:86 232 255}
+#frame:has(nav [data-view="instruct"].active) {--accent:var(--blue);--accent-rgb:146 186 255}
+#frame:has(nav [data-view="bench"].active) {--accent:var(--orange);--accent-rgb:255 189 131}
+#frame:has(nav [data-view="quiz"].active) {--accent:var(--pink);--accent-rgb:255 155 208}
+#frame:has(nav [data-view="tasks"].active) {--accent:var(--purple);--accent-rgb:200 169 255}
+#frame:has(nav [data-view="stock"].active) {--accent:var(--green);--accent-rgb:119 255 194}
+#frame:has(nav [data-view="progress"].active) {--accent:var(--yellow);--accent-rgb:255 226 74}
+
+.topbar{
+  background:linear-gradient(111deg,#244e62 0%,#1b3852 48%,#283959 100%);
+  border-bottom:0;
+  box-shadow:0 3px 15px #101f38a8;
+}
+.topbar::after{
+  content:"";
+  position:absolute;
+  height:3px;
+  inset:auto 0 0;
+  background:linear-gradient(90deg,#56e8ff 0%,#8feeff 26%,#ffe24a 56%,#ffb96a 80%,#be91ff 100%);
+  box-shadow:0 0 12px #61e7ff99;
+  pointer-events:none;
+}
+.brand{color:#f7fdff;text-shadow:0 0 13px #72e9ff3a}
+.brand span{color:var(--yellow);text-shadow:0 0 12px #ffe24a80}
+.brand-sub{color:#cce7f3;border-left-color:#75bad17d}
+.home-link{color:var(--cyan);text-shadow:0 0 10px #56e8ff8c}
+#progress{
+  color:#e7faff;
+  padding:5px 9px;
+  border-radius:5px;
+  background:#102f476e;
+  border:1px solid #65d8ff63;
+}
+footer{
+  background:linear-gradient(90deg,#16384c,#20354f);
+  border-top:1px solid #68c9e45c;
+  color:#d5eaf7;
+}
+
+/* Algemene knoppen / leesbare contrasten. */
+button,.button,select,input{
+  color:var(--text);
+  border-color:#5786a1;
+  background:linear-gradient(145deg,#30576f,#233d56);
+  box-shadow:inset 0 1px 0 #d9f9ff12;
+}
+button,.button{
+  transition:background .16s ease,border-color .16s ease,box-shadow .16s ease,color .16s ease;
+}
+button:hover:not(:disabled),.button:hover{
+  border-color:var(--accent);
+  background:linear-gradient(135deg,#3b657f,#2b4867);
+  box-shadow:0 0 10px rgb(var(--accent-rgb) / .26),inset 0 0 15px rgb(var(--accent-rgb) / .09);
+}
+button.active,.primary{
+  background:linear-gradient(115deg,#fff1a0,var(--yellow) 62%,#ffc760);
+  color:#202635;
+  border-color:#ffeb8c;
+  box-shadow:0 0 14px #ffe24a50,inset 0 1px 0 #fff8ccac;
+}
+button.active:hover:not(:disabled),.primary:hover{
+  background:linear-gradient(115deg,#fff7c0,#fff08b);
+  color:#172435;
+  border-color:#fff8bc;
+  box-shadow:0 0 18px #ffe24a8c;
+}
+select option{background:#26435c;color:#f4fbff}
+select:focus,input:focus{border-color:var(--accent);outline:1px solid var(--accent)}
+input::placeholder{color:#bbd6e5}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{
+  outline:2px solid #fff;outline-offset:2px;
+  box-shadow:0 0 10px #56e8ff80;
+}
+button:disabled{box-shadow:none}
+
+/* Elke ruimte krijgt een herkenbare kleur, zowel in het menu als op de tegels. */
+nav{
+  background:linear-gradient(165deg,#234b60,#1d354c 70%,#27334d);
+  border-right:1px solid #6ed4f158;
+  box-shadow:inset -6px 0 18px #0e233a24;
+}
+nav button,.tiles button{--key:var(--cyan);--key-rgb:86 232 255}
+nav [data-view="home"]{--key:var(--yellow);--key-rgb:255 226 74}
+nav [data-view="catalog"],.tiles [data-action="go:catalog"]{--key:var(--cyan);--key-rgb:86 232 255}
+nav [data-view="instruct"],.tiles [data-action="go:instruct"]{--key:var(--blue);--key-rgb:146 186 255}
+nav [data-view="bench"],.tiles [data-action="go:bench"]{--key:var(--orange);--key-rgb:255 189 131}
+nav [data-view="quiz"],.tiles [data-action="go:quiz"]{--key:var(--pink);--key-rgb:255 155 208}
+nav [data-view="tasks"],.tiles [data-action="go:tasks"]{--key:var(--purple);--key-rgb:200 169 255}
+nav [data-view="stock"],.tiles [data-action="go:stock"]{--key:var(--green);--key-rgb:119 255 194}
+nav [data-view="progress"],.tiles [data-action="go:progress"]{--key:var(--yellow);--key-rgb:255 226 74}
+nav button{
+  background:linear-gradient(100deg,rgb(var(--key-rgb) / .13),#283e57 78%);
+  border:1px solid rgb(var(--key-rgb) / .39);
+  border-left:3px solid var(--key);
+  border-radius:5px;
+  color:#f1faff;
+  box-shadow:inset 3px 0 12px rgb(var(--key-rgb) / .07);
+}
+nav button:hover:not(:disabled){
+  background:linear-gradient(100deg,rgb(var(--key-rgb) / .29),#35516c);
+  border-color:var(--key);
+  box-shadow:0 0 10px rgb(var(--key-rgb) / .22);
+}
+nav button.active,nav button.active:hover{
+  border:1px solid var(--key);
+  border-left:4px solid #fff;
+  background:linear-gradient(105deg,#ecfaff,var(--key) 40%,var(--key));
+  color:#152334;
+  box-shadow:0 0 15px rgb(var(--key-rgb) / .38);
+}
+
+#content{
+  background:
+    radial-gradient(ellipse at 95% 0%,rgb(var(--accent-rgb) / .15),transparent 62%),
+    radial-gradient(ellipse at 5% 90%,#286b7c54,transparent 72%),
+    linear-gradient(135deg,#284b63,#203a55 58%,#253b56);
+}
+#content h2{
+  color:var(--accent);
+  text-shadow:0 0 11px rgb(var(--accent-rgb) / .22);
+}
+#content h3{color:#e4faff}
+.home-hero{
+  border:1px solid #77d7ed7a;
+  border-left:3px solid var(--cyan);
+  border-radius:8px;
+  background:
+    linear-gradient(90deg,#18364bed 0%,#264d66c7 48%,#16324d1c 100%),
+    url(../assets/achtergronden/werkplaats.png) center 48%/cover no-repeat;
+  box-shadow:0 0 15px #54dfff1b;
+  padding-right:190px;
+}
+.home-hero h2{color:#f8feff!important;text-shadow:0 0 13px #56e8ff69!important}
+.home-hero p{color:#e0f6ff;max-width:480px}
+.home-robot{filter:drop-shadow(0 0 10px #ffe24a63);opacity:1;height:140px;right:13px}
+.tiles{
+  grid-template-columns:repeat(12,minmax(0,1fr));
+  gap:9px;
+  padding-top:11px;
+}
+.tiles button{
+  grid-column:span 3;
+  position:relative;
+  border:1px solid rgb(var(--key-rgb) / .57);
+  border-left:4px solid var(--key);
+  background:
+    radial-gradient(ellipse at 100% 0%,rgb(var(--key-rgb) / .24),transparent 80%),
+    linear-gradient(125deg,#2c5069,#253d57);
+  color:var(--key);
+  box-shadow:inset 0 0 20px rgb(var(--key-rgb) / .06),0 0 9px rgb(var(--key-rgb) / .12);
+  text-shadow:0 0 9px rgb(var(--key-rgb) / .24);
+  padding:9px 10px;
+}
+.tiles button:nth-child(n+5){grid-column:span 4}
+.tiles button:hover:not(:disabled){
+  color:#fff;
+  border-color:var(--key);
+  background:linear-gradient(135deg,rgb(var(--key-rgb) / .27),#2c4965);
+  box-shadow:0 0 16px rgb(var(--key-rgb) / .34),inset 0 0 16px rgb(var(--key-rgb) / .17);
+}
+.tiles small{color:#e0f1fc;font-weight:400;text-shadow:none}
+
+/* Catalogus, instructies, toetsen, magazijn en opdrachten. */
+.tool-card,.items button,.answers button{
+  background:linear-gradient(140deg,#345c75,#27425e);
+  border-color:#5b8ca6;
+  box-shadow:inset 0 1px 0 #e7fbff0f;
+}
+.tool-card{border-left:3px solid rgb(var(--accent-rgb) / .75)}
+.tool-card:hover:not(:disabled){
+  border-color:var(--accent);
+  background:linear-gradient(140deg,#416d85,#2e4f69);
+  box-shadow:0 0 10px rgb(var(--accent-rgb) / .25);
+}
+.tool-card .thumb{border:1px solid #b2d8e3}
+.tool-photo{
+  border:1px solid var(--accent);
+  box-shadow:0 0 12px rgb(var(--accent-rgb) / .21);
+}
+.lesson,.stock-info,.task-feedback,.question{
+  background:
+    radial-gradient(ellipse at top right,rgb(var(--accent-rgb) / .12),transparent 73%),
+    linear-gradient(140deg,#244a61,#203951);
+  border:1px solid #5389a5;
+  border-left:3px solid var(--accent);
+  box-shadow:inset 0 0 15px #172e4b35;
+  border-radius:5px;
+}
+.question{padding:9px 12px}
+.tabs button.active,.items button.active{
+  background:var(--accent);
+  border-color:var(--accent);
+  color:#14283a;
+  box-shadow:0 0 12px rgb(var(--accent-rgb) / .35);
+}
+.tabs button.active:hover,.items button.active:hover{
+  background:linear-gradient(110deg,#f7fcff,var(--accent));
+  color:#14283a;
+}
+.warning{
+  background:linear-gradient(120deg,#5b4b38,#494050);
+  border-left-color:var(--yellow);
+  color:#fff3c6;
+  box-shadow:0 0 10px #ffd56012;
+}
+.good{color:#9fffd1}.bad{color:#ffc0d0}
+.answers button.correct,.answers button.correct:disabled{
+  background:linear-gradient(135deg,#266f5a,#255749);
+  border:2px solid #77ffc2;color:#fff;opacity:1;
+  box-shadow:0 0 11px #77ffc24a;
+}
+.answers button.incorrect,.answers button.incorrect:disabled{
+  background:linear-gradient(135deg,#7a4056,#60394e);
+  border:2px solid #ff9db7;color:#fff;opacity:1;
+  box-shadow:0 0 11px #ff9db72e;
+}
+.prg{accent-color:var(--accent)}
+.bench-stage{
+  border-color:#78c7e280;
+  background:
+    linear-gradient(0deg,#4a8da624 1px,transparent 1px) 0 0/24px 24px,
+    linear-gradient(90deg,#4a8da624 1px,transparent 1px) 0 0/24px 24px,
+    radial-gradient(ellipse,#3b6881,#223e58);
+  box-shadow:inset 0 0 24px #132f4590,0 0 13px rgb(var(--accent-rgb) / .13);
+}
+.bench-controls input{accent-color:var(--accent)}
+.bench-controls strong{color:var(--accent)}
+
+/* Startpagina: belichte werkplaats, goud en cyan rond het uitlegvlak. */
+.intro-stage{
+  background:
+    radial-gradient(ellipse at 83% 40%,#ffc65a21,transparent 42%),
+    radial-gradient(ellipse at 8% 15%,#25cfff25,transparent 60%),
+    linear-gradient(90deg,#183b56b8 0%,#163c559e 48%,#1e2c4812 100%),
+    url(../assets/achtergronden/werkplaats.png) center/cover no-repeat;
+}
+.intro-panel{
+  border:1px solid #7ae9ffb3;
+  border-top:3px solid var(--cyan);
+  background:linear-gradient(128deg,#2b536deb,#203a55f5);
+  box-shadow:0 0 18px #40d8ff49,0 10px 24px #12283a8f,inset 0 0 20px #70e4ff12;
+}
+.intro-panel h1{color:#f6fdff;text-shadow:0 0 12px #65e9ff55}
+.intro-list li::before{color:var(--green);text-shadow:0 0 9px #77ffc27a}
+.intro-lead{color:#eafaff}
+.intro-lead strong{color:var(--yellow);text-shadow:0 0 9px #ffe24a42}
+.intro-stage::after{
+  background:linear-gradient(90deg,var(--cyan),var(--yellow),var(--purple));
+  box-shadow:0 0 12px #56e8ff8e;
+}
+.intro-mascot{filter:drop-shadow(0 0 12px #ffdf786b) drop-shadow(0 10px 9px #12243791)}
+#intro-killroy{filter:drop-shadow(0 0 5px #ffe24a44)}
+
+@media(prefers-reduced-motion:reduce){
+  button,.button{transition:none}
+}

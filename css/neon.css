@@ -319,11 +319,10 @@ nav button.active,nav button.active:hover{
 #frame:has(nav [data-view="progress"].active) {
   --room-left:#7d5c2e;--room-mid:#4b5984;--room-right:#236b89;
 }
+/* V9: alleen de ruimte BUITEN het vaste 1000 x 500 scherm donkerder. */
 body {
   background:
-    radial-gradient(ellipse at 10% 12%,#15bde747,transparent 58%),
-    radial-gradient(ellipse at 88% 88%,#a154ed48,transparent 58%),
-    linear-gradient(130deg,#165a7c 0%,#1d386b 52%,#553779 100%);
+    radial-gradient(ellipse at 50% 48%,#101b2c 0%,#080d17 60%,#04060c 100%);
 }
 #content {
   background:

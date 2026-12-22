@@ -69,7 +69,22 @@ window.GereedschapKoffer=(()=>{
     const filtered=filt();toolPage=clamp(toolPage,filtered.length,PER_TOOL);catPage=clamp(catPage,cats().length,PER_CAT);
     const visible=filtered.slice(toolPage*PER_TOOL,(toolPage+1)*PER_TOOL);
     const cards=visible.map(t=>'<button type="button" data-kf="toggle:'+esc(t.id)+'" class="kf-tool '+(p.has(t.id)?'in-pack':'')+'" aria-pressed="'+p.has(t.id)+'" title="'+esc(t.naam+(p.has(t.id)?' uit de koffer halen':' in de koffer doen'))+'">'+pic(t)+'<span class="kf-tool-label">'+esc(t.naam)+'</span>'+(p.has(t.id)?'<span class="kf-in-pack" aria-hidden="true">In koffer</span>':'')+'</button>').join('');
-    const groups=cats().slice(catPage*PER_CAT,(catPage+1)*PER_CAT).map(c=>btn(c.naam,'cat:'+c.id,'class="kf-category '+(cat===c.id?'on':'')+'" aria-pressed="'+(cat===c.id)+'"')).join('');
+    const wraps={
+      'boren-en-bits':['Boren en','bits'],
+      'houtbewerking':['Hout-','bewerking'],
+      'metaalbewerking':['Metaal-','bewerking'],
+      'installatietechniek':['Installatie-','techniek'],
+      'elektrotechniek':['Elektro-','techniek'],
+      'computertechniek':['Computer-','techniek'],
+      'netwerktechniek':['Netwerk-','techniek'],
+      'kabelbeheer':['Kabelbeheer','& buis'],
+      'lijm':['Lijm & kit'],
+      'verbruik':['Verbruik &','onderhoud']
+    };
+    const groups=cats().slice(catPage*PER_CAT,(catPage+1)*PER_CAT).map(c=>{
+      const lines=wraps[c.id]||[c.naam];
+      return '<button type="button" data-kf="cat:'+esc(c.id)+'" class="kf-category '+(cat===c.id?'on':'')+'" aria-pressed="'+(cat===c.id)+'" aria-label="'+esc(c.naam)+'" title="'+esc(c.naam)+'">'+lines.map(line=>'<span class="kf-category-line" aria-hidden="true">'+esc(line)+'</span>').join('')+'</button>';
+    }).join('');
     return '<section class="kf-tool-bar" aria-label="'+(catalog==='materials'?'Beschikbare materialen':'Beschikbaar gereedschap')+'">'+arrow('toolprev','l',toolPage===0,catalog==='materials'?'Vorige materialen':'Vorige gereedschappen')+'<div class="kf-tools">'+(cards||'<p class="kf-none">Geen items gevonden.</p>')+'</div>'+arrow('toolnext','r',toolPage+1>=pages(filtered.length,PER_TOOL),catalog==='materials'?'Volgende materialen':'Volgende gereedschappen')+'</section>'+
       '<section class="kf-category-bar" aria-label="Categorieën">'+btn('Gereedschap','catalog:tools','class="kf-source '+(catalog==='tools'?'on':'')+'" aria-pressed="'+(catalog==='tools')+'"')+btn('Materialen','catalog:materials','class="kf-source materials '+(catalog==='materials'?'on':'')+'" aria-pressed="'+(catalog==='materials')+'"')+btn('Alles','all','class="kf-all '+(!cat?'on':'')+'" aria-pressed="'+!cat+'"')+arrow('catprev','l',catPage===0,'Vorige categorieën')+'<div class="kf-categories">'+groups+'</div>'+arrow('catnext','r',catPage+1>=pages(cats().length,PER_CAT),'Volgende categorieën')+'</section>';
   }

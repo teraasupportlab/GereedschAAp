@@ -2,155 +2,890 @@
   {
     "id": "MAT001",
     "naam": "Schroef",
-    "toepassing": "onderdelen bevestigen",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een bevestiger met een kop en schroefdraad die in materiaal of een passende draad grijpt.",
+    "toepassing": "Delen vastzetten zodat je ze vaak weer kunt losmaken.",
+    "keuze": "Kies het type draad, lengte, diameter, kop en aandrijfprofiel passend bij materiaal en verbinding.",
+    "varianten": [
+      "Verzonken kop",
+      "Cilinderkop",
+      "PH, PZ of Torx"
+    ],
+    "gereedschap_ids": [
+      "ALG003",
+      "ALG004",
+      "ALG005",
+      "ALG006",
+      "ALG022"
+    ],
+    "aandachtspunt": "Een passend profiel voorkomt beschadiging van de schroefkop.",
+    "afbeelding": {
+      "bestand": "bevestiging.png",
+      "rij": 0,
+      "kolom": 0
+    },
     "status": "concept"
   },
   {
     "id": "MAT002",
     "naam": "Spijker",
-    "toepassing": "hout verbinden",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een metalen pen met punt en kop, meestal zonder schroefdraad.",
+    "toepassing": "Houten onderdelen of lichte bevestigingen monteren.",
+    "keuze": "Kies lengte, dikte en kopvorm volgens de verbinding en het hout.",
+    "varianten": [
+      "Draadnagel",
+      "Staalspijker",
+      "Koploze spijker"
+    ],
+    "gereedschap_ids": [
+      "ALG001",
+      "ALG027"
+    ],
+    "aandachtspunt": "Een spijkerverbinding is niet hetzelfde als een demontabele schroefverbinding.",
+    "afbeelding": {
+      "bestand": "bevestiging.png",
+      "rij": 0,
+      "kolom": 1
+    },
     "status": "concept"
   },
   {
     "id": "MAT003",
     "naam": "Bout",
-    "toepassing": "demontabele verbinding",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een bevestiger met metrische draad, meestal gecombineerd met een moer of getapt gat.",
+    "toepassing": "Onderdelen mechanisch vastzetten, bijvoorbeeld een metalen frame.",
+    "keuze": "Let op diameter, draadspoed, lengte, kopvorm en de vereiste sterkteklasse.",
+    "varianten": [
+      "Zeskantbout",
+      "Inbusbout",
+      "Slotbout"
+    ],
+    "gereedschap_ids": [
+      "ALG011",
+      "ALG012",
+      "ALG014",
+      "ALG043",
+      "ALG045"
+    ],
+    "aandachtspunt": "Controleer de vereiste sleutelwijdte en eventuele specificatie voor het aanhaalmoment.",
+    "afbeelding": {
+      "bestand": "bevestiging.png",
+      "rij": 0,
+      "kolom": 2
+    },
     "status": "concept"
   },
   {
     "id": "MAT004",
     "naam": "Moer",
-    "toepassing": "boutverbinding",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een onderdeel met inwendige schroefdraad dat op een bout of draadeind past.",
+    "toepassing": "Een boutverbinding vastzetten.",
+    "keuze": "Diameter én draadspoed moeten overeenkomen; kies de uitvoering passend bij belasting.",
+    "varianten": [
+      "Zeskantmoer",
+      "Dopmoer",
+      "Vleugelmoer"
+    ],
+    "gereedschap_ids": [
+      "ALG011",
+      "ALG012",
+      "ALG041",
+      "ALG043"
+    ],
+    "aandachtspunt": "Een M8-moer past niet automatisch op iedere draad met een diameter van 8 mm.",
+    "afbeelding": {
+      "bestand": "bevestiging.png",
+      "rij": 1,
+      "kolom": 0
+    },
     "status": "concept"
   },
   {
     "id": "MAT005",
     "naam": "Sluitring",
-    "toepassing": "druk verdelen",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een platte metalen ring die onder een moer of boutkop ligt.",
+    "toepassing": "Contactdruk verdelen en de ondergrond beschermen tegen beschadiging.",
+    "keuze": "Kies de binnendiameter voor de bout en de buitendiameter voor het contactvlak.",
+    "varianten": [
+      "Vlakke ring",
+      "Carrosseriering",
+      "Kunststof ring"
+    ],
+    "gereedschap_ids": [
+      "ALG011",
+      "ALG012",
+      "ALG043"
+    ],
+    "aandachtspunt": "Een gewone sluitring borgt een verbinding niet op zichzelf.",
+    "afbeelding": {
+      "bestand": "bevestiging.png",
+      "rij": 1,
+      "kolom": 1
+    },
     "status": "concept"
   },
   {
     "id": "MAT006",
     "naam": "Borgring",
-    "toepassing": "onderdeel borgen",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een veerkrachtige ring of clip voor een groef in een as of boring.",
+    "toepassing": "Voorkomen dat bijvoorbeeld een lager of onderdeel axiaal verschuift.",
+    "keuze": "Kies een binnen- of buitenborgring en de maat die bij de groef hoort.",
+    "varianten": [
+      "Binnenborgring",
+      "Buitenborgring",
+      "E-clip"
+    ],
+    "gereedschap_ids": [
+      "ALG039"
+    ],
+    "aandachtspunt": "Een borgring is iets anders dan een gewone sluitring.",
+    "afbeelding": {
+      "bestand": "bevestiging.png",
+      "rij": 1,
+      "kolom": 2
+    },
     "status": "concept"
   },
   {
     "id": "MAT007",
     "naam": "Plug",
-    "toepassing": "bevestigen in geschikte wand",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een kunststof bevestigingshuls waarin een schroef zich kan vastzetten.",
+    "toepassing": "Een passende bevestiging in bijvoorbeeld metselwerk of beton.",
+    "keuze": "Kies de plug, bijbehorende schroef en boordiameter aan de hand van de ondergrond en productgegevens.",
+    "varianten": [
+      "Universele plug",
+      "Spreidplug"
+    ],
+    "gereedschap_ids": [
+      "ALG022",
+      "BOR003",
+      "BOR004",
+      "ALG004"
+    ],
+    "aandachtspunt": "Een plug voor massieve steen is niet per se geschikt voor een holle wand.",
+    "afbeelding": {
+      "bestand": "bevestiging.png",
+      "rij": 2,
+      "kolom": 0
+    },
     "status": "concept"
   },
   {
     "id": "MAT008",
     "naam": "Hollewandplug",
-    "toepassing": "bevestigen in holle wand",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een bevestiging die speciaal achter of in een hol wandmateriaal aangrijpt.",
+    "toepassing": "Een bevestiging in bijvoorbeeld een gipsplaatwand.",
+    "keuze": "Controleer plaatdikte, wandopbouw en opgegeven belasting; selecteer het passende type.",
+    "varianten": [
+      "Metalen hollewandanker",
+      "Tuimelplug",
+      "Gipsplaatplug"
+    ],
+    "gereedschap_ids": [
+      "ALG022",
+      "ALG004",
+      "ALG013"
+    ],
+    "aandachtspunt": "De eigenschappen van de wand bepalen welke bevestiging geschikt is.",
+    "afbeelding": {
+      "bestand": "bevestiging.png",
+      "rij": 2,
+      "kolom": 1
+    },
     "status": "concept"
   },
   {
     "id": "MAT009",
     "naam": "Keilbout",
-    "toepassing": "geschikte zware bevestiging",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een metalen spreidanker met bout of draadeind.",
+    "toepassing": "Een bevestiging in een geschikte massieve ondergrond.",
+    "keuze": "Kies uitsluitend op basis van ondergrond, benodigde prestaties en montagegegevens van het anker.",
+    "varianten": [
+      "Hulsanker",
+      "Spreidanker"
+    ],
+    "gereedschap_ids": [
+      "ELM002",
+      "BOR004",
+      "ALG012",
+      "ALG045"
+    ],
+    "aandachtspunt": "Gebruik geen veronderstelde draagkracht; raadpleeg de productspecificaties.",
+    "afbeelding": {
+      "bestand": "bevestiging.png",
+      "rij": 2,
+      "kolom": 2
+    },
     "status": "concept"
   },
   {
     "id": "MAT010",
     "naam": "Popnagel",
-    "toepassing": "plaatdelen verbinden",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een blindklinknagel met een huls en een trekpen.",
+    "toepassing": "Dunne platen aan elkaar verbinden als slechts één zijde goed bereikbaar is.",
+    "keuze": "Controleer diameter, klembereik en materiaalcombinatie.",
+    "varianten": [
+      "Aluminium",
+      "Staal",
+      "RVS"
+    ],
+    "gereedschap_ids": [
+      "MTL017",
+      "ALG022",
+      "BOR002"
+    ],
+    "aandachtspunt": "Een popnagel is doorgaans niet zonder beschadiging van de nagel te verwijderen.",
+    "afbeelding": {
+      "bestand": "montage.png",
+      "rij": 0,
+      "kolom": 0
+    },
     "status": "concept"
   },
   {
     "id": "MAT011",
     "naam": "Deuvel",
-    "toepassing": "hout verbinden",
-    "varianten": [],
+    "categorie": "bevestiging",
+    "omschrijving": "Een korte houten pen, vaak geribbeld, die in passende gaten past.",
+    "toepassing": "Houten onderdelen uitlijnen en verbinden, vaak in combinatie met lijm.",
+    "keuze": "Kies een passende diameter en lengte voor beide onderdelen en de gaten.",
+    "varianten": [
+      "Geribbeld",
+      "Glad",
+      "Verschillende diameters"
+    ],
+    "gereedschap_ids": [
+      "HOU013",
+      "HOU014",
+      "ALG022",
+      "BOR001"
+    ],
+    "aandachtspunt": "De gaten moeten goed op elkaar aansluiten.",
+    "afbeelding": {
+      "bestand": "montage.png",
+      "rij": 0,
+      "kolom": 1
+    },
     "status": "concept"
   },
   {
     "id": "MAT012",
     "naam": "Kabelbinder",
-    "toepassing": "kabels bundelen",
-    "varianten": [],
+    "categorie": "kabelbeheer",
+    "omschrijving": "Een kunststof band met een getande sluiting.",
+    "toepassing": "Kabels bundelen en een kabelroute overzichtelijk houden.",
+    "keuze": "Kies lengte, breedte en materiaal voor de omgeving; kies herbruikbaar waar zinvol.",
+    "varianten": [
+      "Nylon",
+      "Herbruikbaar",
+      "UV-bestendig"
+    ],
+    "gereedschap_ids": [
+      "NET009",
+      "ALG009"
+    ],
+    "aandachtspunt": "Voorkom dat de bundel te strak wordt aangetrokken.",
+    "afbeelding": {
+      "bestand": "montage.png",
+      "rij": 0,
+      "kolom": 2
+    },
     "status": "concept"
   },
   {
     "id": "MAT013",
     "naam": "Krimpkous",
-    "toepassing": "verbinding beschermen",
-    "varianten": [],
+    "categorie": "kabelbeheer",
+    "omschrijving": "Een kunststof buisje dat bij passende verwarming kleiner wordt.",
+    "toepassing": "Verbindingen afwerken, markeren of beschermen in een passende toepassing.",
+    "keuze": "Let op de diameter vóór en na krimpen, krimpverhouding en productspecificaties.",
+    "varianten": [
+      "2:1",
+      "3:1",
+      "Met lijmlaag"
+    ],
+    "gereedschap_ids": [
+      "ELM021",
+      "ALG053"
+    ],
+    "aandachtspunt": "Kies een kous en toepassing die bij de verbinding passen.",
+    "afbeelding": {
+      "bestand": "montage.png",
+      "rij": 1,
+      "kolom": 0
+    },
     "status": "concept"
   },
   {
     "id": "MAT014",
     "naam": "Adereindhuls",
-    "toepassing": "soepele ader afwerken",
-    "varianten": [],
+    "categorie": "elektro",
+    "omschrijving": "Een metalen huls, vaak met kunststof kraag, voor het uiteinde van een soepele ader.",
+    "toepassing": "De losse draadjes bijeenhouden voor een geschikte aansluitklem.",
+    "keuze": "Stem de huls af op aderdoorsnede en aansluitklem.",
+    "varianten": [
+      "Ongeïsoleerd",
+      "Geïsoleerd",
+      "Dubbele huls"
+    ],
+    "gereedschap_ids": [
+      "ELT001",
+      "ELT005"
+    ],
+    "aandachtspunt": "Gebruik een voor deze huls geschikt krimpprofiel.",
+    "afbeelding": {
+      "bestand": "montage.png",
+      "rij": 1,
+      "kolom": 1
+    },
     "status": "concept"
   },
   {
     "id": "MAT015",
     "naam": "Kabelschoen",
-    "toepassing": "elektrische aansluiting",
-    "varianten": [],
+    "categorie": "elektro",
+    "omschrijving": "Een aansluitstuk dat aan een ader wordt bevestigd, bijvoorbeeld met een ringoog.",
+    "toepassing": "Een ader aan een geschikt aansluitpunt verbinden.",
+    "keuze": "Stem de schoen af op aderdoorsnede, aansluitvorm en productvereisten.",
+    "varianten": [
+      "Ringoog",
+      "Vork",
+      "Vlakstekker"
+    ],
+    "gereedschap_ids": [
+      "ELT001",
+      "ELT006",
+      "ELT007"
+    ],
+    "aandachtspunt": "Kies het juiste type tang voor de schoen.",
+    "afbeelding": {
+      "bestand": "montage.png",
+      "rij": 1,
+      "kolom": 2
+    },
     "status": "concept"
   },
   {
     "id": "MAT016",
     "naam": "Isolatietape",
-    "toepassing": "geschikte isolatietoepassing",
-    "varianten": [],
+    "categorie": "elektro",
+    "omschrijving": "Een rekbare tape met een kleeflaag, verkrijgbaar in verschillende uitvoeringen.",
+    "toepassing": "Bedrading markeren of afwerken in een daarvoor geschikte toepassing.",
+    "keuze": "Kies type, kleur en eigenschappen op basis van de toepassing en productspecificaties.",
+    "varianten": [
+      "PVC-tape",
+      "Verschillende kleuren"
+    ],
+    "gereedschap_ids": [
+      "ALG053"
+    ],
+    "aandachtspunt": "Niet iedere tape is geschikt als elektrische isolatie.",
+    "afbeelding": {
+      "bestand": "montage.png",
+      "rij": 2,
+      "kolom": 0
+    },
     "status": "concept"
   },
   {
     "id": "MAT017",
     "naam": "Soldeertin",
-    "toepassing": "soldeerverbinding",
-    "varianten": [],
+    "categorie": "verbruik",
+    "omschrijving": "Soldeerlegering, meestal als draad met of zonder vloeimiddelkern.",
+    "toepassing": "Een soldeerverbinding maken op geschikte componenten en aansluitvlakken.",
+    "keuze": "Kies legering, draaddikte en vloeimiddel volgens materiaal en soldeerproces.",
+    "varianten": [
+      "Loodvrij",
+      "Met fluxkern",
+      "Verschillende diameters"
+    ],
+    "gereedschap_ids": [
+      "ELE010",
+      "ELE011"
+    ],
+    "aandachtspunt": "Volg het werkplaatsprotocol en de bijbehorende afzuiging.",
+    "afbeelding": {
+      "bestand": "montage.png",
+      "rij": 2,
+      "kolom": 1
+    },
     "status": "concept"
   },
   {
     "id": "MAT018",
     "naam": "Houtlijm",
-    "toepassing": "hout lijmen",
-    "varianten": [],
+    "categorie": "lijm",
+    "omschrijving": "Lijm voor het verbinden van passende houtoppervlakken.",
+    "toepassing": "Houten delen verlijmen, bijvoorbeeld een deuvel- of paneelverbinding.",
+    "keuze": "Kies het type lijm passend bij houtsoort, omgeving en droogtijd.",
+    "varianten": [
+      "PVAc",
+      "D2, D3 of D4 volgens productklasse"
+    ],
+    "gereedschap_ids": [
+      "ALG048",
+      "ALG049",
+      "ALG051"
+    ],
+    "aandachtspunt": "Breng delen passend tegen elkaar en volg de verwerkingstijd van de lijm.",
+    "afbeelding": {
+      "bestand": "montage.png",
+      "rij": 2,
+      "kolom": 2
+    },
     "status": "concept"
   },
   {
     "id": "MAT019",
     "naam": "Kit",
-    "toepassing": "naad afdichten",
-    "varianten": [],
+    "categorie": "lijm",
+    "omschrijving": "Een afdichtingsproduct in bijvoorbeeld een koker, vaak blijvend elastisch.",
+    "toepassing": "Naden of aansluitingen afdichten of, bij geschikte soorten, verlijmen.",
+    "keuze": "Kies een type voor de ondergrond, beweging, vochtbelasting en afwerking.",
+    "varianten": [
+      "Siliconenkit",
+      "Acrylaatkit",
+      "Hybride kit"
+    ],
+    "gereedschap_ids": [
+      "BOU012",
+      "BOU013"
+    ],
+    "aandachtspunt": "Niet elke kit is overschilderbaar of bedoeld als montagelijm.",
+    "afbeelding": {
+      "bestand": "werkplaats.png",
+      "rij": 0,
+      "kolom": 0
+    },
     "status": "concept"
   },
   {
     "id": "MAT020",
     "naam": "Schuurpapier",
-    "toepassing": "oppervlak schuren",
-    "varianten": [],
+    "categorie": "verbruik",
+    "omschrijving": "Een vel of schijf met slijpkorrels op een drager.",
+    "toepassing": "Oppervlakken egaliseren, voorbereiden of afwerken.",
+    "keuze": "Kies korrelgrootte, ondergrond en passende vorm voor de schuurmachine of het schuurblok.",
+    "varianten": [
+      "P80 grof",
+      "P120 middel",
+      "P240 fijn"
+    ],
+    "gereedschap_ids": [
+      "HOU011",
+      "ELM013",
+      "ELM015"
+    ],
+    "aandachtspunt": "Een hoger korrelnummer betekent doorgaans fijnere korrels.",
+    "afbeelding": {
+      "bestand": "werkplaats.png",
+      "rij": 0,
+      "kolom": 1
+    },
     "status": "concept"
   },
   {
     "id": "MAT021",
     "naam": "Koelpasta",
-    "toepassing": "warmteoverdracht verbeteren",
-    "varianten": [],
+    "categorie": "verbruik",
+    "omschrijving": "Een warmtegeleidende pasta tussen twee passende contactvlakken, zoals CPU en koelblok.",
+    "toepassing": "Microscopische oneffenheden opvullen om warmteoverdracht te verbeteren.",
+    "keuze": "Kies een pasta geschikt voor het component en volg de montage-instructie.",
+    "varianten": [
+      "Syringe",
+      "Elektrisch niet-geleidende pasta"
+    ],
+    "gereedschap_ids": [
+      "ICT010",
+      "ELE001"
+    ],
+    "aandachtspunt": "Meer pasta betekent niet automatisch betere warmteoverdracht.",
+    "afbeelding": {
+      "bestand": "werkplaats.png",
+      "rij": 0,
+      "kolom": 2
+    },
     "status": "concept"
   },
   {
     "id": "MAT022",
     "naam": "Smeermiddel",
-    "toepassing": "wrijving verminderen",
-    "varianten": [],
+    "categorie": "verbruik",
+    "omschrijving": "Een olie, vet of ander product om beweging tussen delen te ondersteunen.",
+    "toepassing": "Wrijving verminderen of mechanismen onderhouden waar smering is voorgeschreven.",
+    "keuze": "Kies het product volgens materiaal, mechanisme en onderhoudsvoorschrift.",
+    "varianten": [
+      "Machineolie",
+      "Vet",
+      "Droog smeermiddel"
+    ],
+    "gereedschap_ids": [
+      "ALG011",
+      "ALG012"
+    ],
+    "aandachtspunt": "Niet ieder smeermiddel is geschikt voor ieder lager of kunststof onderdeel.",
+    "afbeelding": {
+      "bestand": "werkplaats.png",
+      "rij": 1,
+      "kolom": 0
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT023",
+    "naam": "Spaanplaatschroef",
+    "categorie": "bevestiging",
+    "omschrijving": "Een schroef met een draadprofiel voor spaanplaat en vergelijkbare houtmaterialen.",
+    "toepassing": "Meubeldelen en plaatmateriaal bevestigen.",
+    "keuze": "Let op lengte, diameter, kopvorm en maatvoering van het plaatmateriaal.",
+    "varianten": [
+      "Verzonken kop",
+      "Deeldraad",
+      "Voldraad"
+    ],
+    "gereedschap_ids": [
+      "ALG005",
+      "ALG006",
+      "ALG022",
+      "BOR019",
+      "BOR020"
+    ],
+    "aandachtspunt": "Kies de aandrijving die daadwerkelijk op de schroefkop staat.",
+    "afbeelding": {
+      "bestand": "werkplaats.png",
+      "rij": 1,
+      "kolom": 1
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT024",
+    "naam": "Gipsplaatschroef",
+    "categorie": "bevestiging",
+    "omschrijving": "Een schroef met een kenmerkende trompetkop voor gipsplaten.",
+    "toepassing": "Gipsplaten bevestigen op een passende achterconstructie.",
+    "keuze": "Er bestaan verschillende draadtypen voor houten en metalen profielen.",
+    "varianten": [
+      "Grove draad",
+      "Fijne draad"
+    ],
+    "gereedschap_ids": [
+      "ALG004",
+      "ELM004",
+      "BOR018"
+    ],
+    "aandachtspunt": "Controleer de vereiste schroefuitvoering voor de achterconstructie.",
+    "afbeelding": {
+      "bestand": "werkplaats.png",
+      "rij": 1,
+      "kolom": 2
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT025",
+    "naam": "Zelfborende metaalschroef",
+    "categorie": "bevestiging",
+    "omschrijving": "Een schroef met een gevormde boorpunt.",
+    "toepassing": "Dun plaatmetaal of passende profielen monteren volgens productgegevens.",
+    "keuze": "Kies diameter, klembereik en boorcapaciteit voor de materiaalcombinatie.",
+    "varianten": [
+      "Zeskantkop",
+      "Bolkop"
+    ],
+    "gereedschap_ids": [
+      "ALG022",
+      "ELM004",
+      "BOR018",
+      "BOR020",
+      "ALG043"
+    ],
+    "aandachtspunt": "Niet iedere zelftapper is zelfborend; kijk naar de punt.",
+    "afbeelding": {
+      "bestand": "werkplaats.png",
+      "rij": 2,
+      "kolom": 0
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT026",
+    "naam": "Borgmoer",
+    "categorie": "bevestiging",
+    "omschrijving": "Een moer met een voorziening die het losdraaien tegengaat, zoals een kunststof inzet.",
+    "toepassing": "Een verbinding borgen wanneer het ontwerp dit type moer voorschrijft.",
+    "keuze": "Controleer draad, sterkte, temperatuurtoepassing en hergebruik volgens specificaties.",
+    "varianten": [
+      "Nylon-inzetmoer",
+      "Volledig metalen borgmoer"
+    ],
+    "gereedschap_ids": [
+      "ALG011",
+      "ALG012",
+      "ALG041",
+      "ALG043"
+    ],
+    "aandachtspunt": "Een borgmoer vervangt geen voorgeschreven montagecontrole.",
+    "afbeelding": {
+      "bestand": "werkplaats.png",
+      "rij": 2,
+      "kolom": 1
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT027",
+    "naam": "Inslagmoer",
+    "categorie": "bevestiging",
+    "omschrijving": "Een draadbus met een flens en tanden die in hout aangrijpen.",
+    "toepassing": "Een boutverbinding in hout mogelijk maken die weer losgenomen kan worden.",
+    "keuze": "Kies de draadmaat, hulsdiameter en houtdikte passend bij de verbinding.",
+    "varianten": [
+      "M4",
+      "M6",
+      "M8"
+    ],
+    "gereedschap_ids": [
+      "ALG022",
+      "BOR001",
+      "ALG001"
+    ],
+    "aandachtspunt": "De flens en tanden moeten op de juiste zijde van het werkstuk aangrijpen.",
+    "afbeelding": {
+      "bestand": "werkplaats.png",
+      "rij": 2,
+      "kolom": 2
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT028",
+    "naam": "UTP-netwerkkabel",
+    "categorie": "netwerk",
+    "omschrijving": "Een kabel met vier getwiste aderparen zonder afzonderlijke afscherming.",
+    "toepassing": "Een Ethernet-verbinding tussen netwerkcomponenten maken.",
+    "keuze": "Kies kabelcategorie, geleiderconstructie, lengte en passende connectoren.",
+    "varianten": [
+      "Cat 5e",
+      "Cat 6",
+      "Cat 6A U/UTP"
+    ],
+    "gereedschap_ids": [
+      "NET003",
+      "NET004",
+      "NET001",
+      "NET011"
+    ],
+    "aandachtspunt": "Massieve installatiekabel en soepele patchkabel vragen passende afmontage.",
+    "afbeelding": {
+      "bestand": "ict-installatie.png",
+      "rij": 0,
+      "kolom": 0
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT029",
+    "naam": "RJ45-stekker",
+    "categorie": "netwerk",
+    "omschrijving": "Een transparante modulaire 8P8C-stekker met acht contactposities.",
+    "toepassing": "Een geschikte Ethernet-kabel afmonteren voor een steekverbinding.",
+    "keuze": "Controleer kabeltype, geleiderdiameter en afmontagetype van de stekker.",
+    "varianten": [
+      "Standaard",
+      "Doorsteekstekker",
+      "Afgeschermd"
+    ],
+    "gereedschap_ids": [
+      "NET001",
+      "NET003",
+      "NET004",
+      "NET011"
+    ],
+    "aandachtspunt": "Gebruik een krimptang die bij het gekozen stekkertype past.",
+    "afbeelding": {
+      "bestand": "ict-installatie.png",
+      "rij": 0,
+      "kolom": 1
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT030",
+    "naam": "RJ45-keystone",
+    "categorie": "netwerk",
+    "omschrijving": "Een modulaire netwerkcontactdoos die in een passend paneel of wandcontact wordt geklikt.",
+    "toepassing": "Een vaste installatiekabel afmonteren aan de werkplek of in een patchpaneel.",
+    "keuze": "Kies categorie en afmontagetype passend bij installatiekabel en paneel.",
+    "varianten": [
+      "LSA/IDC",
+      "Toolless",
+      "Afgeschermd"
+    ],
+    "gereedschap_ids": [
+      "NET003",
+      "NET002",
+      "NET011"
+    ],
+    "aandachtspunt": "Sommige keystones hebben geen LSA-tang nodig.",
+    "afbeelding": {
+      "bestand": "ict-installatie.png",
+      "rij": 0,
+      "kolom": 2
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT031",
+    "naam": "Klittenband kabelband",
+    "categorie": "kabelbeheer",
+    "omschrijving": "Een herbruikbare band met haak- en lusoppervlak.",
+    "toepassing": "Netwerk- en werkplekkabels bundelen en later opnieuw ordenen.",
+    "keuze": "Kies lengte en breedte passend bij de kabelbundel.",
+    "varianten": [
+      "Op rol",
+      "Voorgesneden band"
+    ],
+    "gereedschap_ids": [
+      "ALG053"
+    ],
+    "aandachtspunt": "Een bundel moet niet onnodig worden samengedrukt.",
+    "afbeelding": {
+      "bestand": "ict-installatie.png",
+      "rij": 1,
+      "kolom": 0
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT032",
+    "naam": "Kabelgoot",
+    "categorie": "kabelbeheer",
+    "omschrijving": "Een profiel met deksel waarin kabels geordend worden geleid.",
+    "toepassing": "Bekabeling langs een werkplek of in een installatie netjes wegwerken.",
+    "keuze": "Kies afmetingen, vorm en uitvoering passend bij het kabeltraject.",
+    "varianten": [
+      "Gesloten goot",
+      "Sleufgoot",
+      "Hoekstuk"
+    ],
+    "gereedschap_ids": [
+      "ALG015",
+      "ALG019",
+      "ALG022"
+    ],
+    "aandachtspunt": "Houd rekening met de benodigde ruimte voor kabels en bochten.",
+    "afbeelding": {
+      "bestand": "ict-installatie.png",
+      "rij": 1,
+      "kolom": 1
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT033",
+    "naam": "Installatiebuis",
+    "categorie": "kabelbeheer",
+    "omschrijving": "Een kunststof buis bedoeld om geschikte bedrading door te voeren.",
+    "toepassing": "Een kabel- of draadtraject voorbereiden en beschermen.",
+    "keuze": "Kies diameter, buisuitvoering en passende hulpstukken volgens het ontwerp.",
+    "varianten": [
+      "Starre PVC-buis",
+      "Flexibele buis"
+    ],
+    "gereedschap_ids": [
+      "INS005",
+      "INS001",
+      "INS010"
+    ],
+    "aandachtspunt": "Kies een passende buigveer bij een buis die daarvoor geschikt is.",
+    "afbeelding": {
+      "bestand": "ict-installatie.png",
+      "rij": 1,
+      "kolom": 2
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT034",
+    "naam": "Lasklem",
+    "categorie": "elektro",
+    "omschrijving": "Een aansluitklem waarin geschikte elektrische draden worden verbonden.",
+    "toepassing": "Draden verbinden in een daarvoor bedoelde behuizing.",
+    "keuze": "Controleer geschikte adersoort, doorsnede en productgegevens.",
+    "varianten": [
+      "Hendelklem",
+      "Insteekklem"
+    ],
+    "gereedschap_ids": [
+      "ELT001",
+      "ELT002"
+    ],
+    "aandachtspunt": "Gebruik de klem uitsluitend voor de daarvoor bedoelde verbinding.",
+    "afbeelding": {
+      "bestand": "ict-installatie.png",
+      "rij": 2,
+      "kolom": 0
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT035",
+    "naam": "Montagedraad",
+    "categorie": "elektro",
+    "omschrijving": "Een geïsoleerde elektrische geleider, massief of samengesteld uit fijne draadjes.",
+    "toepassing": "Bedrading van een passend oefenpaneel of elektronische schakeling.",
+    "keuze": "Kies doorsnede, isolatie, kleur en geleiderconstructie volgens het ontwerp.",
+    "varianten": [
+      "Massief",
+      "Soepel",
+      "Verschillende kleuren"
+    ],
+    "gereedschap_ids": [
+      "ELT001",
+      "ELT002",
+      "ELT005"
+    ],
+    "aandachtspunt": "De aansluiting moet geschikt zijn voor de gekozen geleider.",
+    "afbeelding": {
+      "bestand": "ict-installatie.png",
+      "rij": 2,
+      "kolom": 1
+    },
+    "status": "concept"
+  },
+  {
+    "id": "MAT036",
+    "naam": "Desoldeerlitze",
+    "categorie": "verbruik",
+    "omschrijving": "Een gevlochten koperen band die geschikt is om soldeer op te nemen.",
+    "toepassing": "Soldeer verwijderen van een printplaat of aansluiting.",
+    "keuze": "Kies passende breedte en type voor de soldeerverbinding.",
+    "varianten": [
+      "Smalle litze",
+      "Brede litze",
+      "Met flux"
+    ],
+    "gereedschap_ids": [
+      "ELE010",
+      "ELE011",
+      "ELE008"
+    ],
+    "aandachtspunt": "Werk zorgvuldig om de printplaat niet mechanisch te beschadigen.",
+    "afbeelding": {
+      "bestand": "ict-installatie.png",
+      "rij": 2,
+      "kolom": 2
+    },
     "status": "concept"
   }
 ]

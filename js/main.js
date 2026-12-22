@@ -11,7 +11,7 @@ const fields=[['Waarom','waarom'],['Wanneer','wanneer'],['Hoe','werkwijze'],['Ve
 let lookup = new Map(),quizMode='text';
 function stopSpeech(){if('speechSynthesis' in window)speechSynthesis.cancel()}
 function updateProgress(){document.getElementById('progress').textContent=done.size+' / '+tools.length+' bekeken'}
-function go(v){stopSpeech();window.GereedschapBench?.leave();window.GereedschapWall?.leave();window.GereedschapInstruct?.leave();window.GereedschapQuiz?.leave();window.GereedschapKoffer?.leave();view=v;page=0;current=null;quiz=null;material=null;bench=null;render()}
+function go(v){stopSpeech();window.GereedschapBench?.leave();window.GereedschapWall?.leave();window.GereedschapInstruct?.leave();window.GereedschapQuiz?.leave();window.GereedschapKoffer?.leave();window.GereedschapMagazijn?.leave();view=v;page=0;current=null;quiz=null;material=null;bench=null;render()}
 function category(){return '<select id="cat" aria-label="Categorie"><option value="">Alle categorieën</option>'+cats.map(c=>'<option value="'+esc(c.id)+'" '+(cat===c.id?'selected':'')+'>'+esc(c.naam)+' ('+c.aantal+')</option>').join('')+'</select>'}
 function pager(n,size){return '<div class="pager">'+btn('← Vorige','prev',page===0?'disabled':'')+'<span>Pagina '+(n?page+1:0)+' / '+Math.ceil(n/size)+'</span>'+btn('Volgende →','next',(page+1)*size>=n?'disabled':'')+'</div>'}
 function photo(t,small=false){
@@ -23,7 +23,7 @@ function loadIndividualPhoto(t){const slot=document.getElementById('photo');if(!
 function render(){
  nav.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));updateProgress();
  if(view==='home'){
-  const tiles=[['Gereedschapswijzer',tools.length+' gereedschappen ontdekken','catalog'],['Instructieruimte','Bekijk praktijkdemonstraties','instruct'],['Werkbank','48 realistische gereedschapskeuzes','bench'],['Toetsruimte','Oefen je kennis','quiz'],['Gereedschapskoffer','Kies gereedschap voor een klus','tasks'],['Magazijn','Materialen en bevestiging','stock'],['Mijn voortgang','Bekijk wat je hebt geleerd','progress']];
+  const tiles=[['Gereedschapswijzer',tools.length+' gereedschappen ontdekken','catalog'],['Instructieruimte','Bekijk praktijkdemonstraties','instruct'],['Werkbank','48 realistische gereedschapskeuzes','bench'],['Toetsruimte','Oefen je kennis','quiz'],['Gereedschapskoffer','Kies gereedschap voor een klus','tasks'],['Magazijn',stock.length+' materialen ontdekken','stock'],['Mijn voortgang','Bekijk wat je hebt geleerd','progress']];
   el.innerHTML='<div class="home-hero"><div><h2>Welkom bij mAArtin</h2><p>Kies een onderdeel van de werkplaats en leer met het juiste gereedschap werken.</p></div><img class="home-robot" src="assets/mascotte/maartin.png" alt="mAArtin"></div><div class="tiles">'+tiles.map(([n,d,v])=>'<button data-action="go:'+v+'">'+esc(n)+'<small>'+esc(d)+'</small></button>').join('')+'</div>';return;
  }
  if(view==='catalog'&&window.GereedschapWall){window.GereedschapWall.mount(el,tools,cats,{isDone:id=>done.has(id),markDone:id=>{done.add(id);writeLocal('gereedschaap.done',[...done]);updateProgress()}});return}
@@ -50,9 +50,7 @@ function render(){
   el.innerHTML='<h2>Vraag '+(quiz.i+1)+' / '+quiz.q.length+'</h2><p class="muted">Score: '+quiz.score+'</p><div class="question">'+esc(q.vraag)+'</div><div class="answers">'+quiz.options.map((a,i)=>btn(a,'answer:'+i,quiz.answered?'disabled class="'+(a===q.antwoord?'correct':i===quiz.chosen?'incorrect':'')+'"':'')).join('')+'</div>'+(quiz.answered?'<div class="quiz-feedback"><p class="'+(quiz.correct?'good':'bad')+'">'+(quiz.correct?'Goed!':'Juiste antwoord is groen gemarkeerd.')+'</p>'+btn('Volgende →','nextq','class="primary"')+'</div>':'');return;
  }
  if(view==='bench'){if(window.GereedschapBench)window.GereedschapBench.mount(el,tools);else el.innerHTML='<h2>Werkbank</h2><p>De werkbankbestanden ontbreken. Controleer de map js.</p>';return}
- if(view==='stock'){
-  el.innerHTML='<h2>Magazijn</h2><p>Kies een materiaal om de toepassing te bekijken.</p><div class="items">'+stock.slice(page*9,page*9+9).map(m=>btn(m.naam,'material:'+m.id,material?.id===m.id?'class="active"':'')).join('')+'</div>'+pager(stock.length,9)+'<p class="stock-info" id="material">'+(material?'<strong>'+esc(material.naam)+':</strong> '+esc(material.toepassing):'')+'</p>';return;
- }
+ if(view==='stock'){if(window.GereedschapMagazijn){window.GereedschapMagazijn.mount(el,stock,tools);return}el.innerHTML='<h2>Magazijn</h2><p>Het Magazijn kon niet worden geladen. Controleer de bestanden van de nieuwste update.</p>';return}
  if(view==='tasks'){if(window.GereedschapKoffer){window.GereedschapKoffer.mount(el,tools,cats,tasks);return}el.innerHTML='<h2>Gereedschapskoffer</h2><p>De gereedschapskoffer kon niet worden geladen. Controleer de bestanden van de nieuwste update.</p>';return}
  if(view==='progress'){
   const wb=window.GereedschapBench?.summary()||{correct:0,first:0,practiced:0,total:48}; const il=window.GereedschapInstruct?.summary()||{done:0,total:6};

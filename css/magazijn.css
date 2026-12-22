@@ -1,0 +1,34 @@
+/* GereedschAAp · Magazijn v28 */
+.mg-app{height:100%;display:grid;grid-template-rows:minmax(0,1fr) 91px 39px;gap:7px;min-width:0;min-height:0;color:#ebfff4;font-size:13px}
+.mg-app p,.mg-app h2{margin:0}
+.mg-top{display:grid;grid-template-columns:211px minmax(0,1fr);gap:10px;min-height:0;min-width:0}
+.mg-picture,.mg-description{border:1px solid #9de5c29c;border-radius:6px;min-height:0;min-width:0;background:linear-gradient(140deg,#27555aeb,#193e4aed);box-shadow:0 3px 12px #163c426d}
+.mg-picture{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:7px;overflow:hidden}
+.mg-large-photo,.mg-empty-photo{width:187px;height:187px;max-width:100%;max-height:calc(100% - 24px);aspect-ratio:1;flex-shrink:1;border:1px solid #a7d5c7;border-radius:5px;background:#d8e4e9 center/contain no-repeat;display:block;object-fit:contain;overflow:hidden}
+.mg-empty-photo{background:transparent;border:0}
+.mg-picture-label{font-size:10px;color:#c5e1d8;white-space:nowrap;min-height:13px}
+.mg-description{display:flex;flex-direction:column;padding:8px 10px 7px;gap:5px;overflow:hidden}
+.mg-title{display:flex;align-items:center;justify-content:space-between;gap:7px;min-width:0;flex-shrink:0}
+.mg-app .mg-title h2{color:#b0ffda!important;font-size:20px;line-height:1.08;margin:0;font-weight:700;letter-spacing:-.3px;overflow-wrap:anywhere;min-width:0;text-shadow:0 0 10px #77ffd044!important}
+.mg-title input{width:140px;min-width:0;flex-shrink:0;font-size:11.5px;border-radius:4px;padding:5px 6px;background:#19464b;color:#f2fffa;border:1px solid #91dabb91}
+.mg-title input::placeholder{color:#c1dfd4}
+.mg-subtitle{font-size:11px;color:#b9e8d1;flex-shrink:0}
+.mg-copy{min-height:0;flex:1;overflow:auto;scrollbar-width:thin;scrollbar-color:#75cfa3 #1b424a;color:#f2fcf7;font-size:13px;line-height:1.23}
+.mg-copy p{font-size:inherit;line-height:inherit;margin:0 0 4px}
+.mg-copy strong{font-weight:700;color:#a8f4cd}
+.mg-copy p:last-child{margin-bottom:0}
+.mg-empty-text{font-size:14px;color:#cce9db;margin-top:12px!important}
+.mg-thumbnails,.mg-groups{display:flex;align-items:stretch;gap:5px;min-width:0;min-height:0;background:linear-gradient(125deg,#265654ed,#224450ef);border:1px solid #90ceb48f;border-radius:5px;padding:4px;box-shadow:0 3px 8px #173f415c}
+.mg-app .mg-arrow{width:27px;min-width:27px;flex-shrink:0;padding:0;display:grid;place-items:center;border-radius:4px;background:#2c625e;color:#baffdc;font-size:27px;line-height:1;text-shadow:0 0 8px #82ffbe7d}
+.mg-app .mg-arrow:disabled{opacity:.34}
+.mg-thumb-list{flex:1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;min-width:0;min-height:0}
+.mg-app .mg-thumb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:2px 2px 3px;border-radius:4px;min-width:0;min-height:0;background:#315a5c;color:#edfff5;border:1px solid #8cc9ad95;box-shadow:none}
+.mg-thumb-photo{width:40px;height:40px;border:1px solid #b5e9d2;border-radius:3px;background:#d8e4e9 center/contain no-repeat;display:block;flex-shrink:0}
+.mg-thumb>span:last-child{font-size:10.5px;font-weight:600;line-height:1.05;text-align:center;overflow-wrap:anywhere;max-width:100%;min-height:19px}
+.mg-placeholder{display:grid;place-items:center;color:#30584e;font-size:10px;text-align:center}
+.mg-app .mg-thumb.on,.mg-app .mg-group.on{border-color:#a6ffd5;background:linear-gradient(145deg,#427e72,#2e6a62);box-shadow:0 0 9px #79ffbb65,inset 0 0 0 1px #b4ffd75d;color:#fff}
+.mg-none{grid-column:1/-1;align-self:center;text-align:center;color:#c5e4d7}
+.mg-app .mg-all{min-width:100px;flex-shrink:0;padding:2px 5px;font-weight:700;font-size:10.5px;border-radius:4px;background:linear-gradient(125deg,#ffe49c,#ffb655);border-color:#ffe6ad;color:#2d221b}
+.mg-app .mg-all.on{background:#ffdf8a;box-shadow:0 0 9px #ffcb6e80}
+.mg-group-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;flex:1;min-width:0}
+.mg-app .mg-group{padding:1px 3px;border-radius:4px;font-size:10.8px;line-height:1.08;overflow-wrap:anywhere;min-width:0;font-weight:700;box-shadow:none}

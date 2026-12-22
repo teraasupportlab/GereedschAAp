@@ -1,62 +1,1019 @@
 [
   {
     "id": "OPD001",
-    "titel": "Schilderij ophangen",
-    "omschrijving": "Meet en markeer een positie op een oefenwand.",
+    "titel": "Wanddecoratie bevestigen",
+    "omschrijving": "Een opdrachtgever wil een lijst recht boven een bureau hangen. De oefenwand is van hout; er is een passende spijker beschikbaar. Bereid de bevestiging voor.",
     "gereedschap_ids": [
       "ALG015",
+      "ALG016",
+      "MET001",
       "ALG017",
+      "MET012",
+      "MET014",
       "ALG001"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de positie opmeten",
+        "alternatieven": [
+          "ALG015",
+          "ALG016",
+          "MET001"
+        ]
+      },
+      {
+        "doel": "de hoogte en stand controleren",
+        "alternatieven": [
+          "ALG017",
+          "MET012"
+        ]
+      },
+      {
+        "doel": "de positie markeren",
+        "alternatieven": [
+          "MET014"
+        ]
+      },
+      {
+        "doel": "de spijker plaatsen",
+        "alternatieven": [
+          "ALG001"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "VEI001",
+      "VEI007"
     ],
     "status": "concept"
   },
   {
     "id": "OPD002",
-    "titel": "Schroefverbinding",
-    "omschrijving": "Kies gereedschap voor een PH-schroef op een oefenbord.",
+    "titel": "Wandbeugel monteren",
+    "omschrijving": "Monteer een kleine wandbeugel op een houten oefenbord met twee voorgeboorde gaten en PH2-schroeven. De beugel en schroeven liggen klaar.",
     "gereedschap_ids": [
-      "ALG004"
+      "ALG004",
+      "BOR018",
+      "ALG017",
+      "MET012"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de PH2-schroeven monteren",
+        "alternatieven": [
+          "ALG004",
+          "BOR018"
+        ]
+      },
+      {
+        "doel": "de beugel recht positioneren",
+        "alternatieven": [
+          "ALG017",
+          "MET012"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ELM004",
+      "ALG022",
+      "BOR023",
+      "BOR024",
+      "ALG033",
+      "MET014",
+      "ALG015",
+      "VEI001"
     ],
     "status": "concept"
   },
   {
     "id": "OPD003",
-    "titel": "Buis voorbereiden",
-    "omschrijving": "Buig een lege kunststof oefenbuis en trek oefendraad.",
+    "titel": "Lege installatiebuis voorbereiden",
+    "omschrijving": "In een oefenpaneel komt een bocht in een lege kunststof installatiebuis. Daarna moet een oefendraad door het traject kunnen. Er is geen elektrische aansluiting.",
     "gereedschap_ids": [
       "INS001",
-      "INS010"
+      "INS010",
+      "INS011"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "een passende bocht maken",
+        "alternatieven": [
+          "INS001"
+        ]
+      },
+      {
+        "doel": "de draad door de buis trekken",
+        "alternatieven": [
+          "INS010",
+          "INS011"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "INS005",
+      "INS009",
+      "ALG015",
+      "MET014",
+      "VEI001"
     ],
     "status": "concept"
   },
   {
     "id": "OPD004",
-    "titel": "Netwerkkabel",
-    "omschrijving": "Monteer en test een oefenkabel.",
+    "titel": "Netwerkkabel op maat maken",
+    "omschrijving": "Voor een werkplek is een nieuwe UTP-patchkabel nodig. Je hebt een lengte kabel en passende RJ45-stekkers. Bereid het afmonteren van beide stekkers en de controle voor.",
     "gereedschap_ids": [
-      "NET001",
       "NET003",
-      "NET011"
+      "NET004",
+      "ALG009",
+      "NET001",
+      "NET011",
+      "NET013"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de mantel verwijderen",
+        "alternatieven": [
+          "NET003"
+        ]
+      },
+      {
+        "doel": "de draadjes op lengte brengen",
+        "alternatieven": [
+          "NET004",
+          "ALG009"
+        ]
+      },
+      {
+        "doel": "de RJ45-stekkers afmonteren",
+        "alternatieven": [
+          "NET001"
+        ]
+      },
+      {
+        "doel": "de aderverbindingen controleren",
+        "alternatieven": [
+          "NET011",
+          "NET013"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ALG015",
+      "NET010",
+      "VEI007"
     ],
     "status": "concept"
   },
   {
     "id": "OPD005",
-    "titel": "Maat controleren",
-    "omschrijving": "Meet de buitendiameter van een los onderdeel.",
+    "titel": "Buitendiameter opnemen",
+    "omschrijving": "De buitenmaat van een metalen afstandsbus moet vóór de montage worden gecontroleerd. De tekening vraagt een nauwkeurigheid van 0,1 mm.",
     "gereedschap_ids": [
+      "MET004",
       "MET005"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de diameter nauwkeurig meten",
+        "alternatieven": [
+          "MET004",
+          "MET005"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "MET006",
+      "VEI007"
     ],
     "status": "concept"
   },
   {
     "id": "OPD006",
-    "titel": "Computer openen",
-    "omschrijving": "Selecteer gereedschap voor een uitgeschakelde oefencomputer.",
+    "titel": "Desktop openen voor onderhoud",
+    "omschrijving": "Een desktop is uitgeschakeld, losgekoppeld en moet worden geopend voor intern onderhoud. De zijplaat zit vast met PH2-schroeven. Bereid ook de ESD-werkplek en het bewaren van schroeven voor.",
+    "gereedschap_ids": [
+      "ALG004",
+      "BOR018",
+      "ICT006",
+      "ICT007",
+      "ICT017",
+      "ICT018"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de PH2-schroeven losmaken",
+        "alternatieven": [
+          "ALG004",
+          "BOR018"
+        ]
+      },
+      {
+        "doel": "schroeven geordend bewaren",
+        "alternatieven": [
+          "ICT006",
+          "ICT007"
+        ]
+      },
+      {
+        "doel": "de ESD-werkplek voorbereiden",
+        "alternatieven": [
+          "ICT017",
+          "ICT018"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ICT014",
+      "ELM004",
+      "BOR023",
+      "BOR024",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD007",
+    "titel": "Meubelframe monteren",
+    "omschrijving": "Monteer een metalen meubelframe met M6-bouten met binnenzeskant. De onderdelen liggen op de werkbank; de bouten zijn bereikbaar.",
+    "gereedschap_ids": [
+      "ALG014",
+      "ALG032",
+      "BOR021"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de passende binnenzeskant bedienen",
+        "alternatieven": [
+          "ALG014",
+          "ALG032",
+          "BOR021"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ALG017",
+      "ALG015",
+      "ALG044",
+      "BOR023",
+      "ELM004",
+      "VEI001"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD008",
+    "titel": "Houten lat afkorten",
+    "omschrijving": "Voor een oefenframe moet een houten lat op maat en haaks worden afgezaagd. De lat moet tijdens het werk stabiel liggen. Kies de hulpmiddelen voor voorbereiding.",
+    "gereedschap_ids": [
+      "ALG015",
+      "ALG016",
+      "MET001",
+      "MET008",
+      "MET014",
+      "ALG019",
+      "HOU001",
+      "HOU003",
+      "ELM010",
+      "ALG048",
+      "ALG049",
+      "ALG047",
+      "VEI001"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de lengte aftekenen",
+        "alternatieven": [
+          "ALG015",
+          "ALG016",
+          "MET001"
+        ]
+      },
+      {
+        "doel": "de zaaglijn haaks markeren",
+        "alternatieven": [
+          "MET008"
+        ]
+      },
+      {
+        "doel": "de lijn zichtbaar maken",
+        "alternatieven": [
+          "MET014"
+        ]
+      },
+      {
+        "doel": "het hout afkorten",
+        "alternatieven": [
+          "ALG019",
+          "HOU001",
+          "HOU003",
+          "ELM010"
+        ]
+      },
+      {
+        "doel": "de lat vastzetten",
+        "alternatieven": [
+          "ALG048",
+          "ALG049",
+          "ALG047"
+        ]
+      },
+      {
+        "doel": "oogbescherming",
+        "alternatieven": [
+          "VEI001"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "HOU015",
+      "HOU011",
+      "VEI003",
+      "VEI008",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD009",
+    "titel": "Metalen profiel afwerken",
+    "omschrijving": "Zaag een dun aluminium hoekprofiel op lengte op de oefenwerkbank. Verwijder daarna scherpe bramen. Het profiel moet stabiel vastgezet kunnen worden.",
+    "gereedschap_ids": [
+      "ALG015",
+      "MET002",
+      "MET015",
+      "MET014",
+      "ALG020",
+      "MTL006",
+      "ALG047",
+      "ALG048",
+      "ALG049",
+      "ALG021",
+      "MTL007",
+      "MTL012",
+      "VEI001"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "opmeten",
+        "alternatieven": [
+          "ALG015",
+          "MET002"
+        ]
+      },
+      {
+        "doel": "markeren",
+        "alternatieven": [
+          "MET015",
+          "MET014"
+        ]
+      },
+      {
+        "doel": "het profiel afkorten",
+        "alternatieven": [
+          "ALG020",
+          "MTL006"
+        ]
+      },
+      {
+        "doel": "vastzetten",
+        "alternatieven": [
+          "ALG047",
+          "ALG048",
+          "ALG049"
+        ]
+      },
+      {
+        "doel": "bramen verwijderen",
+        "alternatieven": [
+          "ALG021",
+          "MTL007",
+          "MTL012"
+        ]
+      },
+      {
+        "doel": "oogbescherming",
+        "alternatieven": [
+          "VEI001"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "MET008",
+      "VEI003",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD010",
+    "titel": "Oefenaders voorbereiden",
+    "omschrijving": "Bereid losse, spanningsvrije soepele oefenaders voor een klemverbinding met bijpassende adereindhulzen. De hulzen en draad liggen klaar.",
+    "gereedschap_ids": [
+      "ELT001",
+      "ELT002",
+      "ELT005"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "isolatie rondom een ader verwijderen",
+        "alternatieven": [
+          "ELT001",
+          "ELT002"
+        ]
+      },
+      {
+        "doel": "de hulzen monteren",
+        "alternatieven": [
+          "ELT005"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ALG009",
+      "ELT010",
+      "MET002",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD011",
+    "titel": "Doorvoergat in multiplex",
+    "omschrijving": "Voor een kabeldoorvoer is in een stuk multiplex een rond gat met een diameter van 25 mm nodig. Het plaatmateriaal ligt los op de werkbank.",
+    "gereedschap_ids": [
+      "BOR007",
+      "BOR009",
+      "BOR013",
+      "BOR014",
+      "ALG022",
+      "ELM003",
+      "MET014",
+      "ALG048",
+      "ALG049",
+      "VEI001"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "een geschikte gatmaat maken",
+        "alternatieven": [
+          "BOR007",
+          "BOR009",
+          "BOR013",
+          "BOR014"
+        ]
+      },
+      {
+        "doel": "het boorgereedschap aandrijven",
+        "alternatieven": [
+          "ALG022",
+          "ELM003"
+        ]
+      },
+      {
+        "doel": "plaats aftekenen",
+        "alternatieven": [
+          "MET014"
+        ]
+      },
+      {
+        "doel": "het werkstuk vastzetten",
+        "alternatieven": [
+          "ALG048",
+          "ALG049"
+        ]
+      },
+      {
+        "doel": "oogbescherming",
+        "alternatieven": [
+          "VEI001"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ALG015",
+      "MET002",
+      "VEI003",
+      "VEI008"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD012",
+    "titel": "Zeskantmoer monteren",
+    "omschrijving": "Zet een bereikbare zeskantmoer M10 op een oefenconstructie. De tekening vermeldt sleutelwijdte 17 mm; er is geen voorgeschreven aanhaalmoment.",
+    "gereedschap_ids": [
+      "ALG011",
+      "ALG012",
+      "ALG013",
+      "ALG041",
+      "ALG043"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de moer met een passende sleutel bedienen",
+        "alternatieven": [
+          "ALG011",
+          "ALG012",
+          "ALG013",
+          "ALG041",
+          "ALG043"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ALG044",
+      "MET004",
+      "MET005",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD013",
+    "titel": "Haakse hoek samenstellen",
+    "omschrijving": "Twee houten delen moeten precies haaks tegen elkaar worden gehouden voor een verlijmde proefverbinding. De lijm ligt klaar.",
+    "gereedschap_ids": [
+      "MET008",
+      "ALG051",
+      "ALG048",
+      "ALG049"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de hoek controleren",
+        "alternatieven": [
+          "MET008"
+        ]
+      },
+      {
+        "doel": "de delen in positie houden",
+        "alternatieven": [
+          "ALG051",
+          "ALG048",
+          "ALG049"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "MET014",
+      "ALG015",
+      "ALG017",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD014",
+    "titel": "Spanningsvrij oefenpaneel voorbereiden",
+    "omschrijving": "Een docent heeft een oefenpaneel spanningsvrij gemaakt. Voor de demonstratie van een spanningsafwezigheidscontrole moet het geschikte meetgereedschap worden klaargelegd; de docent voert de controle uit.",
+    "gereedschap_ids": [
+      "ELT014"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de geschikte spanningstester klaarleggen",
+        "alternatieven": [
+          "ELT014"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD015",
+    "titel": "Patchpaneel afmonteren",
+    "omschrijving": "Vier losse UTP-kabels worden in een LSA-patchpaneel afgemonteerd. Bereid het verwerken, identificeren en controleren van de aansluitingen voor.",
+    "gereedschap_ids": [
+      "NET003",
+      "NET002",
+      "NET011",
+      "NET013",
+      "NET010"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de kabelmantel voorbereiden",
+        "alternatieven": [
+          "NET003"
+        ]
+      },
+      {
+        "doel": "aders in het LSA-paneel afmonteren",
+        "alternatieven": [
+          "NET002"
+        ]
+      },
+      {
+        "doel": "verbindingen controleren",
+        "alternatieven": [
+          "NET011",
+          "NET013"
+        ]
+      },
+      {
+        "doel": "poorten herkenbaar labelen",
+        "alternatieven": [
+          "NET010"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "NET004",
+      "ALG009",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD016",
+    "titel": "Dun plaatmetaal op maat",
+    "omschrijving": "Knip een rechthoekig stukje dun plaatmetaal uit voor een oefenbeugel. De rand moet na het knippen veilig afgewerkt zijn.",
+    "gereedschap_ids": [
+      "MET002",
+      "ALG015",
+      "MET015",
+      "MTL001",
+      "MTL002",
+      "MTL005",
+      "MTL012",
+      "MTL007",
+      "ALG021",
+      "VEI001"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de maat opnemen",
+        "alternatieven": [
+          "MET002",
+          "ALG015"
+        ]
+      },
+      {
+        "doel": "de snijlijn aftekenen",
+        "alternatieven": [
+          "MET015"
+        ]
+      },
+      {
+        "doel": "het plaatmateriaal knippen",
+        "alternatieven": [
+          "MTL001",
+          "MTL002",
+          "MTL005"
+        ]
+      },
+      {
+        "doel": "de rand ontbramen",
+        "alternatieven": [
+          "MTL012",
+          "MTL007",
+          "ALG021"
+        ]
+      },
+      {
+        "doel": "oogbescherming",
+        "alternatieven": [
+          "VEI001"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "VEI004",
+      "ALG047",
+      "ALG048"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD017",
+    "titel": "Laptop: schroeven en clips",
+    "omschrijving": "Een losgekoppelde servicelaptop met afneembare accu wordt voorbereid voor onderhoud. De onderplaat heeft kleine PH0-schroeven en kunststof clips.",
     "gereedschap_ids": [
       "ELE001",
+      "ICT005",
+      "ICT001",
+      "ICT002",
+      "ICT004",
+      "ICT006",
+      "ICT007",
       "ICT017",
-      "ICT006"
+      "ICT018"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de kleine passende schroeven bedienen",
+        "alternatieven": [
+          "ELE001",
+          "ICT005"
+        ]
+      },
+      {
+        "doel": "clips zonder metalen hefboom openen",
+        "alternatieven": [
+          "ICT001",
+          "ICT002",
+          "ICT004"
+        ]
+      },
+      {
+        "doel": "schroeven ordenen",
+        "alternatieven": [
+          "ICT006",
+          "ICT007"
+        ]
+      },
+      {
+        "doel": "ESD-werkplek voorbereiden",
+        "alternatieven": [
+          "ICT017",
+          "ICT018"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ICT014",
+      "ICT008",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD018",
+    "titel": "Werkplek: kabel identificeren",
+    "omschrijving": "In een patchkast liggen meerdere losgekoppelde UTP-kabels zonder label. Zoek de juiste kabel aan beide uiteinden en zorg dat deze herkenbaar wordt geregistreerd.",
+    "gereedschap_ids": [
+      "NET014",
+      "NET011",
+      "NET010"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de kabel identificeren",
+        "alternatieven": [
+          "NET014",
+          "NET011"
+        ]
+      },
+      {
+        "doel": "de kabel identificeren of labelen",
+        "alternatieven": [
+          "NET010"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "NET015",
+      "NET016",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD019",
+    "titel": "Binnenmaat van een ring",
+    "omschrijving": "Een metalen ring heeft een onbekende binnendiameter. De maat moet worden opgenomen om een passend onderdeel te bestellen (nauwkeurigheid 0,1 mm).",
+    "gereedschap_ids": [
+      "MET004",
+      "MET005"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de binnenmaat met binnenmeetbekken opnemen",
+        "alternatieven": [
+          "MET004",
+          "MET005"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD020",
+    "titel": "Kunststof buis inkorten",
+    "omschrijving": "Een losse kunststof installatiebuis moet op maat worden voorbereid voor een oefenframe. De uiteinden moeten netjes zijn voordat de verbinding wordt gemaakt.",
+    "gereedschap_ids": [
+      "ALG015",
+      "ALG016",
+      "MET014",
+      "INS005",
+      "HOU001",
+      "ALG019",
+      "INS009",
+      "MTL012",
+      "ALG021"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "lengte opnemen",
+        "alternatieven": [
+          "ALG015",
+          "ALG016"
+        ]
+      },
+      {
+        "doel": "positie markeren",
+        "alternatieven": [
+          "MET014"
+        ]
+      },
+      {
+        "doel": "buis afkorten",
+        "alternatieven": [
+          "INS005",
+          "HOU001",
+          "ALG019"
+        ]
+      },
+      {
+        "doel": "de rand afwerken",
+        "alternatieven": [
+          "INS009",
+          "MTL012",
+          "ALG021"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ALG048",
+      "ALG049",
+      "VEI001"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD021",
+    "titel": "Printplaat inspecteren",
+    "omschrijving": "Een uitgeschakelde losse oefenprint moet visueel op beschadigde componenten worden geïnspecteerd. De kleine onderdelen mogen tijdens het bekijken niet verschuiven.",
+    "gereedschap_ids": [
+      "ELE007",
+      "ELE009",
+      "ELE008",
+      "ELE006",
+      "ICT017",
+      "ICT018"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "kleine details vergroten",
+        "alternatieven": [
+          "ELE007",
+          "ELE009"
+        ]
+      },
+      {
+        "doel": "de print stabiel houden",
+        "alternatieven": [
+          "ELE008",
+          "ELE006"
+        ]
+      },
+      {
+        "doel": "ESD-werkplek voorbereiden",
+        "alternatieven": [
+          "ICT017",
+          "ICT018"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ELE004",
+      "ELE005",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD022",
+    "titel": "Computer: koelblok voorbereiden",
+    "omschrijving": "Een losgekoppelde oefen-pc krijgt nieuwe koelpasta. Het koelblok is met PH-schroeven bevestigd; de docent laat zien hoe het koelvlak wordt gereinigd.",
+    "gereedschap_ids": [
+      "ALG004",
+      "ELE001",
+      "ICT006",
+      "ICT007",
+      "ICT017",
+      "ICT018"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de schroeven bedienen",
+        "alternatieven": [
+          "ALG004",
+          "ELE001"
+        ]
+      },
+      {
+        "doel": "schroeven ordenen",
+        "alternatieven": [
+          "ICT006",
+          "ICT007"
+        ]
+      },
+      {
+        "doel": "ESD-werkplek voorbereiden",
+        "alternatieven": [
+          "ICT017",
+          "ICT018"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "ICT010",
+      "ICT014",
+      "VEI007"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD023",
+    "titel": "Werkplaats: tegel op maat",
+    "omschrijving": "Een rechte strook uit een keramische oefentegel moet op maat worden gemaakt. Het formaat en de snijlijn staan op de tekening.",
+    "gereedschap_ids": [
+      "ALG015",
+      "MET002",
+      "MET014",
+      "BOU007",
+      "VEI001"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "maat opnemen",
+        "alternatieven": [
+          "ALG015",
+          "MET002"
+        ]
+      },
+      {
+        "doel": "de snijlijn markeren",
+        "alternatieven": [
+          "MET014"
+        ]
+      },
+      {
+        "doel": "een rechte tegelstrook afkorten",
+        "alternatieven": [
+          "BOU007"
+        ]
+      },
+      {
+        "doel": "oogbescherming",
+        "alternatieven": [
+          "VEI001"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "BOU008",
+      "VEI004"
+    ],
+    "status": "concept"
+  },
+  {
+    "id": "OPD024",
+    "titel": "Paneel met blindklinknagels",
+    "omschrijving": "Twee voorgeboorde dunne metalen platen worden met passende blindklinknagels verbonden. Bereid een stabiele oefenopstelling en de montage voor.",
+    "gereedschap_ids": [
+      "MTL017",
+      "ALG048",
+      "ALG049",
+      "ALG050",
+      "VEI001"
+    ],
+    "aandachtspunten": [
+      {
+        "doel": "de klinknagels plaatsen",
+        "alternatieven": [
+          "MTL017"
+        ]
+      },
+      {
+        "doel": "de platen in positie houden",
+        "alternatieven": [
+          "ALG048",
+          "ALG049",
+          "ALG050"
+        ]
+      },
+      {
+        "doel": "oogbescherming",
+        "alternatieven": [
+          "VEI001"
+        ]
+      }
+    ],
+    "aanvullend": [
+      "MTL012",
+      "MTL007",
+      "MET004",
+      "MET005",
+      "VEI007"
     ],
     "status": "concept"
   }

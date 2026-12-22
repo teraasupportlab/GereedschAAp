@@ -11,7 +11,7 @@ const fields=[['Waarom','waarom'],['Wanneer','wanneer'],['Hoe','werkwijze'],['Ve
 let lookup = new Map(),quizMode='text';
 function stopSpeech(){if('speechSynthesis' in window)speechSynthesis.cancel()}
 function updateProgress(){document.getElementById('progress').textContent=done.size+' / '+tools.length+' bekeken'}
-function go(v){stopSpeech();window.GereedschapBench?.leave();window.GereedschapWall?.leave();window.GereedschapInstruct?.leave();view=v;page=0;current=null;quiz=null;task=null;selected.clear();taskFeedback='';material=null;bench=null;render()}
+function go(v){stopSpeech();window.GereedschapBench?.leave();window.GereedschapWall?.leave();window.GereedschapInstruct?.leave();window.GereedschapQuiz?.leave();view=v;page=0;current=null;quiz=null;task=null;selected.clear();taskFeedback='';material=null;bench=null;render()}
 function category(){return '<select id="cat" aria-label="Categorie"><option value="">Alle categorieën</option>'+cats.map(c=>'<option value="'+esc(c.id)+'" '+(cat===c.id?'selected':'')+'>'+esc(c.naam)+' ('+c.aantal+')</option>').join('')+'</select>'}
 function pager(n,size){return '<div class="pager">'+btn('← Vorige','prev',page===0?'disabled':'')+'<span>Pagina '+(n?page+1:0)+' / '+Math.ceil(n/size)+'</span>'+btn('Volgende →','next',(page+1)*size>=n?'disabled':'')+'</div>'}
 function photo(t,small=false){
@@ -39,6 +39,7 @@ function render(){
   page=Math.min(page,Math.max(0,Math.ceil(filtered.length/9)-1));
   el.innerHTML='<h2>'+(view==='instruct'?'Instructieruimte':'Gereedschapswijzer')+'</h2><div class="toolbar">'+category()+'<input id="search" placeholder="Zoek gereedschap of toepassing" value="'+esc(search)+'" aria-label="Zoeken"></div><p class="muted">'+filtered.length+' gereedschappen'+(view==='instruct'?' · kies een gereedschap voor de instructie':'')+'</p><div class="catalog-grid">'+filtered.slice(page*9,page*9+9).map(t=>'<button class="tool-card" data-action="tool:'+esc(t.id)+'">'+photo(t,true)+'<span>'+(done.has(t.id)?'✓ ':'')+esc(t.naam)+'</span></button>').join('')+'</div>'+(!filtered.length?'<p>Geen gereedschap gevonden.</p>':'')+pager(filtered.length,9);return;
  }
+ if(view==='quiz'&&window.GereedschapQuiz){window.GereedschapQuiz.mount(el,tools,cats,questions,{getBest:()=>best,onResult:pct=>{best=Math.max(best,pct);writeLocal('gereedschaap.quizBest',best)}});return}
  if(view==='quiz'){
   if(!quiz){el.innerHTML='<h2>Toetsruimte</h2><p>Oefen tien vragen over het doel, gebruik en veiligheid van gereedschappen.</p><div class="selection">'+category()+'<select id="quizMode" aria-label="Soort oefentoets"><option value="text" '+(quizMode==='text'?'selected':'')+'>Kennisvragen</option><option value="photo" '+(quizMode==='photo'?'selected':'')+'>Herkennen op afbeelding</option></select>'+btn('Start oefentoets','startquiz','class="primary"')+'</div><p class="warning" style="margin-top:24px">Dit is een oefentoets op basis van conceptvragen, geen officiële beoordeling.</p>';return}
   if(quiz.i>=quiz.q.length){el.innerHTML='<h2>Resultaat</h2><p style="font-size:58px;font-weight:bold;color:var(--yellow)">'+quiz.score+' / '+quiz.q.length+'</p><p>'+Math.round(100*quiz.score/quiz.q.length)+'% goed.</p>'+btn('Opnieuw oefenen','restart','class="primary"');return}

@@ -47,12 +47,12 @@ window.GereedschapKoffer=(()=>{
   function workorder(j,p){
     const show=asked.has(j.id), ns=show?notes(j,p):[];
     notePage=clamp(notePage,ns.length,1);
-    const msg=show?ns[notePage]:'Stel je koffer samen met gereedschap en eventueel materialen. Vraag mAArtin om mee te denken als je wilt.';
+    const msg=show?ns[notePage]:'';
     return '<section class="kf-panel kf-job"><div class="kf-heading"><h2>Gereedschapskoffer</h2><span>'+esc(j.id.replace('OPD','K-'))+'</span></div>'+
       '<div class="kf-job-select">'+arrow('jobprev','l',index===0,'Vorige klus')+'<select data-kf-job aria-label="Kies een klus">'+jobs.map((x,i)=>'<option value="'+i+'" '+(i===index?'selected':'')+'>'+esc(x.titel)+'</option>').join('')+'</select>'+arrow('jobnext','r',index+1>=jobs.length,'Volgende klus')+'</div>'+
       '<p class="kf-description">'+esc(j.omschrijving)+'</p>'+
-      '<section class="kf-feedback" aria-label="Suggesties van mAArtin"><div class="kf-coach"><img src="assets/mascotte/maartin.png" alt=""><div><strong>mAArtin denkt mee</strong><p role="status">'+esc(msg)+'</p></div></div>'+
-      (show&&ns.length>1?'<div class="kf-note-nav">'+arrow('noteprev','l',notePage===0,'Vorige suggestie')+'<span>Suggestie '+(notePage+1)+' / '+ns.length+'</span>'+arrow('notenext','r',notePage+1>=ns.length,'Volgende suggestie')+'</div>':'')+'</section></section>';
+      (show?'<section class="kf-feedback" aria-label="Suggesties van mAArtin"><div class="kf-coach"><img src="assets/mascotte/maartin.png" alt=""><div><strong>mAArtin denkt mee</strong><p role="status">'+esc(msg)+'</p></div></div>'+
+      (ns.length>1?'<div class="kf-note-nav">'+arrow('noteprev','l',notePage===0,'Vorige suggestie')+'<span>Suggestie '+(notePage+1)+' / '+ns.length+'</span>'+arrow('notenext','r',notePage+1>=ns.length,'Volgende suggestie')+'</div>':'')+'</section>':'')+'</section>';
   }
   function packing(p){
     const list=[...p],nMat=list.filter(isMaterial).length,nTools=list.length-nMat;packPage=clamp(packPage,list.length,PER_PACK);
@@ -80,8 +80,8 @@ window.GereedschapKoffer=(()=>{
     root.innerHTML='<div class="kf-app"><div class="kf-top">'+workorder(j,p)+packing(p)+'</div>'+bars(p)+'</div>';
     if(focus){const input=root.querySelector?.('[data-kf-search]');if(input){input.focus();try{input.setSelectionRange(focus.start,focus.end)}catch{}}}
   }
-  function changeJob(i){index=Math.max(0,Math.min(jobs.length-1,Number(i)||0));packPage=0;notePage=0;save();render()}
-  function toggle(id){if(!byId.has(id))return;const p=pack();if(p.has(id))p.delete(id);else {p.add(id);packPage=pages(p.size,PER_PACK)-1}packs[job().id]=[...p]; notePage=0;save();render();}
+  function changeJob(i){asked.clear();index=Math.max(0,Math.min(jobs.length-1,Number(i)||0));packPage=0;notePage=0;save();render()}
+  function toggle(id){if(!byId.has(id))return;const p=pack();if(p.has(id))p.delete(id);else {p.add(id);packPage=pages(p.size,PER_PACK)-1}packs[job().id]=[...p];asked.delete(job().id);notePage=0;save();render();}
   function handle(a){
     const [cmd,arg]=a.split(':');if(!active)return;
     if(cmd==='toggle'){toggle(arg);return}
@@ -106,7 +106,7 @@ window.GereedschapKoffer=(()=>{
   }
   return {
     mount(el,all,categories,assignments,stock=[]){load();root=el;tools=all;toolCats=categories;materials=stock;matCats=materialDefs.filter(([id])=>materials.some(t=>t.categorie===id)).map(([id,naam])=>({id,naam}));jobs=assignments;byId=new Map([...tools,...materials].map(t=>[t.id,t]));if(savedTask){const preferred=jobs.findIndex(t=>t.id===savedTask);if(preferred>=0)index=preferred;savedTask=''}active=true;bind(root);render()},
-    leave(){active=false},
+    leave(){active=false;asked.clear();notePage=0},
     summary(){load();return {prepared:Object.values(packs).filter(ids=>ids.length).length}}
   };
 })();

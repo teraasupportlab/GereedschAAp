@@ -55,3 +55,28 @@
 /* v31: Nederlandse samenstellingen bewust afbreken, maximaal twee regels. */
 .kf-app .kf-category{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:0;line-height:1.04;font-size:10.8px;padding:1px 2px;word-break:normal;overflow-wrap:normal;text-align:center}
 .kf-category-line{display:block;white-space:nowrap;max-width:100%}
+
+/* v32: Killroy gebruikt het bestaande transparante achtposen-spriteblad.
+   De handen overlappen de bovenrand van de adviesknop; de knop blijft klikbaar. */
+.kf-review-wrap{flex:1;min-width:0;position:relative;display:flex}
+.kf-review-wrap>.primary{width:100%;position:relative}
+.kf-killroy{display:block;position:absolute;z-index:5;pointer-events:none;left:67%;bottom:calc(100% - 10px);transform:translateX(-50%);width:100px;height:89.29px;background-image:url(../assets/mascotte/maartin-killroy-zonder-balk.png);background-repeat:no-repeat;background-size:400% 224%;background-position:100% 0}
+.kf-killroy-enter{animation:kf-killroy-peek 2s steps(1,end) both}
+.kf-killroy-exit{animation:kf-killroy-hide .65s steps(1,end) both}
+@keyframes kf-killroy-peek{
+  0%{background-position:0 0;opacity:1}
+  15%{background-position:33.333% 0}
+  28%{background-position:66.667% 0}
+  40%{background-position:100% 0}
+  57%{background-position:0 86.56%}
+  76%{background-position:33.333% 86.56%}
+  100%{background-position:100% 0;opacity:1}
+}
+@keyframes kf-killroy-hide{
+  0%{background-position:100% 0;opacity:1}
+  25%{background-position:66.667% 86.56%}
+  65%{background-position:100% 86.56%}
+  100%{background-position:100% 86.56%;opacity:0}
+}
+@media(prefers-reduced-motion:reduce){.kf-killroy-enter{animation:none}.kf-killroy-exit{animation:none;visibility:hidden}}
+.kf-coach{display:block}

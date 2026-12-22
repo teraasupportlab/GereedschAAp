@@ -1,5 +1,5 @@
-/* GereedschAAp · Toetsruimte v25 — twee vaste bladerbalken, zoals de Gereedschapswijzer. */
-.qt-app{height:100%;display:grid;grid-template-rows:minmax(0,1fr) 91px 39px;gap:7px;min-width:0;min-height:0;color:#eaf8ff;font-size:13px}
+/* GereedschAAp · Toetsruimte v26 — twee vaste bladerbalken, zoals de Gereedschapswijzer. */
+.qt-app{height:100%;display:grid;grid-template-rows:minmax(0,1fr) 43px 39px;gap:7px;min-width:0;min-height:0;color:#eaf8ff;font-size:13px}
 .qt-app button{font:inherit}
 .qt-app p{margin:0}
 .qt-app button:focus-visible,.qt-answer-text:focus-visible{outline:2px solid #fff;outline-offset:1px}
@@ -47,8 +47,7 @@
 .qt-app .qt-arrow:disabled{opacity:.34}
 .qt-thumb-list{flex:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;min-width:0;min-height:0}
 .qt-app .qt-thumb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:2px;border-radius:4px;min-width:0;min-height:0;background:#254b64;color:#eafbff;border:1px solid #77adc295;box-shadow:none}
-.qt-thumb-photo{width:46px;height:46px;border:1px solid #b5dce9;border-radius:3px;background-color:#d8e4e9;background-repeat:no-repeat;display:block;flex-shrink:0}
-.qt-thumb-label{font-size:11px;line-height:1.06;font-weight:600;min-height:19px;text-align:center;overflow-wrap:anywhere;display:flex;align-items:center;justify-content:center;max-width:100%}
+.qt-thumb-label{font-size:12px;line-height:1.12;font-weight:700;min-height:19px;text-align:center;overflow-wrap:anywhere;display:flex;align-items:center;justify-content:center;max-width:100%}
 .qt-app .qt-thumb.on,.qt-app .qt-group.on{border-color:#99edff;background:linear-gradient(145deg,#467894,#2f5e79);box-shadow:0 0 9px #67e1ff75,inset 0 0 0 1px #b4f4ff5d;color:#fff}
 .qt-groups{gap:5px}
 .qt-app .qt-all{min-width:104px;flex-shrink:0;padding:2px 5px;font-weight:700;font-size:10px;border-radius:4px;background:linear-gradient(125deg,#ffe49c,#ffb655);border-color:#ffe6ad;color:#2d221b}

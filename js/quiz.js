@@ -1,5 +1,5 @@
 'use strict';
-// Toetsruimte v25 — vaste indeling, afzonderlijke bladerbalken voor toetssoort en vakcategorie.
+// Toetsruimte v26 — vaste indeling, afzonderlijke bladerbalken voor toetssoort en vakcategorie.
 window.GereedschapQuiz=(()=>{
  const modes=[
   {id:'text',name:'Kennisvragen',short:'Kennisvragen',description:'Een afwisselende toets over de toepassing, veelgemaakte fouten en veiligheidsaanwijzingen.',photo:'ALG001'},
@@ -74,7 +74,7 @@ window.GereedschapQuiz=(()=>{
   const testButtons=modes.slice(mPage*MODE_PAGE,(mPage+1)*MODE_PAGE).map(m=>{
    const s=sessions.get(sessionKey(category,m.id));
    const state=s?.finished?' ✓':s?' · bezig':'';
-   return '<button type="button" data-qt="mode:'+esc(m.id)+'" class="qt-thumb '+(m.id===mode?'on':'')+'" aria-pressed="'+(m.id===mode)+'" title="'+esc(m.name+state)+'">'+photo(m.photo,'qt-thumb-photo')+'<span class="qt-thumb-label">'+esc(m.short+state)+'</span></button>';
+   return '<button type="button" data-qt="mode:'+esc(m.id)+'" class="qt-thumb '+(m.id===mode?'on':'')+'" aria-pressed="'+(m.id===mode)+'" title="'+esc(m.name+state)+'">'+'<span class="qt-thumb-label">'+esc(m.short+state)+'</span></button>';
   }).join('');
   const groups=cats.slice(gPage*GROUP_PAGE,(gPage+1)*GROUP_PAGE).map(c=>action(c.naam,'cat:'+c.id,'class="qt-group '+(category===c.id?'on':'')+'" aria-pressed="'+(category===c.id)+'" title="'+esc(c.naam)+'"')).join('');
   return '<div class="qt-thumbnails" aria-label="Toetssoorten">'+arrow('modeprev','left',mPage===0,'Vorige toetssoorten')+'<div class="qt-thumb-list">'+testButtons+'</div>'+arrow('modenext','right',mPage+1>=pageCount(modes.length,MODE_PAGE),'Volgende toetssoorten')+'</div><div class="qt-groups" aria-label="Toetscategorieën">'+action('Alle categorieën','all','class="qt-all '+(!category?'on':'')+'" aria-pressed="'+!category+'"')+arrow('groupprev','left',gPage===0,'Vorige categorieën')+'<div class="qt-group-list">'+groups+'</div>'+arrow('groupnext','right',gPage+1>=pageCount(cats.length,GROUP_PAGE),'Volgende categorieën')+'</div>';

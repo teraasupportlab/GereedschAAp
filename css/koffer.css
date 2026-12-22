@@ -44,3 +44,10 @@
 .kf-app .kf-category.on{border-color:#d8bdff;color:#fff;background:#605280;box-shadow:0 0 8px #cba8ff70}
 .kf-app .kf-all{font-size:10px;font-weight:700;min-width:104px;flex-shrink:0;padding:2px 5px;border-radius:4px;background:linear-gradient(125deg,#ffe49c,#ffb655);border-color:#ffe6ad;color:#2d221b}
 .kf-app .kf-all.on{background:#ffdf8a;box-shadow:0 0 9px #ffcb6e80}
+/* v29: kies vrij uit gereedschap en materialen zonder een extra bladerbalk. */
+.kf-app .kf-source{flex-shrink:0;min-width:76px;padding:2px 4px;font-size:10px;font-weight:700;border-radius:4px;color:#e8dcff;background:#493e69;border-color:#9784c3}
+.kf-app .kf-source.materials{min-width:67px;color:#c2f4d8;background:#2e5754;border-color:#89caae}
+.kf-app .kf-source.on{background:#d3baff;color:#26213d;border-color:#ebdfff;box-shadow:0 0 8px #cba7ff6b}
+.kf-app .kf-source.materials.on{background:#a9efc8;color:#183d2d;border-color:#d6ffe8;box-shadow:0 0 8px #8bffc56b}
+.kf-app .kf-all{min-width:40px}
+.kf-app .kf-heading>span{font-size:10px;white-space:nowrap}

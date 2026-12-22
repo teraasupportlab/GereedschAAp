@@ -55,3 +55,8 @@
 .qt-group-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;flex:1;min-width:0}
 .qt-app .qt-group{padding:1px 3px;border-radius:4px;font-size:10.5px;line-height:1.08;overflow-wrap:anywhere;min-width:0;font-weight:700;box-shadow:none}
 @media(prefers-reduced-motion:reduce){.qt-app button{transition:none}}
+
+/* v29: materiaaltoetsen zichtbaar naast de bestaande gereedschapstoetsen. */
+.qt-app .qt-material-mode{border-color:#85c9ab;background:#2c5555;color:#d9ffea}
+.qt-app .qt-material-mode.on{border-color:#a6ffd5;background:linear-gradient(145deg,#427e72,#2e6a62);box-shadow:0 0 9px #79ffbb65,inset 0 0 0 1px #b4ffd75d;color:#fff}
+.qt-app .qt-thumb-label{font-size:11.5px}
